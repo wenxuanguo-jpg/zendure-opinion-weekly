@@ -254,26 +254,43 @@ def build(rows, start, end):
         "quotes": quotes,
     }
 
-def pick_quotes(rows, limit=6):
-    cand = [x for x in rows if len(x["_clean"]) >= 40 and str(x.get("官号相关信息") or "") != "official_post"]
-    def score_neg(x):
-        r = SEV_RANK.get(sev(x), 9)
-        return (r, -likes(x), -len(x["_clean"]) if len(x["_clean"]) < 600 else 0)
-    neg = sorted([x for x in cand if x.get("情绪") in NEG or sev(x) in ("S0", "S1")], key=score_neg)
-    pos = sorted([x for x in cand if x.get("情绪") == "positive"], key=lambda x: -likes(x))
-    chosen, seen_threads, lang_count = [], set(), collections.Counter()
-    for x in neg:
-        th = str(x.get("主贴编号") or x.get("记录编号"))
-        if th in seen_threads or lang_count[x["_lg"]] >= 2:
+QUOTE_EXCLUDE_CATS = {"无关闲聊", "礼品卡"}
+QUOTE_LIKE_FLOOR = 20
+
+def quote_excluded(x):
+    """Official posts, and 无关闲聊 / 礼品卡, stay out of 代表性评论."""
+    if is_official(x):
+        return True
+    labels = set(secondary_parts(x.get("二级分类")))
+    labels.add(str(x.get("一级分类") or "").strip())
+    labels.add(str(x.get("二级分类") or "").strip())
+    return bool(labels & QUOTE_EXCLUDE_CATS)
+
+def pick_quotes(rows):
+    """All non-official S0, then other non-official items with likes >= 20.
+
+    Both groups are ordered by likes, highest first. A curated quotes list
+    replaces this result later.
+    """
+    pool = []
+    seen = set()
+    for x in rows:
+        if quote_excluded(x):
             continue
-        chosen.append(x); seen_threads.add(th); lang_count[x["_lg"]] += 1
-        if len(chosen) >= limit - 1:
-            break
-    for x in pos:
-        th = str(x.get("主贴编号") or x.get("记录编号"))
-        if th not in seen_threads:
-            chosen.append(x); break
-    return [row_to_quote(x) for x in chosen]
+        text = (x.get("_clean") or "").strip()
+        if not text:
+            continue
+        rid = str(x.get("记录编号") or "")
+        if rid and rid in seen:
+            continue
+        if rid:
+            seen.add(rid)
+        pool.append(x)
+    def by_likes(x):
+        return (-likes(x), str(x.get("记录编号") or ""))
+    s0 = sorted([x for x in pool if sev(x) == "S0"], key=by_likes)
+    high = sorted([x for x in pool if sev(x) != "S0" and likes(x) >= QUOTE_LIKE_FLOOR], key=by_likes)
+    return [row_to_quote(x) for x in s0 + high]
 
 def row_to_quote(x):
     text = x.get("_clean") or clean_text(x.get("原文"))

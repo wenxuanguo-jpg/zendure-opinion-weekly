@@ -96,10 +96,6 @@ function render(r) {
     ps.map((p) => [esc(p.name), p.count, pctPill(p.negative_pct, "neg"), pctPill(p.positive_pct, "pos"),
       esc(p.focus || (p.top_issues || []).map((i) => i.name).join("、"))]));
 
-  // categories
-  hbars($("primary-chart"), (r.primary_categories || []).map((c) => ({ label: c.name, value: c.count })), { color: "#8ea4f5" });
-  hbars($("secondary-chart"), (r.secondary_issues || []).map((c) => ({ label: c.name, value: c.count })), { color: "#f0a3a3" });
-
   $("topics").innerHTML = (r.topics || []).map((t) => {
     const langs = Object.entries(t.by_language || {}).slice(0, 3).map(([k, v]) => `${esc(k)} ${v}`).join(" · ");
     const vers = (t.versions || []).map((v) => `${esc(v.name)} ${v.count}`).join(" · ");

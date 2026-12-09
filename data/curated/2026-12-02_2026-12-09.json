@@ -83,10 +83,180 @@
       "likes": 3,
       "date": "2026-12-02",
       "url": "https://community.zendure.com/d/34567/2",
-      "original": "Zendure heeft daar laast een update over gegeven . Denk dat ze overspoeld werden met vragen daar over. Het is natuurlijk een kwalijke zaak dat daar niet eerder duidelijke over gecommuniceerd is. Op alle NL sites die de batterij verkopen staat er nog niks over ,staat gewoon plug en play. …",
+      "original": "Zendure heeft daar laast een update over gegeven .\nDenk dat ze overspoeld werden met vragen daar over.\nHet is natuurlijk een kwalijke zaak dat daar niet eerder duidelijke over gecommuniceerd is.\nOp alle NL sites die de batterij verkopen staat er nog niks over ,staat gewoon plug en play.\nAlleen de vergelijking sites energienerds en tweakers en ander vergelijk bare site melden dit.\nDacht dat ik het ook hier voorbij had zien komen.\nMaar durf ik niet met zeker…",
       "summary_zh": "没有更早把这件事讲清楚，这很不应该。所有卖这块电池的荷兰网站都没提，只写着即插即用。",
       "products": [
         "SolarFlow 2400 AC+",
+        "SolarFlow 2400 Pro"
+      ]
+    },
+    {
+      "id": 2610505,
+      "language": "荷兰语",
+      "severity": "S0",
+      "sentiment": "negative",
+      "likes": 2,
+      "date": "2026-12-02",
+      "url": "https://community.zendure.com/d/34567/20",
+      "original": "dank voor je bericht hierover. ben benieuwd naar de officiële reactie vanuit Zendure. Mocht het inderdaad onveilig zijn dan is actie vanuit Zendure noodzakelijk. ik ga op zoek naar meer informatie.",
+      "summary_zh": "谢谢你说这件事。我想看看 Zendure 的官方回应。如果确实不安全，Zendure 必须采取行动。我会再去找更多信息。",
+      "products": [
+        "SolarFlow 2400 AC+"
+      ]
+    },
+    {
+      "id": 2609026,
+      "language": "荷兰语",
+      "severity": "S0",
+      "sentiment": "negative",
+      "likes": 1,
+      "date": "2026-12-02",
+      "url": "https://community.zendure.com/d/34567/6",
+      "original": "Dat kan natuurlijk zo zijn, maar nu zetten ze mensen op het verkeerde been.\nEn veel onveilige installaties.",
+      "summary_zh": "也许情况是这样，但他们现在把大家往错误的方向带，而且有很多不安全的安装。",
+      "products": [
+        "SolarFlow 2400 AC+",
+        "SolarFlow 2400 Pro"
+      ]
+    },
+    {
+      "id": 2617308,
+      "language": "荷兰语",
+      "severity": "S0",
+      "sentiment": "negative",
+      "likes": 1,
+      "date": "2026-12-02",
+      "url": "https://community.zendure.com/d/34590/2",
+      "original": "Wil je de nieuwsbrief lezen kijk dan en op thuisbatterijengids.net.\nZoek term type B aardlekautomaat 6mA DC-lekstroom.",
+      "summary_zh": "想看那封新闻邮件的话，可以去 thuisbatterijengids.net，搜索 Type B 漏电保护器、6mA 直流漏电流。",
+      "products": []
+    },
+    {
+      "id": 2639144,
+      "language": "荷兰语",
+      "severity": "S0",
+      "sentiment": "negative",
+      "likes": 1,
+      "date": "2026-12-04",
+      "url": "https://community.zendure.com/d/34590/17",
+      "original": "Zou zeggen kom dat met het bewijs dat er geen Type B aardlekautomaat gebruikt hoeft te worden.U zegt het overtuigend.\nMaar u levert tot nu toe geen bewijs.\nDenk dat een hoop mensen dat willen weten\nIncl mijn persoon.\nEn waarom Zendure de nieuwsbrief verwijderd heeft dat kan alleen Zendure ons vertellen.\nEn dan niet gaan verkondigen dat het wel niet zou kloppen wat ze in eerste instantie er over schreven.\nZie het bewijs graag hier verschijnen.",
+      "summary_zh": "请拿出证据，证明不必使用 B 型漏电保护器。你说得很有说服力，但到目前为止没有给出证据。Zendure 为什么删掉那封新闻邮件，只有他们自己能解释。",
+      "products": []
+    },
+    {
+      "id": 2658437,
+      "language": "英语",
+      "severity": "S0",
+      "sentiment": "negative",
+      "likes": 1,
+      "date": "2026-12-05",
+      "url": "https://community.zendure.com/d/34609/2",
+      "original": "1. No\n2. No as IEC62955 requires (1)\n3. Not recommended\n4. Recommended",
+      "summary_zh": "逐条回答电气安全合规问题：不行；因为 IEC 62955 的要求，也不行；不推荐；建议使用。",
+      "products": [
+        "SolarFlow 2400 AC"
+      ]
+    },
+    {
+      "id": 2689894,
+      "language": "德语",
+      "severity": "S0",
+      "sentiment": "very_negative",
+      "likes": 1,
+      "date": "2026-12-06",
+      "url": "https://community.zendure.com/d/34743/13",
+      "original": "Nachtrag: Gekauft hab ich das Ganze bei der Balkonstrom GmbH, und da läuft auch die Reklamation, nicht bei Zendure. Schon bei der ersten Reklamation hab ich denen mindestens fünfmal geschrieben, dass ich bei ihnen reklamiere, weil mein Kaufvertrag nun mal mit Balkonstrom besteht und nicht mit Zendure. Darauf kam nicht eine einzige Antwort, jedes Mal nur „wir sind Vermittler“. Und jetzt läuft es wieder genauso. Die leiten einfach weiter, was Zendure sagt, u…",
+      "summary_zh": "用户反映一块电池的电芯压差达到 0.3V，经销商 Balkonstrom 和 Zendure 互相推诿，并表示要向州数据保护专员投诉。",
+      "products": [
+        "SolarFlow 800 Pro",
+        "AB2000X"
+      ]
+    },
+    {
+      "id": 2640117,
+      "language": "荷兰语",
+      "severity": "S0",
+      "sentiment": "negative",
+      "likes": 0,
+      "date": "2026-12-04",
+      "url": "https://community.zendure.com/d/34590/22",
+      "original": "De screenshots komen van de nieuwsbrief die Zendure geplaats heeft op hun site.\nZendure heeft die ook weer verwijderd.",
+      "summary_zh": "这些截图来自 Zendure 发布在自己网站上的新闻邮件，后来 Zendure 又把它们删掉了。",
+      "products": []
+    },
+    {
+      "id": 2702319,
+      "language": "法语",
+      "severity": "S0",
+      "sentiment": "very_negative",
+      "likes": 0,
+      "date": "2026-12-08",
+      "url": "https://community.zendure.com/d/34824/5",
+      "original": "Le pire c'est que ça charge pleine balle sans prendre en compte la charge maximale. C'est dangereux ! Si l'utilisateur a capté parce qu'il n'a pas encore mis une prise renforcé ça peut foutre le feu !",
+      "summary_zh": "最糟的是它全力充电，完全不考虑最大充电功率。这很危险！如果用户还没装加强插座，可能会起火。",
+      "products": []
+    },
+    {
+      "id": 2713709,
+      "language": "法语",
+      "severity": "S2",
+      "sentiment": "negative",
+      "likes": 36,
+      "date": "2026-12-08",
+      "url": "https://community.zendure.com/d/34843",
+      "original": "Arrêtez les problèmes... (message de Claude à la fin 😉)\nLes gars, quand je lis vos messages, je me revois à mes début avec zendure quand j'avais acheté mon sf2400ac : j'avais que des problèmes ! Instabilité, batterie bloqué en veille, gestion de charge/décharge impossible comme je voulais, jusqu'à la fonte",
+      "summary_zh": "看到大家的帖子，我想起刚买 SF2400AC 时问题不断：不稳定、电池卡在待机、充放电没法按我想的方式管理。",
+      "products": [
+        "SolarFlow 2400 AC"
+      ]
+    },
+    {
+      "id": 2674671,
+      "language": "法语",
+      "severity": "S4",
+      "sentiment": "positive",
+      "likes": 26,
+      "date": "2026-12-06",
+      "url": "https://community.zendure.com/d/34745",
+      "original": "C'est parti !\nBon, finalement j'ai pris trois chapeaux pour mes batteries :)\nHâte de voir les premiers résultats sur mes factures.",
+      "summary_zh": "最后给我的电池配了三个罩子。期待看到电费上的初步变化。",
+      "products": []
+    },
+    {
+      "id": 2655557,
+      "language": "法语",
+      "severity": "S4",
+      "sentiment": "positive",
+      "likes": 25,
+      "date": "2026-12-05",
+      "url": "https://community.zendure.com/d/34703",
+      "original": "Merci zendure 🔋\n🎉🔋 **Un immense merci à Zendure !** 🔋🎉\n\nJe tiens à remercier chaleureusement **Zendure** pour cette belle surprise et pour m'avoir sélectionné comme gagnant du jeu concours **« Bilan énergétique d'hiver »** !\n\nJ'ai eu la chance de remporter une superbe",
+      "summary_zh": "非常感谢 Zendure 的这份惊喜，选我成为「冬季能源总结」抽奖的获奖者。",
+      "products": []
+    },
+    {
+      "id": 2703517,
+      "language": "法语",
+      "severity": "S2",
+      "sentiment": "negative",
+      "likes": 25,
+      "date": "2026-12-08",
+      "url": "https://community.zendure.com/d/34835",
+      "original": "Limite de decharge\nLa limite de décharge est mal respectée et si elle attend une valeur inférieure à la limite , une charge démarre pour atteindre la valeur limite.",
+      "summary_zh": "放电下限没有被遵守。如果电量低于这个下限，设备会开始充电，把电量补回下限。",
+      "products": []
+    },
+    {
+      "id": 2703518,
+      "language": "法语",
+      "severity": "S2",
+      "sentiment": "negative",
+      "likes": 25,
+      "date": "2026-12-08",
+      "url": "https://community.zendure.com/d/34832",
+      "original": "Probleme 2400pro en veille\nBonjour,\nMa batterie est en veille depuis 10jours et malgré un debranchement, rebranchement je n’arrive pas à la sortir de veille. L’eclair rouge clignote et l’appli ne remonte pas de defaut hormis qu’il indique en veille et sur la page principal «",
+      "summary_zh": "我的 2400 Pro 已经待机 10 天了，断电重连也退不出待机。",
+      "products": [
         "SolarFlow 2400 Pro"
       ]
     },
@@ -98,20 +268,161 @@
       "likes": 24,
       "date": "2026-12-08",
       "url": "https://community.zendure.com/d/34824",
-      "original": "Calibration en Tempo rouge C'est inacceptable. La calibration ne respecte pas l'horaire en heure creuse et se déclanche en pleine journée rouge !!!",
+      "original": "Calibration en Tempo rouge\nC'est inacceptable. La calibration ne respecte pas l'horaire en heure creuse et se déclanche en pleine journée rouge !!!",
       "summary_zh": "这不可接受。校准没有按低谷时段执行，竟然在红色电价日的白天启动了！！！",
       "products": []
     },
     {
-      "id": 2703518,
+      "id": 2703519,
+      "language": "法语",
+      "severity": "S3",
+      "sentiment": "neutral",
+      "likes": 22,
+      "date": "2026-12-08",
+      "url": "https://community.zendure.com/d/34831",
+      "original": "Mode autoconsommation et heures creuses\nBonjour à tous,\nJe chercher depuis quelques mois sans trouver de solution, un mode un peu hybride, qui permettrait d'être en mode autoconsommation en heures pleines avec recharge grâce au surplus solaire (via le Shelly) et décharge dans la maison et ca",
+      "summary_zh": "找了几个月还没找到办法：想要一个混合模式，高峰时段自用，用太阳能余电充电，并向家里放电。",
+      "products": []
+    },
+    {
+      "id": 2610615,
+      "language": "法语",
+      "severity": "S3",
+      "sentiment": "positive",
+      "likes": 21,
+      "date": "2026-12-02",
+      "url": "https://community.zendure.com/d/34581",
+      "original": "Question prix achat solarflow 2400 pro et batterie 5kw\nBonjour\nJ'ai eu mon solarflow 2400 pro a 1399 euros\nBatterie 🔋 720 euros\nLe 3ct a 120 euros\nEt 80/90 euros de câble mc4 2 mètres\nTransport 80 euros\n\nEn tout 2100 euros avec 4 panneaux solaires\n\nUne grosse remise de 720 euros\n\nCoût total 2100 eu",
+      "summary_zh": "晒了一套购买价格：SolarFlow 2400 Pro 1399 欧元，电池 720 欧元，含 4 块太阳能板一共 2100 欧元。",
+      "products": [
+        "SolarFlow 2400 Pro",
+        "Zendure Smart Meter 3CT"
+      ]
+    },
+    {
+      "id": 2657656,
+      "language": "法语",
+      "severity": "S3",
+      "sentiment": "neutral",
+      "likes": 21,
+      "date": "2026-12-05",
+      "url": "https://community.zendure.com/d/34710",
+      "original": "Upgrade ou pas et comment ?\nBonjour,\nC'est peut être encore un peu tôt pour aborder ce sujet, mais le cycle à la baisse va s'inverser à la fin du mois 😀\nComme je l'avais indiqué dans mon bilan j'ai ajouté 2 panneaux",
+      "summary_zh": "在讨论要不要扩容、怎么扩。价格下行的周期到月底会反过来，我已经加了 2 块太阳能板。",
+      "products": []
+    },
+    {
+      "id": 2663634,
       "language": "法语",
       "severity": "S2",
       "sentiment": "negative",
-      "likes": 25,
+      "likes": 21,
+      "date": "2026-12-05",
+      "url": "https://community.zendure.com/d/34714",
+      "original": "Bug hyper2000\nBonjour\nBug depuis quelque jour\nMes batterie se déchargés dans le réseau\nAvez vous une solution ?",
+      "summary_zh": "Hyper 2000 这几天有故障，电池在向电网放电，有没有解决办法？",
+      "products": [
+        "SolarFlow Hyper 2000"
+      ]
+    },
+    {
+      "id": 2675619,
+      "language": "法语",
+      "severity": "S2",
+      "sentiment": "neutral",
+      "likes": 21,
+      "date": "2026-12-06",
+      "url": "https://community.zendure.com/d/34748",
+      "original": "Étalonnage SOC\nBonjour\nJe pense que mon niveau de batterie est descendu bas et maintenant g ce message sur la page d’accueil (voir photo)\nD’après ce que j’ai lu il faut un étalonnage de la batterie mais comment ça se fait ? Car quand je branche sur le réseau je charg",
+      "summary_zh": "电池电量降得很低，首页出现了提示。据说需要给电池做校准，但不知道怎么操作。",
+      "products": []
+    },
+    {
+      "id": 2690920,
+      "language": "法语",
+      "severity": "S2",
+      "sentiment": "negative",
+      "likes": 21,
+      "date": "2026-12-07",
+      "url": "https://community.zendure.com/d/34788",
+      "original": "Paramétrage zenki\nBonjour à tous,\nIl me semble que le paramétrage zenki, ne sois pas tout à fait correct pour les offres EDF tempo.\n\nLe logiciel semble réagir en anticipant une charge avant minuit des futurs jours rouges.\n\nAlors que la réalité de l'offre tempo et de",
+      "summary_zh": "Zenki 的设置对 EDF Tempo 好像不太对。软件似乎会在未来的红色电价日之前，提前在午夜前充电。",
+      "products": []
+    },
+    {
+      "id": 2699738,
+      "language": "法语",
+      "severity": "S4",
+      "sentiment": "positive",
+      "likes": 21,
+      "date": "2026-12-07",
+      "url": "https://community.zendure.com/d/34812",
+      "original": "Nouvel utilisateur\nKit reçu et installé ce jour.\nEn attendant la réception du 1CTS. Programme sur mesure (EDF TEMPO).\nAu plaisir",
+      "summary_zh": "新用户，套件今天收到并装好了，还在等 1CTS 到货，用的是 EDF Tempo 的自定义程序。",
+      "products": []
+    },
+    {
+      "id": 2700760,
+      "language": "法语",
+      "severity": "S3",
+      "sentiment": "neutral",
+      "likes": 21,
       "date": "2026-12-08",
-      "url": "https://community.zendure.com/d/34832",
-      "original": "Probleme 2400pro en veille Bonjour, Ma batterie est en veille depuis 10jours et malgré un debranchement, rebranchement je n’arrive pas à la sortir de veille. L’eclair rouge clignote et l’appli ne remonte pas de defaut hormis qu’il indique en veille et sur la page principal «",
-      "summary_zh": "我的 2400 Pro 已经待机 10 天了，断电重连也退不出待机。",
+      "url": "https://community.zendure.com/d/34823",
+      "original": "Demande d'information panneaux solaires\nSignification STC et BNPI\n\nDemande d'info sur une info panneaux solaires DMEGC 500\n\nPmax 500 en STC et 553 en BNPI\nVoc 44.70 v STC et 44.71 v en BNPI\niSC 14.22A STC et 15.64A en BNPI\nVmp 37.66 volts\nImp ou lmp 13.30 A\n\nModel DMEGC : DM500M10RT-B60",
+      "summary_zh": "询问太阳能板 DMEGC 500 上 STC 和 BNPI 这两个参数分别是什么意思。",
+      "products": []
+    },
+    {
+      "id": 2703520,
+      "language": "法语",
+      "severity": "S1",
+      "sentiment": "negative",
+      "likes": 21,
+      "date": "2026-12-08",
+      "url": "https://community.zendure.com/d/34830",
+      "original": "4000 Mix Pro Cable sortie Ac\nJe viens de recevoir mon 4000 Mix Pro.\nJe suis surpris par le cable AC\nC'est du 3x1. 5 mm2, je veux l'utiliser à 3kw et ça me parais risqué.\nQuelqu'un saurait où se procurer un\nconnecteur afin de faire le câblage en 2.5 ou plus?\nMerci",
+      "summary_zh": "刚收到 4000 Mix Pro，惊讶于交流线是 3×1.5 mm²。想用到 3kW，觉得有风险，想找接头改成 2.5 mm² 或更粗。",
+      "products": [
+        "SolarFlow 4000 Mix Pro"
+      ]
+    },
+    {
+      "id": 2674670,
+      "language": "法语",
+      "severity": "S2",
+      "sentiment": "negative",
+      "likes": 20,
+      "date": "2026-12-06",
+      "url": "https://community.zendure.com/d/34746",
+      "original": "Export d'énergie visible sur application\nSalut à tous !\nJe constate un export d'énergie vers le réseau électrique alors que j'ai bloqué l'exportation sur l'application.... J'ai deux panneaux et une batterie solar flow 800 plus avec un compteur cts 1. Comment est ce possible ? Un bug d'afficha",
+      "summary_zh": "App 里已经禁止向电网输出，但仍看到电量送到了电网。是显示错误吗？",
+      "products": [
+        "SolarFlow 800 Plus"
+      ]
+    },
+    {
+      "id": 2701675,
+      "language": "德语",
+      "severity": "S3",
+      "sentiment": "positive",
+      "likes": 20,
+      "date": "2026-12-08",
+      "url": "https://community.zendure.com/d/34829",
+      "original": "Heute ist mein zendure 800+ angekommen\nDie Installation und Inbetriebnahme hat sehr gut funktioniert und läuft einwandfrei",
+      "summary_zh": "安装和调试都很顺利，运行完全正常。",
+      "products": []
+    },
+    {
+      "id": 2720547,
+      "language": "德语",
+      "severity": "S2",
+      "sentiment": "neutral",
+      "likes": 20,
+      "date": "2026-12-08",
+      "url": "https://community.zendure.com/d/34870",
+      "original": "SF 2400Pro\nErfahrungsbericht: SolarFlow 2400 Pro – stabil im Solo-Betrieb, Aussetzer erst mit Smart Plug Pro\nMein SolarFlow 2400 Pro läuft seit März 2026 unauffällig und zuverlässig – inklusive eingespielte",
+      "summary_zh": "SolarFlow 2400 Pro 单独运行时稳定可靠，搭配 Smart Plug Pro 之后才出现中断。",
       "products": [
         "SolarFlow 2400 Pro"
       ]
@@ -130,33 +441,6 @@
         "SolarFlow 800",
         "AB2000X"
       ]
-    },
-    {
-      "id": 2689894,
-      "language": "德语",
-      "severity": "S0",
-      "sentiment": "very_negative",
-      "likes": 1,
-      "date": "2026-12-06",
-      "url": "https://community.zendure.com/d/34743/13",
-      "original": "Nachtrag: Gekauft hab ich das Ganze bei der Balkonstrom GmbH, und da läuft auch die Reklamation, nicht bei Zendure. Schon bei der ersten Reklamation hab ich denen mindestens fünfmal geschrieben, dass ich bei ihnen reklamiere, weil mein Kaufvertrag nun mal mit Balkonstrom besteht und nicht mit Zendure. Darauf kam nicht eine einzige Antwort, jedes Mal nur „wir sind Vermittler“. …",
-      "summary_zh": "用户反映一块电池的电芯压差达到 0.3V，经销商 Balkonstrom 和 Zendure 互相推诿，并表示要向州数据保护专员投诉。",
-      "products": [
-        "SolarFlow 800 Pro",
-        "AB2000X"
-      ]
-    },
-    {
-      "id": 2701675,
-      "language": "德语",
-      "severity": "S3",
-      "sentiment": "positive",
-      "likes": 20,
-      "date": "2026-12-08",
-      "url": "https://community.zendure.com/d/34829",
-      "original": "Heute ist mein zendure 800+ angekommen Die Installation und Inbetriebnahme hat sehr gut funktioniert und läuft einwandfrei",
-      "summary_zh": "安装和调试都很顺利，运行完全正常。",
-      "products": []
     }
   ]
 }
