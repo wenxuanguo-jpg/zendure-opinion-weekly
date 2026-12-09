@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <link rel="icon" href="data:,">
+  <title>舆论监控周报｜Zendure 官网论坛</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">舆论监控 <span>周报</span></div>
+    <div class="week-picker">
+      <label for="week-select">查看周期</label>
+      <select id="week-select"></select>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <p class="eyebrow">Zendure 官网论坛 · Community Responder</p>
+        <h1 id="title">舆论监控周报</h1>
+        <p class="range" id="range"></p>
+      </div>
+      <div class="hero-meta" id="hero-meta"></div>
+    </section>
+
+    <section class="kpis" id="kpis" aria-label="本周概览"></section>
+
+    <section class="card" aria-labelledby="h-high">
+      <h2 id="h-high"><span class="num">一</span>本周核心要点</h2>
+      <ol class="highlights" id="highlights"></ol>
+    </section>
+
+    <section class="card" aria-labelledby="h-trend">
+      <h2 id="h-trend"><span class="num">·</span>每日声量与情绪</h2>
+      <div class="chart" id="daily-chart"></div>
+      <div class="legend"><span class="lg total"></span>总条数 <span class="lg neg"></span>负向 <span class="lg pos"></span>正向</div>
+    </section>
+
+    <section class="card" aria-labelledby="h-country">
+      <h2 id="h-country"><span class="num">二</span>国家维度</h2>
+      <p class="note" id="country-note"></p>
+      <div class="two-col">
+        <div class="chart" id="country-chart"></div>
+        <div class="table-wrap"><table id="country-table"></table></div>
+      </div>
+    </section>
+
+    <section class="card" aria-labelledby="h-product">
+      <h2 id="h-product"><span class="num">三</span>产品维度</h2>
+      <div class="two-col">
+        <div class="chart" id="product-chart"></div>
+        <div class="table-wrap"><table id="product-table"></table></div>
+      </div>
+    </section>
+
+    <section class="card" aria-labelledby="h-issues">
+      <h2 id="h-issues"><span class="num">·</span>问题分类</h2>
+      <div class="two-col">
+        <div><h3>一级分类</h3><div class="chart" id="primary-chart"></div></div>
+        <div><h3>二级问题（不含无关闲聊）</h3><div class="chart" id="secondary-chart"></div></div>
+      </div>
+      <h3>话题监测</h3>
+      <div class="topics" id="topics"></div>
+    </section>
+
+    <section class="card" aria-labelledby="h-quotes">
+      <h2 id="h-quotes"><span class="num">四</span>代表性评论</h2>
+      <div class="quotes" id="quotes"></div>
+    </section>
+  </main>
+
+  <footer>
+    <span>数据来源：Community Responder 后台导出 · 每周五由 GitHub Actions 自动更新</span>
+    <span id="generated"></span>
+  </footer>
+</body>
+</html>

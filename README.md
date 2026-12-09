@@ -1,1 +1,43 @@
-# zendure-opinion-weekly
+# 舆论监控周报（Zendure 官网论坛）
+
+把 Community Responder 后台（https://agents.zendure.tech/commres/items）的官网论坛数据，按周整理成可视化网页：
+
+1. 本周核心要点
+2. 国家维度（后台没有国家标签，按原文语种近似划分：法语≈法国，德语≈德/奥/瑞，荷兰语≈荷兰/比利时）
+3. 产品维度
+4. 代表性评论（原文 + 中文摘要 + 原帖链接）
+
+另外附每日声量与情绪、问题分类和话题监测（固件版本、漏电保护 / Type B、EDF Tempo 等）。
+
+## 每周自动更新
+
+`.github/workflows/weekly-opinion.yml` 每周五 09:00（北京时间）运行：
+
+- 统计周期为**上周五至本周四**（7 天），保证周五早上数据完整。
+- 从后台导出该周期的数据，生成 `data/weeks/<开始>_<结束>.json`，并更新 `data/index.json`。
+- 提交到仓库后，GitHub Pages 自动发布新一期。页面右上角可以切换历史周期。
+
+也可以在 Actions 页面手动运行（workflow_dispatch），并指定开始、结束日期。
+
+## 需要配置的 Secret
+
+仓库 Settings → Secrets and variables → Actions → New repository secret：
+
+| 名称 | 内容 |
+|---|---|
+| `COMMRES_ADMIN_TOKEN` | Community Responder 后台的访问令牌 |
+
+令牌只存在 Secret 里，不会写进代码或数据文件。
+
+## 人工整理的内容
+
+`data/curated/<开始>_<结束>.json` 可以覆盖某一期的“核心要点”“代表性评论”，以及国家和产品表里的“本周重点”。没有这个文件时，这些内容由脚本按统计结果自动生成。
+
+## 本地运行
+
+```bash
+pip install -r requirements.txt
+export COMMRES_ADMIN_TOKEN=...   # 不要提交到仓库
+python scripts/build_report.py --auto
+python -m http.server 8000       # 打开 http://localhost:8000
+```

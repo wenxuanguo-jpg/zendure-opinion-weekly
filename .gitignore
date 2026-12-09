@@ -1,0 +1,11 @@
+__pycache__/
+*.xlsx
+*.pkl
+preview*.png
+p1.png
+p2.png
+p3.png
+q1.png
+q2.png
+q3.png
+.env

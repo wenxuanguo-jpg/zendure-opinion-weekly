@@ -1,0 +1,58 @@
+name: 每周五更新舆论周报
+
+on:
+  schedule:
+    # 每周五 09:00（北京时间）= 周五 01:00 UTC
+    - cron: "0 1 * * 5"
+  workflow_dispatch:
+    inputs:
+      start:
+        description: "开始日期 YYYY-MM-DD（留空则取上周五）"
+        required: false
+      end:
+        description: "结束日期 YYYY-MM-DD（留空则取本周四）"
+        required: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: weekly-opinion
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: 抓取并生成周报数据
+        env:
+          COMMRES_ADMIN_TOKEN: ${{ secrets.COMMRES_ADMIN_TOKEN }}
+          START: ${{ github.event.inputs.start }}
+          END: ${{ github.event.inputs.end }}
+        run: |
+          if [ -n "$START" ] && [ -n "$END" ]; then
+            python scripts/build_report.py --start "$START" --end "$END"
+          else
+            python scripts/build_report.py --auto
+          fi
+
+      - name: 提交更新
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          if git diff --cached --quiet; then
+            echo "没有数据变化"
+          else
+            git commit -m "更新舆论周报数据 $(date -u -d '+8 hours' +%Y-%m-%d)"
+            git push
+          fi

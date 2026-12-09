@@ -1,0 +1,717 @@
+{
+  "title": "舆论监控周报（官网论坛）",
+  "week_id": "2026-12-02_2026-12-09",
+  "range_start": "2026-12-02",
+  "range_end": "2026-12-09",
+  "generated_at": "2026-12-09T17:26:05+08:00",
+  "generated_by": "样板（人工整理）",
+  "overview": {
+    "total": 2383,
+    "posts": 317,
+    "comments": 2066,
+    "sources": {
+      "forum": 2383
+    },
+    "unanalyzed": 61,
+    "severity": {
+      "未分级": 61,
+      "S4": 1093,
+      "S2": 699,
+      "S1": 93,
+      "S3": 428,
+      "S0": 9
+    },
+    "analyzed": 2322,
+    "negative": 663,
+    "positive": 370,
+    "negative_pct": 29,
+    "positive_pct": 16
+  },
+  "highlights": [
+    "整体偏负面。已完成分析的 2322 条里，负向情绪占 29%，正向占 16%。最高风险的 S0 有 9 条，S1 有 93 条。",
+    "固件 V2.1.0 是本周最大的话题。约 90 条内容提到这个版本，反馈好坏都有，但失望的更多：有用户说升级后设备仍卡在待机，也有人说比 2.0.3 还差。另外还有用户反映部分设备没收到推送，也找不到更新日志。",
+    "充放电策略和待机问题仍是技术类投诉的主体。二级分类里，“充放电策略与逻辑异常”149 条，“各个模式功能失效”116 条，“设备不放电、卡在待机”86 条。法国用户集中反映 EDF Tempo 电价时段下的校准和充放电不符合预期。",
+    "荷兰社区的 B 型漏电保护器安全争议还在延续。本周约 56 条涉及漏电保护或 Type B，其中 51 条是荷兰语，主要集中在 12月2日（29 条）。争议点是官方删掉了关于安全要求的新闻邮件，而荷兰销售页面仍标注“即插即用”。9 条 S0 里有 6 条来自这条线。"
+  ],
+  "daily": [
+    {
+      "date": "2026-12-02",
+      "count": 310,
+      "negative": 101,
+      "positive": 39
+    },
+    {
+      "date": "2026-12-03",
+      "count": 319,
+      "negative": 95,
+      "positive": 42
+    },
+    {
+      "date": "2026-12-04",
+      "count": 325,
+      "negative": 83,
+      "positive": 44
+    },
+    {
+      "date": "2026-12-05",
+      "count": 284,
+      "negative": 90,
+      "positive": 36
+    },
+    {
+      "date": "2026-12-06",
+      "count": 339,
+      "negative": 77,
+      "positive": 70
+    },
+    {
+      "date": "2026-12-07",
+      "count": 279,
+      "negative": 81,
+      "positive": 46
+    },
+    {
+      "date": "2026-12-08",
+      "count": 326,
+      "negative": 108,
+      "positive": 59
+    },
+    {
+      "date": "2026-12-09",
+      "count": 201,
+      "negative": 28,
+      "positive": 34
+    }
+  ],
+  "countries": [
+    {
+      "group": "法语",
+      "label": "法语（法国为主）",
+      "count": 964,
+      "share_pct": 40,
+      "negative_pct": 24,
+      "positive_pct": 17,
+      "s0_s1": 22,
+      "posts": 138,
+      "top_issues": [
+        {
+          "name": "充放电策略与逻辑异常",
+          "count": 80
+        },
+        {
+          "name": "各个模式功能失效",
+          "count": 71
+        },
+        {
+          "name": "设备不放电。卡在待机模式",
+          "count": 51
+        }
+      ],
+      "focus": "Tempo 电价下校准和充放电异常、2400 Pro 长期待机"
+    },
+    {
+      "group": "德语",
+      "label": "德语（德/奥/瑞）",
+      "count": 774,
+      "share_pct": 32,
+      "negative_pct": 34,
+      "positive_pct": 13,
+      "s0_s1": 34,
+      "posts": 81,
+      "top_issues": [
+        {
+          "name": "品牌不满",
+          "count": 57
+        },
+        {
+          "name": "充放电策略与逻辑异常",
+          "count": 38
+        },
+        {
+          "name": "功能达不到预期",
+          "count": 34
+        }
+      ],
+      "focus": "升级后无法识别电池或卡在待机、错误码 227 低温停机、电芯故障售后被拒"
+    },
+    {
+      "group": "荷兰语",
+      "label": "荷兰语（荷兰/比利时）",
+      "count": 452,
+      "share_pct": 19,
+      "negative_pct": 35,
+      "positive_pct": 12,
+      "s0_s1": 36,
+      "posts": 79,
+      "top_issues": [
+        {
+          "name": "充放电策略与逻辑异常",
+          "count": 39
+        },
+        {
+          "name": "各个模式功能失效",
+          "count": 36
+        },
+        {
+          "name": "智能电表数据异常/不响应",
+          "count": 33
+        }
+      ],
+      "focus": "B 型漏电保护器安全争议、换货流程不满"
+    },
+    {
+      "group": "英语",
+      "label": "英语",
+      "count": 61,
+      "share_pct": 3,
+      "negative_pct": 20,
+      "positive_pct": 10,
+      "s0_s1": 5,
+      "posts": 16,
+      "top_issues": [
+        {
+          "name": "各个模式功能失效",
+          "count": 2
+        },
+        {
+          "name": "Octopus Energy 合作/补贴资格咨询",
+          "count": 1
+        },
+        {
+          "name": "扩容电池购买意向",
+          "count": 1
+        }
+      ],
+      "focus": "电气安全合规（IEC 62955）疑问"
+    },
+    {
+      "group": "过短无法判断",
+      "label": "过短无法判断",
+      "count": 98,
+      "share_pct": 4,
+      "negative_pct": 9,
+      "positive_pct": 43,
+      "s0_s1": 3,
+      "posts": 1,
+      "top_issues": [
+        {
+          "name": "品牌认可",
+          "count": 17
+        },
+        {
+          "name": "好评晒单",
+          "count": 7
+        },
+        {
+          "name": "品牌不满",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "group": "其他",
+      "label": "其他",
+      "count": 34,
+      "share_pct": 1,
+      "negative_pct": 15,
+      "positive_pct": 36,
+      "s0_s1": 2,
+      "posts": 2,
+      "top_issues": [
+        {
+          "name": "充放电策略与逻辑异常",
+          "count": 3
+        },
+        {
+          "name": "争吵治理",
+          "count": 2
+        },
+        {
+          "name": "品牌认可",
+          "count": 1
+        }
+      ]
+    }
+  ],
+  "country_note": "后台渠道字段没有国家标签，这里按原文语种近似划分国家/语区，同一语种内的国家无法再拆开。",
+  "products": [
+    {
+      "name": "SolarFlow 2400 Pro",
+      "count": 259,
+      "negative_pct": 22,
+      "positive_pct": 19,
+      "top_issues": [
+        {
+          "name": "各个模式功能失效",
+          "count": 13
+        },
+        {
+          "name": "设备不放电。卡在待机模式",
+          "count": 13
+        },
+        {
+          "name": "设备离线 / 连接不稳定",
+          "count": 12
+        }
+      ],
+      "focus": "待机无法退出、离线、错误码 227"
+    },
+    {
+      "name": "SolarFlow 2400 AC+",
+      "count": 217,
+      "negative_pct": 29,
+      "positive_pct": 15,
+      "top_issues": [
+        {
+          "name": "充放电策略与逻辑异常",
+          "count": 15
+        },
+        {
+          "name": "智能电表数据异常/不响应",
+          "count": 13
+        },
+        {
+          "name": "设备不放电。卡在待机模式",
+          "count": 13
+        }
+      ],
+      "focus": "充放电策略异常、B 型漏保安全争议、电表数据异常"
+    },
+    {
+      "name": "SolarFlow 2400 AC",
+      "count": 160,
+      "negative_pct": 38,
+      "positive_pct": 19,
+      "top_issues": [
+        {
+          "name": "设备不放电。卡在待机模式",
+          "count": 21
+        },
+        {
+          "name": "各个模式功能失效",
+          "count": 17
+        },
+        {
+          "name": "充放电策略与逻辑异常",
+          "count": 10
+        }
+      ],
+      "focus": "卡在待机、模式失效"
+    },
+    {
+      "name": "Zendure Smart Meter 3CT",
+      "count": 125,
+      "negative_pct": 12,
+      "positive_pct": 17,
+      "top_issues": [
+        {
+          "name": "智能电表数据异常/不响应",
+          "count": 23
+        },
+        {
+          "name": "设备离线 / 连接不稳定",
+          "count": 12
+        },
+        {
+          "name": "价格/促销咨询",
+          "count": 5
+        }
+      ],
+      "focus": "电表读数异常、离线"
+    },
+    {
+      "name": "HEMS 2.0",
+      "count": 104,
+      "negative_pct": 48,
+      "positive_pct": 8,
+      "top_issues": [
+        {
+          "name": "充放电策略与逻辑异常",
+          "count": 27
+        },
+        {
+          "name": "设备不放电。卡在待机模式",
+          "count": 21
+        },
+        {
+          "name": "智能电表数据异常/不响应",
+          "count": 16
+        }
+      ],
+      "focus": "充放电策略异常、待机、电表不响应"
+    },
+    {
+      "name": "SolarFlow 800 Plus",
+      "count": 83,
+      "negative_pct": 28,
+      "positive_pct": 19,
+      "top_issues": [
+        {
+          "name": "充放电策略与逻辑异常",
+          "count": 12
+        },
+        {
+          "name": "设备离线 / 连接不稳定",
+          "count": 7
+        },
+        {
+          "name": "设备不放电。卡在待机模式",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "name": "SolarFlow 800 Pro 2",
+      "count": 74,
+      "negative_pct": 36,
+      "positive_pct": 3,
+      "top_issues": [
+        {
+          "name": "充放电策略与逻辑异常",
+          "count": 19
+        },
+        {
+          "name": "功能达不到预期",
+          "count": 3
+        },
+        {
+          "name": "错误代码（33, 34, 71, 223等",
+          "count": 3
+        }
+      ],
+      "focus": "充放电策略异常"
+    },
+    {
+      "name": "SolarFlow Hyper 2000",
+      "count": 71,
+      "negative_pct": 42,
+      "positive_pct": 13,
+      "top_issues": [
+        {
+          "name": "充放电策略与逻辑异常",
+          "count": 13
+        },
+        {
+          "name": "设备离线 / 连接不稳定",
+          "count": 5
+        },
+        {
+          "name": "功能达不到预期",
+          "count": 5
+        }
+      ],
+      "focus": "充放电策略异常"
+    },
+    {
+      "name": "SolarFlow 800 Pro",
+      "count": 69,
+      "negative_pct": 39,
+      "positive_pct": 9,
+      "top_issues": [
+        {
+          "name": "充放电策略与逻辑异常",
+          "count": 13
+        },
+        {
+          "name": "产品故障维修",
+          "count": 5
+        },
+        {
+          "name": "品牌不满",
+          "count": 5
+        }
+      ]
+    },
+    {
+      "name": "SolarFlow 4000 Mix Pro",
+      "count": 67,
+      "negative_pct": 22,
+      "positive_pct": 28,
+      "top_issues": [
+        {
+          "name": "好评晒单",
+          "count": 9
+        },
+        {
+          "name": "设备不放电。卡在待机模式",
+          "count": 4
+        },
+        {
+          "name": "品牌认可",
+          "count": 3
+        }
+      ],
+      "focus": "好评晒单为主；另有第二路光伏输入失效、每天两次自动重启"
+    },
+    {
+      "name": "SolarFlow 800",
+      "count": 66,
+      "negative_pct": 39,
+      "positive_pct": 5,
+      "top_issues": [
+        {
+          "name": "充放电策略与逻辑异常",
+          "count": 14
+        },
+        {
+          "name": "设备不放电。卡在待机模式",
+          "count": 6
+        },
+        {
+          "name": "智能电表数据异常/不响应",
+          "count": 6
+        }
+      ]
+    },
+    {
+      "name": "AB3000L",
+      "count": 56,
+      "negative_pct": 16,
+      "positive_pct": 20,
+      "top_issues": [
+        {
+          "name": "错误代码（33, 34, 71, 223等",
+          "count": 6
+        },
+        {
+          "name": "设备不放电。卡在待机模式",
+          "count": 4
+        },
+        {
+          "name": "并网申报",
+          "count": 3
+        }
+      ]
+    }
+  ],
+  "primary_categories": [
+    {
+      "name": "产品使用/技术问题",
+      "count": 1433
+    },
+    {
+      "name": "产品无关或社区治理",
+      "count": 412
+    },
+    {
+      "name": "负向产品或品牌评价",
+      "count": 223
+    },
+    {
+      "name": "正向产品或品牌评价",
+      "count": 144
+    },
+    {
+      "name": "未分类",
+      "count": 61
+    },
+    {
+      "name": "售前咨询",
+      "count": 51
+    },
+    {
+      "name": "售后服务/工单问题",
+      "count": 50
+    },
+    {
+      "name": "竞品相关",
+      "count": 9
+    }
+  ],
+  "secondary_issues": [
+    {
+      "name": "充放电策略与逻辑异常",
+      "count": 163
+    },
+    {
+      "name": "各个模式功能失效",
+      "count": 122
+    },
+    {
+      "name": "品牌不满",
+      "count": 97
+    },
+    {
+      "name": "设备不放电。卡在待机模式",
+      "count": 95
+    },
+    {
+      "name": "智能电表数据异常/不响应",
+      "count": 89
+    },
+    {
+      "name": "功能达不到预期",
+      "count": 89
+    },
+    {
+      "name": "好评晒单",
+      "count": 80
+    },
+    {
+      "name": "设备离线 / 连接不稳定",
+      "count": 74
+    },
+    {
+      "name": "品牌认可",
+      "count": 58
+    },
+    {
+      "name": "争吵治理",
+      "count": 21
+    }
+  ],
+  "topics": [
+    {
+      "name": "固件版本",
+      "count": 86,
+      "negative_pct": 43,
+      "by_language": {
+        "德语": 36,
+        "荷兰语": 35,
+        "法语": 14,
+        "英语": 1
+      },
+      "versions": [
+        {
+          "name": "V2.1.0",
+          "count": 67
+        },
+        {
+          "name": "V2.0.4",
+          "count": 20
+        },
+        {
+          "name": "V2.0.5",
+          "count": 17
+        }
+      ]
+    },
+    {
+      "name": "漏电保护 / Type B",
+      "count": 29,
+      "negative_pct": 34,
+      "by_language": {
+        "荷兰语": 26,
+        "英语": 2,
+        "德语": 1
+      },
+      "versions": []
+    },
+    {
+      "name": "EDF Tempo 电价",
+      "count": 22,
+      "negative_pct": 50,
+      "by_language": {
+        "法语": 22
+      },
+      "versions": []
+    },
+    {
+      "name": "待机 / 不放电",
+      "count": 89,
+      "negative_pct": 64,
+      "by_language": {
+        "法语": 44,
+        "荷兰语": 23,
+        "德语": 22
+      },
+      "versions": []
+    },
+    {
+      "name": "离线 / 连接",
+      "count": 33,
+      "negative_pct": 58,
+      "by_language": {
+        "德语": 21,
+        "法语": 7,
+        "荷兰语": 5
+      },
+      "versions": []
+    }
+  ],
+  "quotes": [
+    {
+      "id": 2607538,
+      "language": "荷兰语",
+      "severity": "S0",
+      "sentiment": "negative",
+      "likes": 3,
+      "date": "2026-12-02",
+      "url": "https://community.zendure.com/d/34567/2",
+      "original": "Zendure heeft daar laast een update over gegeven . Denk dat ze overspoeld werden met vragen daar over. Het is natuurlijk een kwalijke zaak dat daar niet eerder duidelijke over gecommuniceerd is. Op alle NL sites die de batterij verkopen staat er nog niks over ,staat gewoon plug en play. …",
+      "summary_zh": "没有更早把这件事讲清楚，这很不应该。所有卖这块电池的荷兰网站都没提，只写着即插即用。",
+      "products": [
+        "SolarFlow 2400 AC+",
+        "SolarFlow 2400 Pro"
+      ]
+    },
+    {
+      "id": 2700759,
+      "language": "法语",
+      "severity": "S2",
+      "sentiment": "very_negative",
+      "likes": 24,
+      "date": "2026-12-08",
+      "url": "https://community.zendure.com/d/34824",
+      "original": "Calibration en Tempo rouge C'est inacceptable. La calibration ne respecte pas l'horaire en heure creuse et se déclanche en pleine journée rouge !!!",
+      "summary_zh": "这不可接受。校准没有按低谷时段执行，竟然在红色电价日的白天启动了！！！",
+      "products": []
+    },
+    {
+      "id": 2703518,
+      "language": "法语",
+      "severity": "S2",
+      "sentiment": "negative",
+      "likes": 25,
+      "date": "2026-12-08",
+      "url": "https://community.zendure.com/d/34832",
+      "original": "Probleme 2400pro en veille Bonjour, Ma batterie est en veille depuis 10jours et malgré un debranchement, rebranchement je n’arrive pas à la sortir de veille. L’eclair rouge clignote et l’appli ne remonte pas de defaut hormis qu’il indique en veille et sur la page principal «",
+      "summary_zh": "我的 2400 Pro 已经待机 10 天了，断电重连也退不出待机。",
+      "products": [
+        "SolarFlow 2400 Pro"
+      ]
+    },
+    {
+      "id": 2678379,
+      "language": "德语",
+      "severity": "S1",
+      "sentiment": "negative",
+      "likes": 15,
+      "date": "2026-12-06",
+      "url": "https://community.zendure.com/d/34753",
+      "original": "Probleme seid dem letzten Update Hallo, hat noch jemand seid dem letzten Firmware Update Probleme? Mein Solarflow 800 mit Ab2000x Gibt mir seid dem Update die Meldung „keine Batterie „ und ist dauerhaft in Standby",
+      "summary_zh": "更新之后，我的 SolarFlow 800 加 AB2000X 一直提示“无电池”，并且一直处于待机。",
+      "products": [
+        "SolarFlow 800",
+        "AB2000X"
+      ]
+    },
+    {
+      "id": 2689894,
+      "language": "德语",
+      "severity": "S0",
+      "sentiment": "very_negative",
+      "likes": 1,
+      "date": "2026-12-06",
+      "url": "https://community.zendure.com/d/34743/13",
+      "original": "Nachtrag: Gekauft hab ich das Ganze bei der Balkonstrom GmbH, und da läuft auch die Reklamation, nicht bei Zendure. Schon bei der ersten Reklamation hab ich denen mindestens fünfmal geschrieben, dass ich bei ihnen reklamiere, weil mein Kaufvertrag nun mal mit Balkonstrom besteht und nicht mit Zendure. Darauf kam nicht eine einzige Antwort, jedes Mal nur „wir sind Vermittler“. …",
+      "summary_zh": "用户反映一块电池的电芯压差达到 0.3V，经销商 Balkonstrom 和 Zendure 互相推诿，并表示要向州数据保护专员投诉。",
+      "products": [
+        "SolarFlow 800 Pro",
+        "AB2000X"
+      ]
+    },
+    {
+      "id": 2701675,
+      "language": "德语",
+      "severity": "S3",
+      "sentiment": "positive",
+      "likes": 20,
+      "date": "2026-12-08",
+      "url": "https://community.zendure.com/d/34829",
+      "original": "Heute ist mein zendure 800+ angekommen Die Installation und Inbetriebnahme hat sehr gut funktioniert und läuft einwandfrei",
+      "summary_zh": "安装和调试都很顺利，运行完全正常。",
+      "products": []
+    }
+  ]
+}
