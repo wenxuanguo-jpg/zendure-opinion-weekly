@@ -32,6 +32,8 @@ h3{font-size:15px;margin:14px 0 8px;color:#374151}
 .highlights{margin:0;padding-left:0;list-style:none;counter-reset:hl}
 .highlights li{counter-increment:hl;position:relative;padding:12px 14px 12px 48px;border-radius:12px;background:#fafbfe;border:1px solid var(--line);margin-bottom:10px}
 .highlights li::before{content:counter(hl);position:absolute;left:14px;top:12px;width:24px;height:24px;border-radius:50%;background:var(--accent);color:#fff;font-size:13px;display:flex;align-items:center;justify-content:center}
+.hl-text{margin:0}
+.hl-quote{margin-top:12px}
 .two-col{display:grid;grid-template-columns:1fr;gap:18px;align-items:start}
 .chart{width:100%}
 .bar-row{display:grid;grid-template-columns:minmax(150px,240px) 1fr 56px;gap:10px;align-items:center;margin:7px 0;font-size:13px}
@@ -40,15 +42,6 @@ h3{font-size:15px;margin:14px 0 8px;color:#374151}
 .bar-seg{height:100%}
 .bar-row .val{text-align:right;font-variant-numeric:tabular-nums;color:#374151}
 .stack{display:flex;width:100%;height:16px}
-.legend{font-size:12px;color:var(--muted);margin-top:8px;display:flex;gap:6px;align-items:center;flex-wrap:wrap}
-.lg{display:inline-block;width:12px;height:12px;border-radius:3px;margin-left:10px}
-.lg.total{background:#c7d2fe}.lg.neg{background:var(--neg)}.lg.pos{background:var(--pos)}
-.daily{display:flex;align-items:flex-end;gap:14px;height:200px;padding-top:10px;border-bottom:1px solid var(--line)}
-.daily .col{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%}
-.daily .bars{display:flex;gap:3px;align-items:flex-end;width:100%;justify-content:center;height:100%}
-.daily .b{width:26%;border-radius:4px 4px 0 0;position:relative}
-.daily .b span{position:absolute;top:-18px;left:50%;transform:translateX(-50%);font-size:11px;color:#4b5563;white-space:nowrap}
-.daily .d{font-size:12px;color:var(--muted);margin-top:6px}
 .table-wrap{overflow-x:auto}
 table{width:100%;border-collapse:collapse;font-size:13.5px}
 th,td{padding:9px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
@@ -65,7 +58,7 @@ td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 .quotes{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
 .quote{border:1px solid var(--line);border-radius:14px;padding:16px 18px;background:#fff;display:flex;flex-direction:column;gap:8px}
 .quote .meta{display:flex;gap:8px;align-items:center;flex-wrap:wrap;font-size:12px;color:var(--muted)}
-.quote blockquote{margin:0;font-size:14.5px;color:#1f2937;border-left:3px solid #d1d5db;padding-left:12px}
+.quote blockquote{margin:0;font-size:14.5px;color:#1f2937;border-left:3px solid #d1d5db;padding-left:12px;white-space:pre-wrap}
 .quote .zh{font-size:14px;color:#111827;background:#f8fafc;border-radius:8px;padding:8px 10px}
 .quote.positive blockquote{border-left-color:var(--pos)}
 .quote.negative blockquote,.quote.very_negative blockquote{border-left-color:var(--neg)}

@@ -29,9 +29,56 @@
   },
   "highlights": [
     "整体偏负面。已完成分析的 2322 条里，负向情绪占 29%，正向占 16%。最高风险的 S0 有 9 条，S1 有 93 条。",
-    "固件 V2.1.0 是本周最大的话题。约 90 条内容提到这个版本，反馈好坏都有，但失望的更多：有用户说升级后设备仍卡在待机，也有人说比 2.0.3 还差。另外还有用户反映部分设备没收到推送，也找不到更新日志。",
-    "充放电策略和待机问题仍是技术类投诉的主体。二级分类里，“充放电策略与逻辑异常”149 条，“各个模式功能失效”116 条，“设备不放电、卡在待机”86 条。法国用户集中反映 EDF Tempo 电价时段下的校准和充放电不符合预期。",
-    "荷兰社区的 B 型漏电保护器安全争议还在延续。本周约 56 条涉及漏电保护或 Type B，其中 51 条是荷兰语，主要集中在 12月2日（29 条）。争议点是官方删掉了关于安全要求的新闻邮件，而荷兰销售页面仍标注“即插即用”。9 条 S0 里有 6 条来自这条线。"
+    {
+      "text": "固件 V2.1.0 是本周最大的话题。约 90 条内容提到这个版本，反馈好坏都有，但失望的更多：有用户说升级后设备仍卡在待机，也有人说比 2.0.3 还差。另外还有用户反映部分设备没收到推送，也找不到更新日志。",
+      "quote": {
+        "id": 2697034,
+        "language": "法语",
+        "severity": "S2",
+        "sentiment": "negative",
+        "likes": 17,
+        "date": "2026-12-07",
+        "url": "https://community.zendure.com/d/34799",
+        "original": "V2.1.0 et tempo 👎\nSalut, bon ben ... for me le passage à la V2.1.0 ce week-end est une régression VS la V2.0.3 que j'avais.. 🫤\nSur mon 2400AC, la veille d'un tempo rouge, je passais en mode \"auto\" (en ayant sélectionné tempo ds les options) la batterie se chargeait à",
+        "summary_zh": "对我来说，这个周末升级到 V2.1.0 后，表现比之前的 V2.0.3 更差。我的 2400AC 在 Tempo 红色电价日前一天，切到自动模式（选项里选了 Tempo）时，电池却开始充电。",
+        "products": [
+          "SolarFlow 2400 AC+"
+        ]
+      }
+    },
+    {
+      "text": "充放电策略和待机问题仍是技术类投诉的主体。二级分类里，“充放电策略与逻辑异常”149 条，“各个模式功能失效”116 条，“设备不放电、卡在待机”86 条。法国用户集中反映 EDF Tempo 电价时段下的校准和充放电不符合预期。",
+      "quote": {
+        "id": 2700759,
+        "language": "法语",
+        "severity": "S2",
+        "sentiment": "very_negative",
+        "likes": 24,
+        "date": "2026-12-08",
+        "url": "https://community.zendure.com/d/34824",
+        "original": "Calibration en Tempo rouge C'est inacceptable. La calibration ne respecte pas l'horaire en heure creuse et se déclanche en pleine journée rouge !!!",
+        "summary_zh": "这不可接受。校准没有按低谷时段执行，竟然在红色电价日的白天启动了！！！",
+        "products": []
+      }
+    },
+    {
+      "text": "荷兰社区的 B 型漏电保护器安全争议还在延续。本周约 56 条涉及漏电保护或 Type B，其中 51 条是荷兰语，主要集中在 12月2日（29 条）。争议点是官方删掉了关于安全要求的新闻邮件，而荷兰销售页面仍标注“即插即用”。9 条 S0 里有 6 条来自这条线。",
+      "quote": {
+        "id": 2607538,
+        "language": "荷兰语",
+        "severity": "S0",
+        "sentiment": "negative",
+        "likes": 3,
+        "date": "2026-12-02",
+        "url": "https://community.zendure.com/d/34567/2",
+        "original": "Zendure heeft daar laast een update over gegeven . Denk dat ze overspoeld werden met vragen daar over. Het is natuurlijk een kwalijke zaak dat daar niet eerder duidelijke over gecommuniceerd is. Op alle NL sites die de batterij verkopen staat er nog niks over ,staat gewoon plug en play. …",
+        "summary_zh": "没有更早把这件事讲清楚，这很不应该。所有卖这块电池的荷兰网站都没提，只写着即插即用。",
+        "products": [
+          "SolarFlow 2400 AC+",
+          "SolarFlow 2400 Pro"
+        ]
+      }
+    }
   ],
   "daily": [
     {

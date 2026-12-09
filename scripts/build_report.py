@@ -230,32 +230,7 @@ def build(rows, start, end):
                        "versions": detail})
 
     quotes = pick_quotes(rows)
-
-    # auto highlights
-    highlights = []
-    highlights.append(f"本周共 {total} 条内容（{posts} 个主贴、{total - posts} 条评论）。已分析的 {sb['analyzed']} 条中，负向情绪占 {sb['negative_pct']}%，正向占 {sb['positive_pct']}%；S0 {sev_counts.get('S0', 0)} 条，S1 {sev_counts.get('S1', 0)} 条。")
-    if secondary:
-        tops = "、".join(f"“{s['name']}”{s['count']} 条" for s in secondary[:3])
-        highlights.append(f"技术与体验类问题居前：{tops}。")
-    lang_c = [c for c in countries if c["group"] in LG_ORDER and c["count"] >= 30]
-    if lang_c:
-        worst = max(lang_c, key=lambda c: c["negative_pct"])
-        big = max(lang_c, key=lambda c: c["count"])
-        wi = "、".join(s["name"] for s in worst["top_issues"][:2]) or "—"
-        highlights.append(f"语种维度：{big['label']}声量最大（{big['count']} 条，占 {big['share_pct']}%）；{worst['label']}负向占比最高（{worst['negative_pct']}%），主要问题是{wi}。")
-    prod_c = [p for p in products if p["count"] >= 30]
-    if prod_c:
-        wp = max(prod_c, key=lambda p: p["negative_pct"])
-        pi = "、".join(s["name"] for s in wp["top_issues"][:2]) or "—"
-        highlights.append(f"产品维度：{wp['name']} 负向占比最高（{wp['negative_pct']}%，提及 {wp['count']} 条），主要问题是{pi}。")
-    hot = sorted([t for t in topics if t["count"] >= 10], key=lambda t: -t["count"])
-    if hot:
-        t = hot[0]
-        extra = ""
-        if t["versions"]:
-            extra = "（" + "、".join(f"{v['name']} {v['count']} 条" for v in t["versions"]) + "）"
-        langs = "、".join(f"{k} {v}" for k, v in list(t["by_language"].items())[:3])
-        highlights.append(f"话题监测：“{t['name']}”被提及 {t['count']} 条{extra}，其中负向 {t['negative_pct']}%；语种分布：{langs}。")
+    highlights = build_highlights(rows, total, posts, sb, sev_counts, secondary, countries, products, topics)
 
     return {
         "title": "舆论监控周报（官网论坛）",
@@ -298,20 +273,229 @@ def pick_quotes(rows, limit=6):
         th = str(x.get("主贴编号") or x.get("记录编号"))
         if th not in seen_threads:
             chosen.append(x); break
+    return [row_to_quote(x) for x in chosen]
+
+def row_to_quote(x):
+    text = x.get("_clean") or clean_text(x.get("原文"))
+    if len(text) > 420:
+        text = text[:420].rstrip() + "…"
+    return {
+        "id": x.get("记录编号"), "language": x.get("_lg") or "", "severity": sev(x), "sentiment": x.get("情绪") or "",
+        "likes": likes(x), "date": day_of(x.get("发布时间")),
+        "url": x.get("链接") or x.get("主贴链接") or "",
+        "original": text,
+        "summary_zh": clean_text(x.get("语义分析"))[:260],
+        "products": x.get("_prods") if x.get("_prods") is not None else parse_products(x.get("涉及产品")),
+    }
+
+def is_official(x):
+    return str(x.get("官号相关信息") or "").strip().lower().startswith("official")
+
+def user_comments(rows):
+    """Non-official posts/comments long enough to quote, with a link to the thread."""
     out = []
-    for x in chosen:
-        text = x["_clean"]
-        if len(text) > 420:
-            text = text[:420].rstrip() + "…"
-        out.append({
-            "id": x.get("记录编号"), "language": x["_lg"], "severity": sev(x), "sentiment": x.get("情绪"),
-            "likes": likes(x), "date": day_of(x.get("发布时间")),
-            "url": x.get("链接") or x.get("主贴链接") or "",
-            "original": text,
-            "summary_zh": clean_text(x.get("语义分析"))[:260],
-            "products": x["_prods"],
-        })
+    for x in rows:
+        if is_official(x):
+            continue
+        text = x.get("_clean") or ""
+        url = x.get("链接") or x.get("主贴链接") or ""
+        if len(text) < 40 or not url:
+            continue
+        out.append(x)
     return out
+
+def _quote_rank(x):
+    neg_rank = 0 if (x.get("情绪") in NEG or sev(x) in ("S0", "S1", "S2")) else 1
+    return (neg_rank, SEV_RANK.get(sev(x), 9), -likes(x), -min(len(x.get("_clean") or ""), 400))
+
+def pick_highlight_quote(rows, predicate, used):
+    pool = []
+    for x in user_comments(rows):
+        rid = str(x.get("记录编号") or "")
+        if rid and rid in used:
+            continue
+        try:
+            ok = predicate(x)
+        except Exception:
+            ok = False
+        if ok:
+            pool.append(x)
+    if not pool:
+        return None
+    best = sorted(pool, key=_quote_rank)[0]
+    rid = str(best.get("记录编号") or "")
+    if rid:
+        used.add(rid)
+    return row_to_quote(best)
+
+def pack_highlight(text, quote):
+    if quote:
+        return {"text": text, "quote": quote}
+    return text
+
+def build_highlights(rows, total, posts, sb, sev_counts, secondary, countries, products, topics):
+    """String for the first point; later points carry one related non-official comment."""
+    specs = []
+    specs.append((
+        f"本周共 {total} 条内容（{posts} 个主贴、{total - posts} 条评论）。已分析的 {sb['analyzed']} 条中，负向情绪占 {sb['negative_pct']}%，正向占 {sb['positive_pct']}%；S0 {sev_counts.get('S0', 0)} 条，S1 {sev_counts.get('S1', 0)} 条。",
+        [],
+    ))
+    if secondary:
+        names = [s["name"] for s in secondary[:3]]
+        name_set = set(names)
+        tops = "、".join(f"“{s['name']}”{s['count']} 条" for s in secondary[:3])
+        specs.append((
+            f"技术与体验类问题居前：{tops}。",
+            [lambda x, name_set=name_set: bool(set(secondary_parts(x.get("二级分类"))) & name_set)],
+        ))
+    lang_c = [c for c in countries if c["group"] in LG_ORDER and c["count"] >= 30]
+    if lang_c:
+        worst = max(lang_c, key=lambda c: c["negative_pct"])
+        big = max(lang_c, key=lambda c: c["count"])
+        wi = "、".join(s["name"] for s in worst["top_issues"][:2]) or "—"
+        issue_names = {s["name"] for s in worst["top_issues"][:2]}
+        preds = []
+        if issue_names:
+            preds.append(lambda x, lg=worst["group"], names=issue_names: x.get("_lg") == lg and bool(set(secondary_parts(x.get("二级分类"))) & names))
+        preds.append(lambda x, lg=worst["group"]: x.get("_lg") == lg)
+        specs.append((
+            f"语种维度：{big['label']}声量最大（{big['count']} 条，占 {big['share_pct']}%）；{worst['label']}负向占比最高（{worst['negative_pct']}%），主要问题是{wi}。",
+            preds,
+        ))
+    prod_c = [p for p in products if p["count"] >= 30]
+    if prod_c:
+        wp = max(prod_c, key=lambda p: p["negative_pct"])
+        pi = "、".join(s["name"] for s in wp["top_issues"][:2]) or "—"
+        issue_names = {s["name"] for s in wp["top_issues"][:2]}
+        preds = []
+        if issue_names:
+            preds.append(lambda x, name=wp["name"], names=issue_names: name in (x.get("_prods") or []) and bool(set(secondary_parts(x.get("二级分类"))) & names))
+        preds.append(lambda x, name=wp["name"]: name in (x.get("_prods") or []))
+        specs.append((
+            f"产品维度：{wp['name']} 负向占比最高（{wp['negative_pct']}%，提及 {wp['count']} 条），主要问题是{pi}。",
+            preds,
+        ))
+    hot = sorted([t for t in topics if t["count"] >= 10], key=lambda t: -t["count"])
+    if hot:
+        t = hot[0]
+        extra = ""
+        if t["versions"]:
+            extra = "（" + "、".join(f"{v['name']} {v['count']} 条" for v in t["versions"]) + "）"
+        langs = "、".join(f"{k} {v}" for k, v in list(t["by_language"].items())[:3])
+        pat = dict(TOPICS).get(t["name"])
+        preds = []
+        if pat:
+            preds.append(lambda x, pat=pat: bool(re.search(pat, x.get("_clean") or "", re.I)))
+        specs.append((
+            f"话题监测：“{t['name']}”被提及 {t['count']} 条{extra}，其中负向 {t['negative_pct']}%；语种分布：{langs}。",
+            preds,
+        ))
+    used = set()
+    highlights = []
+    for text, preds in specs:
+        quote = None
+        if highlights:
+            for pred in preds:
+                quote = pick_highlight_quote(rows, pred, used)
+                if quote:
+                    break
+        highlights.append(pack_highlight(text, quote))
+    return highlights
+
+def _score_row_for_highlight(text, row, product_names):
+    score = 0
+    clean = row.get("_clean") or ""
+    versions = {v.lower().lstrip("v") for v in re.findall(r"v?\d+\.\d{1,2}\.\d{1,2}", text, re.I)}
+    row_versions = {v.lower().lstrip("v") for v in re.findall(r"v?\d+\.\d{1,2}\.\d{1,2}", clean, re.I)}
+    if versions and versions & row_versions:
+        score += 6
+    for label, pat in TOPICS:
+        parts = [label] + [p.strip() for p in label.split("/")]
+        if any(p and p in text for p in parts) and re.search(pat, clean, re.I):
+            score += 5
+    for name in product_names:
+        if name and name in text and name in (row.get("_prods") or []):
+            score += 5
+    for lg in LG_ORDER:
+        if lg in text and row.get("_lg") == lg:
+            score += 3
+    issues = re.findall(r"[“\"]([^”\"]{2,40})[”\"]", text)
+    parts = set(secondary_parts(row.get("二级分类")))
+    for issue in issues:
+        if issue in parts or issue in clean:
+            score += 4
+    return score
+
+def fill_missing_highlight_quotes(highlights, rows, products):
+    """Attach a related comment under later points that do not already have one."""
+    product_names = [p.get("name") for p in products or [] if isinstance(p, dict) and p.get("name")]
+    normalized = []
+    for h in highlights or []:
+        if isinstance(h, dict):
+            quote = h.get("quote") if isinstance(h.get("quote"), dict) else None
+            normalized.append({"text": str(h.get("text") or ""), "quote": quote})
+        else:
+            normalized.append({"text": str(h), "quote": None})
+    if normalized:
+        normalized[0]["quote"] = None
+    used = set()
+    for h in normalized[1:]:
+        q = h.get("quote")
+        if q and q.get("id") not in (None, ""):
+            used.add(str(q.get("id")))
+    for h in normalized[1:]:
+        if h.get("quote"):
+            continue
+        best, best_score = None, 0
+        for x in user_comments(rows):
+            rid = str(x.get("记录编号") or "")
+            if rid and rid in used:
+                continue
+            score = _score_row_for_highlight(h["text"], x, product_names)
+            if score < 3:
+                continue
+            if best is None or score > best_score or (score == best_score and _quote_rank(x) < _quote_rank(best)):
+                best, best_score = x, score
+        if best is not None:
+            h["quote"] = row_to_quote(best)
+            rid = str(best.get("记录编号") or "")
+            if rid:
+                used.add(rid)
+    return [pack_highlight(h["text"], h.get("quote")) for h in normalized]
+
+def attach_curated_quotes(highlights, specs):
+    """Curated comments replace whatever the generator attached. Index is 1-based."""
+    normalized = []
+    for h in highlights or []:
+        if isinstance(h, dict):
+            quote = h.get("quote") if isinstance(h.get("quote"), dict) else None
+            normalized.append({"text": str(h.get("text") or ""), "quote": quote})
+        else:
+            normalized.append({"text": str(h), "quote": None})
+    for spec in specs or []:
+        if not isinstance(spec, dict) or not isinstance(spec.get("quote"), dict):
+            continue
+        idx = None
+        if spec.get("highlight_index") not in (None, ""):
+            try:
+                n = int(spec["highlight_index"])
+            except (TypeError, ValueError):
+                n = 0
+            if n > 1:
+                idx = n - 1
+        if idx is None:
+            prefix = str(spec.get("highlight_starts_with") or "")
+            if prefix:
+                for i, h in enumerate(normalized):
+                    if i and h["text"].startswith(prefix):
+                        idx = i
+                        break
+        if idx is None or idx <= 0 or idx >= len(normalized):
+            continue
+        normalized[idx]["quote"] = spec["quote"]
+    if normalized:
+        normalized[0]["quote"] = None
+    return [pack_highlight(h["text"], h.get("quote")) for h in normalized]
 
 def auto_window(today=None):
     today = today or dt.datetime.now(TZ).date()
@@ -322,14 +506,20 @@ def auto_window(today=None):
     return start.isoformat(), end.isoformat()
 
 def apply_curated(rep):
-    """Overlay hand-written highlights/quotes for a week, if a curated file exists."""
+    """Overlay hand-written highlights/quotes for a week, if a curated file exists.
+
+    highlight_quotes in that file win over comments the generator attached.
+    """
     p = os.path.join(ROOT, "data", "curated", f"{rep['week_id']}.json")
     if not os.path.exists(p):
         return rep
     cur = json.load(open(p, encoding="utf-8"))
-    for k in ("highlights", "quotes", "generated_by"):
+    for k in ("quotes", "generated_by"):
         if cur.get(k):
             rep[k] = cur[k]
+    if cur.get("highlights") or cur.get("highlight_quotes"):
+        base = cur["highlights"] if cur.get("highlights") else rep.get("highlights") or []
+        rep["highlights"] = attach_curated_quotes(base, cur.get("highlight_quotes"))
     for c in rep.get("countries", []):
         f = (cur.get("country_focus") or {}).get(c["group"])
         if f:
@@ -369,6 +559,7 @@ def main():
     # keep only rows inside window (defensive)
     rows = [r for r in rows if start <= day_of(r.get("发布时间")) <= end] or rows
     rep = apply_curated(build(rows, start, end))
+    rep["highlights"] = fill_missing_highlight_quotes(rep.get("highlights") or [], rows, rep.get("products") or [])
     out = os.path.join(ROOT, "data", "weeks", f"{rep['week_id']}.json")
     os.makedirs(os.path.dirname(out), exist_ok=True)
     json.dump(rep, open(out, "w", encoding="utf-8"), ensure_ascii=False, indent=2)

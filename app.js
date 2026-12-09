@@ -26,16 +26,25 @@ function hbars(el, rows, opts = {}) {
   }).join("");
 }
 
-function dailyChart(el, daily) {
-  const max = Math.max(1, ...daily.map((d) => d.count));
-  el.innerHTML = `<div class="daily">` + daily.map((d) => {
-    const h = (v) => Math.max(2, (v / max) * 150);
-    return `<div class="col"><div class="bars">
-      <div class="b" style="height:${h(d.count)}px;background:#c7d2fe"><span>${d.count}</span></div>
-      <div class="b" style="height:${h(d.negative)}px;background:var(--neg)"><span>${d.negative}</span></div>
-      <div class="b" style="height:${h(d.positive)}px;background:var(--pos)"><span>${d.positive}</span></div>
-    </div><div class="d">${esc(d.date.slice(5).replace("-", "/"))}</div></div>`;
-  }).join("") + `</div>`;
+function highlightQuote(q) {
+  if (!q || (!q.original && !q.url)) return "";
+  const tone = q.sentiment === "positive" ? "positive" : (q.sentiment || "").includes("negative") ? "negative" : "";
+  const flag = LANG_FLAG[q.language] || "";
+  const lang = q.language ? `<span>${flag} ${esc(q.language)}</span>` : "";
+  const link = q.url ? `<a href="${esc(q.url)}" target="_blank" rel="noopener">查看原帖</a>` : "";
+  return `<article class="quote hl-quote ${tone}">
+    <div class="meta">${lang}${sevPill(q.severity)}${link}</div>
+    ${q.original ? `<blockquote>${esc(q.original)}</blockquote>` : ""}
+    ${q.summary_zh ? `<div class="zh">${esc(q.summary_zh)}</div>` : ""}
+  </article>`;
+}
+
+function renderHighlights(list) {
+  return (list || []).map((h, i) => {
+    const text = typeof h === "string" ? h : (h && h.text) || "";
+    const quote = i > 0 && h && typeof h === "object" ? highlightQuote(h.quote) : "";
+    return `<li><p class="hl-text">${esc(text)}</p>${quote}</li>`;
+  }).join("");
 }
 
 function table(el, headers, rows) {
@@ -63,9 +72,7 @@ function render(r) {
     { k: "未完成分析", v: o.unanalyzed || 0, s: "条" },
   ].map((x) => `<div class="kpi ${x.c || ""}"><div class="k">${x.k}</div><div class="v">${esc(x.v)}</div><div class="s">${esc(x.s)}</div></div>`).join("");
 
-  $("highlights").innerHTML = (r.highlights || []).map((h) => `<li>${esc(h)}</li>`).join("");
-
-  dailyChart($("daily-chart"), r.daily || []);
+  $("highlights").innerHTML = renderHighlights(r.highlights);
 
   // country
   $("country-note").textContent = r.country_note || "";
