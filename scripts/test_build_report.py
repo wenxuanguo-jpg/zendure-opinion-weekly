@@ -85,8 +85,9 @@ def test_highlights_cover_s0_issues_topic_and_voc():
             sev="S1", likes=3, secondary="各个模式功能失效",
         ))
     rows.append(row(
-        81, "Hallo, ein Konkurrenzprodukt ist stabiler und unser SolarFlow faellt im Vergleich zurueck. " + LONG,
+        281, "Hallo, ein Konkurrenzprodukt ist stabiler und unser SolarFlow faellt im Vergleich zurueck. " + LONG,
         sev="S2", likes=28, primary="竞品相关", secondary="品牌不满", product="SolarFlow 2400 Pro",
+        summary="用户用德语展示一套方案并称其为 HEMS 的替代。定为S2。",
     ))
     rows.append(row(
         82, LONG + " gift card please", sev="S3", likes=40, secondary="礼品卡", primary="产品无关或社区治理",
@@ -106,20 +107,17 @@ def test_highlights_cover_s0_issues_topic_and_voc():
     assert "语种维度：" not in joined
     assert "产品维度：" not in joined
     assert "话题监测：" not in joined
-    assert texts[1].startswith("高风险差评：")
-    assert "非官号 S0 有 1 条" in texts[1]
-    assert "过热熔化" in texts[1]
-    assert "熔化" in texts[1]
-    q1 = hs[1]["quote"]
-    assert q1["severity"] == "S0" and q1["id"] == 1
-    assert q1["url"].startswith("https://")
-    assert any(t.startswith("最集中的核心问题") for t in texts)
-    assert any(t.startswith("监测话题") and "固件版本" in t for t in texts)
-    assert any(t.startswith("高赞声音") and "28 赞" in t for t in texts)
-    assert not any(t.startswith("另一条高负向话题") for t in texts)
-    voc = next(h for h in hs if isinstance(h, dict) and h["text"].startswith("高赞声音"))
-    assert voc["quote"]["id"] == 81
-    assert voc["quote"]["url"].startswith("https://community.zendure.com/")
+    assert texts[0].startswith("整体偏负面")
+    assert "S0 有 2 条" in texts[0] and "S1 有" in texts[0]
+    for banned in ("高风险差评", "监测话题", "高赞声音", "语种维度", "产品维度", "好评晒单"):
+        assert banned not in joined, banned
+    assert any("固件 V2.1.0 是本周最大的话题" in t for t in texts)
+    assert any(t.startswith("充放电策略和待机问题") for t in texts)
+    assert any("过热熔化" in t and "S0" in t for t in texts)
+    assert any("HEMS 的替代" in t for t in texts)
+    q_ids = [h["quote"]["id"] for h in hs if isinstance(h, dict) and h.get("quote")]
+    assert 1 in q_ids and 281 in q_ids
+    assert all((h.get("quote") or {}).get("url", "").startswith("https://") for h in hs if isinstance(h, dict) and h.get("quote"))
 
 
 def test_no_s0_uses_s1_and_can_add_a_second_topic():
@@ -141,10 +139,12 @@ def test_no_s0_uses_s1_and_can_add_a_second_topic():
         ))
     report = mod.build(rows, "2026-12-11", "2026-12-17")
     texts = [h if isinstance(h, str) else h["text"] for h in report["highlights"]]
-    assert texts[1].startswith("高风险差评：")
-    assert "没有非官号 S0" in texts[1]
-    assert "SolarFlow 2400 AC" in texts[1]
-    assert any(t.startswith("另一条高负向话题") for t in texts)
+    assert texts[0].startswith("整体偏负面")
+    assert "S0 有 0 条" in texts[0]
+    joined = "\n".join(texts)
+    assert "高风险差评" not in joined and "监测话题" not in joined
+    assert any("固件 V2.1.0" in t for t in texts)
+    assert any("待机" in t for t in texts)
 
 
 def test_curated_week_is_preserved():
@@ -210,11 +210,11 @@ def test_broken_s0_labels_and_voc_descriptions():
         rows.append(row(100 + i, LONG + " mode " + str(i), sev="S2", secondary="各个模式功能失效"))
     report = mod.build(rows, "2026-12-11", "2026-12-17")
     texts = [h if isinstance(h, str) else h["text"] for h in report["highlights"]]
-    assert "连接插头过热烧熔" in texts[1]
-    assert "（硬件" not in texts[1] and "图片上传" not in texts[1]
-    assert "因此按" not in texts[1] and "第四台 AB300。" not in texts[1]
-    assert "绝缘层已熔化" in texts[1]
-    assert report["highlights"][1]["quote"]["id"] == 9
+    risk = next(t for t in texts if "S0" in t and "连接插头过热烧熔" in t)
+    assert "（硬件" not in risk and "图片上传" not in risk
+    assert "因此按" not in risk and "第四台 AB300。" not in risk
+    assert "绝缘层已熔化" in risk
+    assert any(isinstance(h, dict) and (h.get("quote") or {}).get("id") == 9 for h in report["highlights"])
     voc = next(t for t in texts if t.startswith("高赞声音"))
     assert "33 赞，德语用户展示以SolarFlow实现100%离网" in voc
     assert "26 赞，德语用户展示Shelly Multi Device Suite并称其为“HEMS的替代方案”" in voc

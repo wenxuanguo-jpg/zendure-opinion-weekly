@@ -1,0 +1,79 @@
+{
+  "generated_by": "人工整理",
+  "highlights": [
+    "整体偏负面。已分析的 2051 条里，负向情绪占 27%，正向占 15%。最高风险的 S0 有 2 条，S1 有 64 条。",
+    "固件 V2.1.0 仍是本周最大的版本话题。固件相关讨论共 108 条，其中提到 V2.1.0 的有 54 条，负向占 44%，德语用户最多。用户主要反映升级后待机和不放电的问题还在：有人说 SolarFlow 2400 Pro 更新到 V2.1.0 后系统已经两个月不正常，并提到可能要求退款；也有人说更新后一遇到用电高峰就进入待机。",
+    "模式失效、充放电策略和待机仍是技术类投诉的主体。“各个模式功能失效”117 条，“充放电策略与逻辑异常”91 条，“设备不放电、卡在待机”69 条。待机或不放电相关讨论 58 条，负向占 51%，法语用户最多。有用户说更新后 Auto、Zenki 和 TOU 模式都不按设定执行，Tempo 红色电价日要清晨起来确认电池有没有开始放电。产品里 SolarFlow 4000 Mix Pro 负向占比最高，为 51%，主要也是不放电、卡在待机。",
+    "本周两条 S0 都是连接部位过热烧熔。德语用户发现 2400 与 AB3000X 之间的插头触点绝缘层已经熔化，设备使用还不到半年；法语用户也提到 2400AC 与电池之间的连接件在停止充电时烧熔。条数不多，但是安全隐患。",
+    "高赞讨论里有两条值得单独看。一条 26 赞，德语用户把 Shelly Multi Device Suite 当作 HEMS 的替代方案来介绍。另一条 25 赞，法语用户询问 SolarFlow 2400 AC 是否已经彻底缺货停产，后续生产和升级是否还会继续。"
+  ],
+  "highlight_quotes": [
+    {
+      "highlight_index": 2,
+      "quote": {
+        "id": "2775627",
+        "language": "法语",
+        "severity": "S1",
+        "sentiment": "negative",
+        "likes": 21,
+        "date": "2026-12-11",
+        "url": "https://community.zendure.com/d/34995",
+        "original": "Encore des problèmes de Veille de la batterie Mise a jour v2.1.0 sf 2400 pro Client Zendure depuis 3 mois cela fait 2 mois que le système ne fonctionne pas même avec la dernière mise à jour v2.1.0 . Y a-t-il d'autre personne dans mon cas ? Je pense que cela va finir en demande de remboursement c",
+        "summary_zh": "用户用法语描述 sf 2400 pro 在固件 v2.1.0 下电池待机/放电问题持续存在、系统长期不可用，属于关键功能失效，且已出现退款意向，因此按 S1 处理并需要人工跟进。核心诉求仍是技术排查，但风险已超出普通咨询。",
+        "products": [
+          "SolarFlow 2400 Pro"
+        ]
+      }
+    },
+    {
+      "highlight_index": 3,
+      "quote": {
+        "id": "2799179",
+        "language": "法语",
+        "severity": "S1",
+        "sentiment": "negative",
+        "likes": 1,
+        "date": "2026-12-12",
+        "url": "https://community.zendure.com/d/35046/7",
+        "original": "Moi aussi j’ai le même problème en auto, en zenki et en TOU depuis la MAJ … obligé de se réveiller à 6h du mat’ les jours rouges pour être sur que la batterie bascule bien en déchargement …",
+        "summary_zh": "用户以法语跟帖，表示与楼主相同：更新后 Auto、Zenki、TOU 模式均无法按设定执行，需人工在清晨确认电池是否进入放电。该问题已由多名用户复现，涉及关键功能失效，符合批量性质量问题，判为 S1，需人工介入并升级处理。消息中未提及任何具体型号，预匹配的 HEMS 2.0 为系统猜测，不纳入产品列表。",
+        "products": []
+      }
+    },
+    {
+      "highlight_index": 4,
+      "quote": {
+        "id": "2834375",
+        "language": "德语",
+        "severity": "S0",
+        "sentiment": "negative",
+        "likes": 1,
+        "date": "2026-12-14",
+        "url": "https://community.zendure.com/d/35105/9",
+        "original": "Hallo, zu meinem Entsetzen ist tatsächlich an der Steckverbindung zwischen dem 2400 und dem ab3000x die Isolierung an einem Kontakt weggeschmolzen. Das Gerät ist kein halbes Jahr alt und ich habe mir letzte Woche noch einen vierten ab3000x bestellt? Ich würde gerne Bilder hochladen, weiß aber leider nicht wie?",
+        "summary_zh": "用户反馈 2400 与 AB3000X 之间的连接插头触点绝缘层已熔化，属于过热导致的硬件损坏，存在起火与财产损失风险，且用户上周还追加订购了第四台 AB3000X，因此按安全隐患处理为 S0。次要诉求是希望上传图片但不知如何操作。",
+        "products": [
+          "SolarFlow 2400 AC",
+          "AB3000X"
+        ]
+      }
+    },
+    {
+      "highlight_index": 5,
+      "quote": {
+        "id": "2819558",
+        "language": "德语",
+        "severity": "S2",
+        "sentiment": "neutral",
+        "likes": 26,
+        "date": "2026-12-14",
+        "url": "https://community.zendure.com/d/35117",
+        "original": "(Not another HA Tool) Intro - der HEMS Ersatz Für alle Newcomer, 9 Anbei ein Bild des Gesamtproduktes: Shelly Multi Device Suite Die Suite kann alles was",
+        "summary_zh": "用户用德语展示Shelly Multi Device Suite并称其为“HEMS的替代方案”，还以“(Sorry Z…)”暗示Zendure HEMS功能不足，同时构成竞品推荐与对比。属具体竞品功能对比，需客观回应，但暂无明显放弃Zendure或群体转向迹象，定为S2。",
+        "products": [
+          "HEMS 2.0"
+        ]
+      }
+    }
+  ]
+}

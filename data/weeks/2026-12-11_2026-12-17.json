@@ -4,7 +4,7 @@
   "range_start": "2026-12-11",
   "range_end": "2026-12-17",
   "generated_at": "2026-12-17T15:35:37+08:00",
-  "generated_by": "auto",
+  "generated_by": "人工整理",
   "overview": {
     "total": 2056,
     "posts": 277,
@@ -28,9 +28,41 @@
     "positive_pct": 15
   },
   "highlights": [
-    "本周共 2056 条内容（277 个主贴、1779 条评论）。已分析的 2051 条中，负向情绪占 27%，正向占 15%；S0 2 条，S1 64 条。",
+    "整体偏负面。已分析的 2051 条里，负向情绪占 27%，正向占 15%。最高风险的 S0 有 2 条，S1 有 64 条。",
     {
-      "text": "高风险差评：本周非官号 S0 有 2 条，涉及 SolarFlow 2400 AC、AB3000X，语种上 法语 1、德语 1。核心风险是连接插头过热烧熔（2 条）。代表反馈：德语用户反馈 2400 与 AB3000X 之间的连接插头触点绝缘层已熔化。",
+      "text": "固件 V2.1.0 仍是本周最大的版本话题。固件相关讨论共 108 条，其中提到 V2.1.0 的有 54 条，负向占 44%，德语用户最多。用户主要反映升级后待机和不放电的问题还在：有人说 SolarFlow 2400 Pro 更新到 V2.1.0 后系统已经两个月不正常，并提到可能要求退款；也有人说更新后一遇到用电高峰就进入待机。",
+      "quote": {
+        "id": "2775627",
+        "language": "法语",
+        "severity": "S1",
+        "sentiment": "negative",
+        "likes": 21,
+        "date": "2026-12-11",
+        "url": "https://community.zendure.com/d/34995",
+        "original": "Encore des problèmes de Veille de la batterie Mise a jour v2.1.0 sf 2400 pro Client Zendure depuis 3 mois cela fait 2 mois que le système ne fonctionne pas même avec la dernière mise à jour v2.1.0 . Y a-t-il d'autre personne dans mon cas ? Je pense que cela va finir en demande de remboursement c",
+        "summary_zh": "用户用法语描述 sf 2400 pro 在固件 v2.1.0 下电池待机/放电问题持续存在、系统长期不可用，属于关键功能失效，且已出现退款意向，因此按 S1 处理并需要人工跟进。核心诉求仍是技术排查，但风险已超出普通咨询。",
+        "products": [
+          "SolarFlow 2400 Pro"
+        ]
+      }
+    },
+    {
+      "text": "模式失效、充放电策略和待机仍是技术类投诉的主体。“各个模式功能失效”117 条，“充放电策略与逻辑异常”91 条，“设备不放电、卡在待机”69 条。待机或不放电相关讨论 58 条，负向占 51%，法语用户最多。有用户说更新后 Auto、Zenki 和 TOU 模式都不按设定执行，Tempo 红色电价日要清晨起来确认电池有没有开始放电。产品里 SolarFlow 4000 Mix Pro 负向占比最高，为 51%，主要也是不放电、卡在待机。",
+      "quote": {
+        "id": "2799179",
+        "language": "法语",
+        "severity": "S1",
+        "sentiment": "negative",
+        "likes": 1,
+        "date": "2026-12-12",
+        "url": "https://community.zendure.com/d/35046/7",
+        "original": "Moi aussi j’ai le même problème en auto, en zenki et en TOU depuis la MAJ … obligé de se réveiller à 6h du mat’ les jours rouges pour être sur que la batterie bascule bien en déchargement …",
+        "summary_zh": "用户以法语跟帖，表示与楼主相同：更新后 Auto、Zenki、TOU 模式均无法按设定执行，需人工在清晨确认电池是否进入放电。该问题已由多名用户复现，涉及关键功能失效，符合批量性质量问题，判为 S1，需人工介入并升级处理。消息中未提及任何具体型号，预匹配的 HEMS 2.0 为系统猜测，不纳入产品列表。",
+        "products": []
+      }
+    },
+    {
+      "text": "本周两条 S0 都是连接部位过热烧熔。德语用户发现 2400 与 AB3000X 之间的插头触点绝缘层已经熔化，设备使用还不到半年；法语用户也提到 2400AC 与电池之间的连接件在停止充电时烧熔。条数不多，但是安全隐患。",
       "quote": {
         "id": "2834375",
         "language": "德语",
@@ -48,39 +80,7 @@
       }
     },
     {
-      "text": "最集中的核心问题是“各个模式功能失效”117 条、“充放电策略与逻辑异常”91 条、“智能电表数据异常/不响应”75 条。产品上 SolarFlow 2400 AC+、Zendure Smart Meter 3CT 更集中，语种上 法语、德语 更多。",
-      "quote": {
-        "id": "2799179",
-        "language": "法语",
-        "severity": "S1",
-        "sentiment": "negative",
-        "likes": 1,
-        "date": "2026-12-12",
-        "url": "https://community.zendure.com/d/35046/7",
-        "original": "Moi aussi j’ai le même problème en auto, en zenki et en TOU depuis la MAJ … obligé de se réveiller à 6h du mat’ les jours rouges pour être sur que la batterie bascule bien en déchargement …",
-        "summary_zh": "用户以法语跟帖，表示与楼主相同：更新后 Auto、Zenki、TOU 模式均无法按设定执行，需人工在清晨确认电池是否进入放电。该问题已由多名用户复现，涉及关键功能失效，符合批量性质量问题，判为 S1，需人工介入并升级处理。消息中未提及任何具体型号，预匹配的 HEMS 2.0 为系统猜测，不纳入产品列表。",
-        "products": []
-      }
-    },
-    {
-      "text": "监测话题：“固件版本”108 条，负向 44%。版本上 V2.1.0 54 条、V7.3.0 28 条、V2.0.5 17 条。语种以德语 51、法语 29、荷兰语 19为主。",
-      "quote": {
-        "id": "2775627",
-        "language": "法语",
-        "severity": "S1",
-        "sentiment": "negative",
-        "likes": 21,
-        "date": "2026-12-11",
-        "url": "https://community.zendure.com/d/34995",
-        "original": "Encore des problèmes de Veille de la batterie Mise a jour v2.1.0 sf 2400 pro Client Zendure depuis 3 mois cela fait 2 mois que le système ne fonctionne pas même avec la dernière mise à jour v2.1.0 . Y a-t-il d'autre personne dans mon cas ? Je pense que cela va finir en demande de remboursement c",
-        "summary_zh": "用户用法语描述 sf 2400 pro 在固件 v2.1.0 下电池待机/放电问题持续存在、系统长期不可用，属于关键功能失效，且已出现退款意向，因此按 S1 处理并需要人工跟进。核心诉求仍是技术排查，但风险已超出普通咨询。",
-        "products": [
-          "SolarFlow 2400 Pro"
-        ]
-      }
-    },
-    {
-      "text": "高赞声音：33 赞，德语用户展示以SolarFlow实现100%离网、锯切15立方米柴火的实践成果、26 赞，德语用户展示Shelly Multi Device Suite并称其为“HEMS的替代方案”、25 赞，法语用户围绕 SolarFlow 2400 AC 的供货状态、是否停产以及后续生产与升级支持提出购买前咨询。",
+      "text": "高赞讨论里有两条值得单独看。一条 26 赞，德语用户把 Shelly Multi Device Suite 当作 HEMS 的替代方案来介绍。另一条 25 赞，法语用户询问 SolarFlow 2400 AC 是否已经彻底缺货停产，后续生产和升级是否还会继续。",
       "quote": {
         "id": "2819558",
         "language": "德语",
