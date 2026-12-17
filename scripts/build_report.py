@@ -4,7 +4,7 @@
 Usage:
   python scripts/build_report.py --start 2026-12-02 --end 2026-12-09            # fetch via API (needs COMMRES_ADMIN_TOKEN)
   python scripts/build_report.py --start 2026-12-02 --end 2026-12-09 --xlsx week.xlsx
-  python scripts/build_report.py --auto                                         # previous Fri..Thu window, Asia/Shanghai
+  python scripts/build_report.py --auto                                         # latest Fri..Thu window ending on or before today, Asia/Shanghai
 """
 import argparse, collections, datetime as dt, html, io, json, os, re, sys, time
 from zoneinfo import ZoneInfo
@@ -516,10 +516,10 @@ def attach_curated_quotes(highlights, specs):
 
 def auto_window(today=None):
     today = today or dt.datetime.now(TZ).date()
-    # most recent Friday on or before today
-    fri = today - dt.timedelta(days=(today.weekday() - 4) % 7)
-    start = fri - dt.timedelta(days=7)
-    end = fri - dt.timedelta(days=1)
+    # most recent Thursday on or before today; window is that Friday-to-Thursday week
+    thu = today - dt.timedelta(days=(today.weekday() - 3) % 7)
+    start = thu - dt.timedelta(days=6)
+    end = thu
     return start.isoformat(), end.isoformat()
 
 def apply_curated(rep):
