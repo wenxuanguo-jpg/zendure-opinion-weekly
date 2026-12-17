@@ -24,8 +24,21 @@ h1{margin:0;font-size:30px;line-height:1.25}
 .kpi .v{font-size:28px;font-weight:700;margin-top:2px;font-variant-numeric:tabular-nums}
 .kpi .s{font-size:12px;color:var(--muted)}
 .kpi.neg .v{color:var(--neg)} .kpi.pos .v{color:var(--pos)} .kpi.risk .v{color:var(--s0)}
+.dims{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.dim{background:#fafbfe;border:1px solid var(--line);border-radius:12px;padding:12px 14px;min-width:0}
+.dim-h{display:flex;justify-content:space-between;align-items:baseline;gap:8px;margin-bottom:4px}
+.dim-h h3{margin:0;font-size:15px}
+.dim-h a{font-size:12px;white-space:nowrap}
+.dim-list{list-style:none;margin:0;padding:0}
+.dim-list li{display:flex;align-items:center;gap:8px;padding:6px 0;border-bottom:1px solid var(--line);font-size:13px}
+.dim-list li:last-child{border-bottom:0}
+.dim-list .nm{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:500}
+.dim-meta{color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap;font-size:12px}
+.dim-call{margin:8px 0 0;font-size:12px;line-height:1.45;color:#374151;background:#fff;border:1px solid var(--line);border-radius:8px;padding:6px 8px}
+.dim-tag{display:inline-block;margin-left:6px;padding:0 6px;border-radius:999px;background:var(--accent-soft);color:var(--accent);font-size:11px;font-weight:600;white-space:nowrap}
 .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px 24px;margin-bottom:20px}
-h2{margin:0 0 14px;font-size:20px;display:flex;align-items:center;gap:10px}
+h2{margin:0 0 14px;font-size:20px;display:flex;align-items:center;gap:10px;scroll-margin-top:72px}
+h2.plain{font-size:18px}
 h2 .num{display:inline-flex;width:28px;height:28px;border-radius:8px;background:var(--accent-soft);color:var(--accent);align-items:center;justify-content:center;font-size:14px}
 h3{font-size:15px;margin:14px 0 8px;color:#374151}
 .note{margin:-6px 0 14px;color:var(--muted);font-size:13px}
@@ -65,7 +78,7 @@ td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 footer{max-width:1180px;margin:0 auto;padding:0 24px 32px;display:flex;justify-content:space-between;gap:12px;color:var(--muted);font-size:12px;flex-wrap:wrap}
 @media (max-width:900px){
   .kpis{grid-template-columns:repeat(3,1fr)}
-  .two-col,.quotes{grid-template-columns:1fr}
+  .dims,.two-col,.quotes{grid-template-columns:1fr}
   .hero{flex-direction:column;align-items:flex-start}
   .hero-meta{text-align:left}
 }

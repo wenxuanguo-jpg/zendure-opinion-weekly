@@ -39,6 +39,49 @@ function highlightQuote(q) {
   </article>`;
 }
 
+function dimColumn(title, href, rows, callout) {
+  const body = rows.length
+    ? `<ul class="dim-list">${rows.join("")}</ul>`
+    : `<p class="note">暂无</p>`;
+  const note = callout ? `<p class="dim-call">${callout}</p>` : "";
+  return `<div class="dim"><div class="dim-h"><h3>${esc(title)}</h3><a href="${esc(href)}">详情 ↓</a></div>${body}${note}</div>`;
+}
+
+function renderDims(r) {
+  const order = ["法语", "德语", "荷兰语", "英语"];
+  const langs = order.map((g) => (r.countries || []).find((c) => c.group === g)).filter(Boolean);
+  const langRows = langs.map((c) => `<li><span class="nm" title="${esc(c.label || c.group)}">${esc(c.label || c.group)}</span><span class="dim-meta">${c.count} · ${c.share_pct}%</span>${pctPill(c.negative_pct, "neg")}</li>`);
+  let langCall = "";
+  if (langs.length) {
+    const byVol = langs.reduce((a, b) => (b.count > a.count ? b : a));
+    const byNeg = langs.reduce((a, b) => (b.negative_pct > a.negative_pct || (b.negative_pct === a.negative_pct && b.count > a.count) ? b : a));
+    langCall = `声量最高 ${esc(byVol.group)} ${byVol.count} 条 · 负向最高 ${esc(byNeg.group)} ${byNeg.negative_pct}%`;
+  }
+
+  const prods = [...(r.products || [])].sort((a, b) => b.count - a.count);
+  const prodRows = prods.slice(0, 5).map((p) => `<li><span class="nm" title="${esc(p.name)}">${esc(p.name)}</span><span class="dim-meta">${p.count}</span>${pctPill(p.negative_pct, "neg")}</li>`);
+  let prodCall = "";
+  if (prods.length) {
+    const eligible = prods.filter((p) => p.count >= 30);
+    const pool = eligible.length ? eligible : prods;
+    const worst = pool.reduce((a, b) => (b.negative_pct > a.negative_pct || (b.negative_pct === a.negative_pct && b.count > a.count) ? b : a));
+    prodCall = `负向最高 ${esc(worst.name)} ${worst.negative_pct}%（${worst.count} 条）`;
+  }
+
+  const topics = [...(r.topics || [])].sort((a, b) => (b.count || 0) - (a.count || 0));
+  const topicRows = topics.map((t) => {
+    const ver = t.name === "固件版本" && (t.versions || [])[0];
+    const tag = ver ? `<span class="dim-tag">${esc(ver.name)}</span>` : "";
+    return `<li><span class="nm">${esc(t.name)}${tag}</span><span class="dim-meta">${t.count}</span>${pctPill(t.negative_pct, "neg")}</li>`;
+  });
+
+  $("dims").innerHTML = [
+    dimColumn("语种 / 国家", "#h-country", langRows, langCall),
+    dimColumn("产品维度", "#h-product", prodRows, prodCall),
+    dimColumn("话题标签", "#h-topics", topicRows, ""),
+  ].join("");
+}
+
 function renderHighlights(list) {
   return (list || []).map((h, i) => {
     const text = typeof h === "string" ? h : (h && h.text) || "";
@@ -72,6 +115,7 @@ function render(r) {
     { k: "未完成分析", v: o.unanalyzed || 0, s: "条" },
   ].map((x) => `<div class="kpi ${x.c || ""}"><div class="k">${x.k}</div><div class="v">${esc(x.v)}</div><div class="s">${esc(x.s)}</div></div>`).join("");
 
+  renderDims(r);
   $("highlights").innerHTML = renderHighlights(r.highlights);
 
   // country

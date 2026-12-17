@@ -140,11 +140,22 @@ def sentiment_block(rows):
     return {"analyzed": len(an), "negative": neg, "positive": pos,
             "negative_pct": pct(neg, len(an)), "positive_pct": pct(pos, len(an))}
 
-def top_secondary(rows, n=3, exclude=("无关闲聊",)):
+# Positive or off-topic labels are not product problems. Keep them out of issue rankings.
+NON_ISSUE_CATS = {
+    "无关闲聊", "礼品卡", "好评晒单", "品牌认可", "品牌赞美", "正向评价",
+    "感谢/鼓励", "社区互动", "官方活动", "抽奖/福利",
+}
+NON_ISSUE_PRIMARY = {"正向产品或品牌评价", "产品无关或社区治理"}
+
+def top_secondary(rows, n=3, exclude=()):
+    """Most common real issue labels. Skips praise, chit-chat, and non-issue primaries."""
+    skip = set(NON_ISSUE_CATS) | set(exclude or ())
     c = collections.Counter()
     for x in rows:
+        if str(x.get("一级分类") or "").strip() in NON_ISSUE_PRIMARY:
+            continue
         for p in set(secondary_parts(x.get("二级分类"))):
-            if p not in exclude:
+            if p and p not in skip:
                 c[p] += 1
     return [{"name": k, "count": v} for k, v in c.most_common(n)]
 
@@ -308,7 +319,7 @@ def row_to_quote(x):
 def is_official(x):
     return str(x.get("官号相关信息") or "").strip().lower().startswith("official")
 
-def user_comments(rows):
+def user_comments(rows, min_len=40):
     """Non-official posts/comments long enough to quote, with a link to the thread."""
     out = []
     for x in rows:
@@ -316,7 +327,7 @@ def user_comments(rows):
             continue
         text = x.get("_clean") or ""
         url = x.get("链接") or x.get("主贴链接") or ""
-        if len(text) < 40 or not url:
+        if len(text) < min_len or not url:
             continue
         out.append(x)
     return out
@@ -325,9 +336,9 @@ def _quote_rank(x):
     neg_rank = 0 if (x.get("情绪") in NEG or sev(x) in ("S0", "S1", "S2")) else 1
     return (neg_rank, SEV_RANK.get(sev(x), 9), -likes(x), -min(len(x.get("_clean") or ""), 400))
 
-def pick_highlight_quote(rows, predicate, used):
+def pick_highlight_quote(rows, predicate, used, min_len=40):
     pool = []
-    for x in user_comments(rows):
+    for x in user_comments(rows, min_len=min_len):
         rid = str(x.get("记录编号") or "")
         if rid and rid in used:
             continue
@@ -350,73 +361,155 @@ def pack_highlight(text, quote):
         return {"text": text, "quote": quote}
     return text
 
+def _fmt_issues(items, n=3):
+    return "、".join(f"“{s['name']}”{s['count']} 条" for s in (items or [])[:n])
+
+def _top_products(rows, n=3):
+    c = collections.Counter()
+    for x in rows:
+        for p in set(x.get("_prods") or []):
+            if p:
+                c[p] += 1
+    return c.most_common(n)
+
+def _top_langs(rows, n=3):
+    c = collections.Counter(x.get("_lg") for x in rows if x.get("_lg") in LG_ORDER)
+    return c.most_common(n)
+
+def _voc_bucket(x):
+    sec = set(secondary_parts(x.get("二级分类")))
+    pri = str(x.get("一级分类") or "").strip()
+    if pri == "竞品相关" or "竞品相关" in sec:
+        return "竞品/替代"
+    if pri in NON_ISSUE_PRIMARY or sec & {"好评晒单", "品牌认可", "品牌赞美", "正向评价"}:
+        return "好评与认可"
+    if pri == "售前咨询" or any(("咨询" in s or "需求" in s or "功能建议" in s) for s in sec):
+        return "购买与功能需求"
+    if x.get("情绪") in NEG or sev(x) in ("S0", "S1", "S2"):
+        return "产品与体验不满"
+    return "其他讨论"
+
+def _topic_blurb(t):
+    extra = ""
+    if t.get("versions"):
+        extra = "版本上 " + "、".join(f"{v['name']} {v['count']} 条" for v in t["versions"][:3]) + "。"
+    langs = "、".join(f"{k} {v}" for k, v in list((t.get("by_language") or {}).items())[:3])
+    lang_bit = f"语种以{langs}为主。" if langs else ""
+    return f"“{t['name']}”{t['count']} 条，负向 {t.get('negative_pct', 0)}%。{extra}{lang_bit}"
+
+def _topic_preds(t):
+    pat = dict(TOPICS).get(t.get("name") or "")
+    preds = []
+    if pat:
+        preds.append(lambda x, pat=pat: (x.get("情绪") in NEG or sev(x) in ("S0", "S1", "S2")) and bool(re.search(pat, x.get("_clean") or "", re.I)))
+        preds.append(lambda x, pat=pat: bool(re.search(pat, x.get("_clean") or "", re.I)))
+    return preds
+
 def build_highlights(rows, total, posts, sb, sev_counts, secondary, countries, products, topics):
-    """String for the first point; later points carry one related non-official comment."""
-    specs = []
-    specs.append((
-        f"本周共 {total} 条内容（{posts} 个主贴、{total - posts} 条评论）。已分析的 {sb['analyzed']} 条中，负向情绪占 {sb['negative_pct']}%，正向占 {sb['positive_pct']}%；S0 {sev_counts.get('S0', 0)} 条，S1 {sev_counts.get('S1', 0)} 条。",
-        [],
-    ))
-    if secondary:
-        names = [s["name"] for s in secondary[:3]]
-        name_set = set(names)
-        tops = "、".join(f"“{s['name']}”{s['count']} 条" for s in secondary[:3])
-        specs.append((
-            f"技术与体验类问题居前：{tops}。",
-            [lambda x, name_set=name_set: bool(set(secondary_parts(x.get("二级分类"))) & name_set)],
-        ))
-    lang_c = [c for c in countries if c["group"] in LG_ORDER and c["count"] >= 30]
-    if lang_c:
-        worst = max(lang_c, key=lambda c: c["negative_pct"])
-        big = max(lang_c, key=lambda c: c["count"])
-        wi = "、".join(s["name"] for s in worst["top_issues"][:2]) or "—"
-        issue_names = {s["name"] for s in worst["top_issues"][:2]}
-        preds = []
-        if issue_names:
-            preds.append(lambda x, lg=worst["group"], names=issue_names: x.get("_lg") == lg and bool(set(secondary_parts(x.get("二级分类"))) & names))
-        preds.append(lambda x, lg=worst["group"]: x.get("_lg") == lg)
-        specs.append((
-            f"语种维度：{big['label']}声量最大（{big['count']} 条，占 {big['share_pct']}%）；{worst['label']}负向占比最高（{worst['negative_pct']}%），主要问题是{wi}。",
-            preds,
-        ))
-    prod_c = [p for p in products if p["count"] >= 30]
-    if prod_c:
-        wp = max(prod_c, key=lambda p: p["negative_pct"])
-        pi = "、".join(s["name"] for s in wp["top_issues"][:2]) or "—"
-        issue_names = {s["name"] for s in wp["top_issues"][:2]}
-        preds = []
-        if issue_names:
-            preds.append(lambda x, name=wp["name"], names=issue_names: name in (x.get("_prods") or []) and bool(set(secondary_parts(x.get("二级分类"))) & names))
-        preds.append(lambda x, name=wp["name"]: name in (x.get("_prods") or []))
-        specs.append((
-            f"产品维度：{wp['name']} 负向占比最高（{wp['negative_pct']}%，提及 {wp['count']} 条），主要问题是{pi}。",
-            preds,
-        ))
-    hot = sorted([t for t in topics if t["count"] >= 10], key=lambda t: -t["count"])
-    if hot:
-        t = hot[0]
-        extra = ""
-        if t["versions"]:
-            extra = "（" + "、".join(f"{v['name']} {v['count']} 条" for v in t["versions"]) + "）"
-        langs = "、".join(f"{k} {v}" for k, v in list(t["by_language"].items())[:3])
-        pat = dict(TOPICS).get(t["name"])
-        preds = []
-        if pat:
-            preds.append(lambda x, pat=pat: bool(re.search(pat, x.get("_clean") or "", re.I)))
-        specs.append((
-            f"话题监测：“{t['name']}”被提及 {t['count']} 条{extra}，其中负向 {t['negative_pct']}%；语种分布：{langs}。",
-            preds,
-        ))
+    """Overview as plain text; later points are concrete risks, issues, topics, and VOC."""
     used = set()
     highlights = []
-    for text, preds in specs:
+
+    def add(text, preds, min_len=40):
         quote = None
         if highlights:
-            for pred in preds:
-                quote = pick_highlight_quote(rows, pred, used)
+            for pred in preds or []:
+                quote = pick_highlight_quote(rows, pred, used, min_len=min_len)
                 if quote:
                     break
         highlights.append(pack_highlight(text, quote))
+
+    add(
+        f"本周共 {total} 条内容（{posts} 个主贴、{total - posts} 条评论）。已分析的 {sb['analyzed']} 条中，负向情绪占 {sb['negative_pct']}%，正向占 {sb['positive_pct']}%；S0 {sev_counts.get('S0', 0)} 条，S1 {sev_counts.get('S1', 0)} 条。",
+        [],
+    )
+
+    s0_rows = [x for x in rows if sev(x) == "S0" and not is_official(x) and (x.get("_clean") or "").strip()]
+    had_s0 = bool(s0_rows)
+    if had_s0:
+        issues = top_secondary(s0_rows, 3)
+        prods = "、".join(n for n, _ in _top_products(s0_rows, 3)) or "未标注产品"
+        langs = "、".join(f"{n} {c}" for n, c in _top_langs(s0_rows, 3)) or "语种分散"
+        risk = _fmt_issues(issues) or "尚未归入具体问题标签"
+        lead = max(s0_rows, key=lambda x: (likes(x), len(x.get("_clean") or "")))
+        sem = clean_text(lead.get("语义分析"))
+        sem_bit = f"其中一条写到：{sem[:80]}。" if sem else ""
+        add(
+            f"高风险差评：本周非官号 S0 有 {len(s0_rows)} 条，涉及 {prods}，语种上 {langs}。核心风险是{risk}。{sem_bit}",
+            [lambda x: sev(x) == "S0"],
+            min_len=12,
+        )
+    else:
+        s1_rows = [x for x in rows if sev(x) == "S1" and not is_official(x) and (x.get("情绪") in NEG or not x.get("情绪"))]
+        s1_rows = [x for x in s1_rows if str(x.get("一级分类") or "").strip() not in NON_ISSUE_PRIMARY]
+        if s1_rows:
+            by_prod = collections.Counter()
+            for x in s1_rows:
+                names = list(x.get("_prods") or []) or ["未标注产品"]
+                for p in set(names):
+                    by_prod[p] += 1
+            prod_name, prod_n = by_prod.most_common(1)[0]
+            cluster = [x for x in s1_rows if prod_name in (x.get("_prods") or [])] or s1_rows
+            if prod_name == "未标注产品":
+                cluster = s1_rows
+            issues = top_secondary(cluster, 2)
+            risk = _fmt_issues(issues) or "具体缺陷标签较少"
+            add(
+                f"高风险差评：本周没有非官号 S0。S1 差评最集中在 {prod_name}（{prod_n} 条），主要缺陷是{risk}。",
+                [
+                    lambda x, name=prod_name, names={s["name"] for s in issues}: sev(x) == "S1" and (name == "未标注产品" or name in (x.get("_prods") or [])) and (not names or bool(set(secondary_parts(x.get("二级分类"))) & names)),
+                    lambda x, name=prod_name: sev(x) == "S1" and (name == "未标注产品" or name in (x.get("_prods") or [])),
+                    lambda x: sev(x) == "S1",
+                ],
+            )
+
+    real_issues = [s for s in (secondary or []) if s.get("name") not in NON_ISSUE_CATS][:3]
+    if real_issues:
+        names = {s["name"] for s in real_issues}
+        hit = [x for x in rows if set(secondary_parts(x.get("二级分类"))) & names and str(x.get("一级分类") or "").strip() not in NON_ISSUE_PRIMARY]
+        prod_bit = "、".join(n for n, _ in _top_products(hit, 2))
+        lang_bit = "、".join(n for n, _ in _top_langs(hit, 2))
+        where = []
+        if prod_bit:
+            where.append(f"产品上 {prod_bit} 更集中")
+        if lang_bit:
+            where.append(f"语种上 {lang_bit} 更多")
+        tail = ("。" + "，".join(where) + "。") if where else "。"
+        add(
+            f"最集中的核心问题是{_fmt_issues(real_issues)}{tail}",
+            [
+                lambda x, names=names: sev(x) in ("S1", "S2") and x.get("情绪") in NEG and bool(set(secondary_parts(x.get("二级分类"))) & names),
+                lambda x, names=names: x.get("情绪") in NEG and bool(set(secondary_parts(x.get("二级分类"))) & names),
+            ],
+        )
+
+    topic_pool = [t for t in (topics or []) if t.get("count", 0) >= 10 and t.get("negative_pct", 0) > 0]
+    topic_pool.sort(key=lambda t: (-t.get("count", 0), -t.get("negative_pct", 0)))
+    if not topic_pool:
+        topic_pool = sorted([t for t in (topics or []) if t.get("count", 0) >= 5], key=lambda t: -t.get("count", 0))[:1]
+    if topic_pool:
+        t = topic_pool[0]
+        add(f"监测话题：{_topic_blurb(t)}", _topic_preds(t))
+        if not had_s0 and len(topic_pool) > 1:
+            t2 = topic_pool[1]
+            if t2.get("count", 0) >= 10 and t2.get("negative_pct", 0) >= 25 and t2.get("name") != t.get("name"):
+                add(f"另一条高负向话题：{_topic_blurb(t2)}", _topic_preds(t2))
+
+    voc = [x for x in rows if not quote_excluded(x) and (x.get("_clean") or "").strip()]
+    high = [x for x in voc if likes(x) >= QUOTE_LIKE_FLOOR]
+    standout = sorted(high or voc, key=lambda x: (-likes(x), -len(x.get("_clean") or "")))[:3]
+    if standout and likes(standout[0]) > 0:
+        bits = [f"{likes(x)} 赞（{_voc_bucket(x)}）" for x in standout]
+        substantive = [x for x in standout if _voc_bucket(x) in ("竞品/替代", "产品与体验不满", "购买与功能需求")]
+        prefer_ids = {str(x.get("记录编号") or "") for x in (substantive or standout)}
+        all_ids = {str(x.get("记录编号") or "") for x in standout}
+        add(
+            f"高赞声音：{ '、'.join(bits) }。",
+            [
+                lambda x, ids=prefer_ids: str(x.get("记录编号") or "") in ids,
+                lambda x, ids=all_ids: str(x.get("记录编号") or "") in ids,
+            ],
+        )
     return highlights
 
 def _score_row_for_highlight(text, row, product_names):
