@@ -1,0 +1,936 @@
+{
+  "title": "舆论监控周报（官网论坛）",
+  "week_id": "2026-12-11_2026-12-17",
+  "range_start": "2026-12-11",
+  "range_end": "2026-12-17",
+  "generated_at": "2026-12-17T14:52:33+08:00",
+  "generated_by": "auto",
+  "overview": {
+    "total": 2056,
+    "posts": 277,
+    "comments": 1779,
+    "sources": {
+      "forum": 2056
+    },
+    "unanalyzed": 5,
+    "severity": {
+      "S4": 933,
+      "S2": 648,
+      "S3": 404,
+      "S1": 64,
+      "S0": 2,
+      "未分级": 5
+    },
+    "analyzed": 2051,
+    "negative": 551,
+    "positive": 300,
+    "negative_pct": 27,
+    "positive_pct": 15
+  },
+  "highlights": [
+    "本周共 2056 条内容（277 个主贴、1779 条评论）。已分析的 2051 条中，负向情绪占 27%，正向占 15%；S0 2 条，S1 64 条。",
+    {
+      "text": "技术与体验类问题居前：“各个模式功能失效”117 条、“充放电策略与逻辑异常”91 条、“好评晒单”79 条。",
+      "quote": {
+        "id": "2799179",
+        "language": "法语",
+        "severity": "S1",
+        "sentiment": "negative",
+        "likes": 1,
+        "date": "2026-12-12",
+        "url": "https://community.zendure.com/d/35046/7",
+        "original": "Moi aussi j’ai le même problème en auto, en zenki et en TOU depuis la MAJ … obligé de se réveiller à 6h du mat’ les jours rouges pour être sur que la batterie bascule bien en déchargement …",
+        "summary_zh": "用户以法语跟帖，表示与楼主相同：更新后 Auto、Zenki、TOU 模式均无法按设定执行，需人工在清晨确认电池是否进入放电。该问题已由多名用户复现，涉及关键功能失效，符合批量性质量问题，判为 S1，需人工介入并升级处理。消息中未提及任何具体型号，预匹配的 HEMS 2.0 为系统猜测，不纳入产品列表。",
+        "products": []
+      }
+    },
+    {
+      "text": "语种维度：法语（法国为主）声量最大（913 条，占 44%）；德语（德/奥/瑞）负向占比最高（33%），主要问题是功能达不到预期、品牌不满。",
+      "quote": {
+        "id": "2834377",
+        "language": "德语",
+        "severity": "S1",
+        "sentiment": "negative",
+        "likes": 3,
+        "date": "2026-12-15",
+        "url": "https://community.zendure.com/d/35129/4",
+        "original": "ich weiss es nicht, ob bis zum Soc geladen wurde, denn da war die Sonnen bereits wieder weg. Und auf die Anfrage beim Support kam nur KI erzeugtes, inhaltlich nutzloses, technisch widersrpüches Geschwafel. So langsam werden in mir die Zweifel größer, ob die Entscheidung für Zendure Produkte richitg war. eine Zeit lang bin ich noch bereit, mir das anzugucken, aber falls die Probleme nicht gelöst werden können, werde i…",
+        "summary_zh": "用户已联系客服但仅得到AI生成的无用回复，问题未解决且情绪明显升级，出现品牌信任动摇和退货意向，符合S1明确强烈负面评价及售后体验差的标准。",
+        "products": []
+      }
+    },
+    {
+      "text": "产品维度：SolarFlow 4000 Mix Pro 负向占比最高（51%，提及 136 条），主要问题是设备不放电。卡在待机模式、好评晒单。",
+      "quote": {
+        "id": "2813422",
+        "language": "德语",
+        "severity": "S1",
+        "sentiment": "negative",
+        "likes": 2,
+        "date": "2026-12-13",
+        "url": "https://community.zendure.com/d/35071/5",
+        "original": "Es gibt Anwender, die sagen das vor allem der Eingang für String 1 Probleme macht. Probier doch mal den anderen für String 2 aus. Ansonsten habe ich das ähnliche Problem. Meine Anlage erkennt seit den letzten beiden Updates morgens den PV Eingang nicht und bleibt im Standby. Somit immer manueller Neustart und keine erfolgreiche Hilfe vom Support.",
+        "summary_zh": "用户描述了更新后 PV 输入无法识别、设备卡在待机且需手动重启的关键功能故障，属于产品质量/技术问题；该问题影响设备正常使用，按标准归为 S1。",
+        "products": [
+          "SolarFlow 4000 Mix Pro"
+        ]
+      }
+    },
+    {
+      "text": "话题监测：“固件版本”被提及 108 条（V2.1.0 54 条、V7.3.0 28 条、V2.0.5 17 条），其中负向 44%；语种分布：德语 51、法语 29、荷兰语 19。",
+      "quote": {
+        "id": "2775627",
+        "language": "法语",
+        "severity": "S1",
+        "sentiment": "negative",
+        "likes": 21,
+        "date": "2026-12-11",
+        "url": "https://community.zendure.com/d/34995",
+        "original": "Encore des problèmes de Veille de la batterie Mise a jour v2.1.0 sf 2400 pro Client Zendure depuis 3 mois cela fait 2 mois que le système ne fonctionne pas même avec la dernière mise à jour v2.1.0 . Y a-t-il d'autre personne dans mon cas ? Je pense que cela va finir en demande de remboursement c",
+        "summary_zh": "用户用法语描述 sf 2400 pro 在固件 v2.1.0 下电池待机/放电问题持续存在、系统长期不可用，属于关键功能失效，且已出现退款意向，因此按 S1 处理并需要人工跟进。核心诉求仍是技术排查，但风险已超出普通咨询。",
+        "products": [
+          "SolarFlow 2400 Pro"
+        ]
+      }
+    }
+  ],
+  "daily": [
+    {
+      "date": "2026-12-11",
+      "count": 319,
+      "negative": 99,
+      "positive": 43
+    },
+    {
+      "date": "2026-12-12",
+      "count": 295,
+      "negative": 68,
+      "positive": 45
+    },
+    {
+      "date": "2026-12-13",
+      "count": 287,
+      "negative": 74,
+      "positive": 54
+    },
+    {
+      "date": "2026-12-14",
+      "count": 334,
+      "negative": 93,
+      "positive": 46
+    },
+    {
+      "date": "2026-12-15",
+      "count": 381,
+      "negative": 112,
+      "positive": 41
+    },
+    {
+      "date": "2026-12-16",
+      "count": 306,
+      "negative": 76,
+      "positive": 53
+    },
+    {
+      "date": "2026-12-17",
+      "count": 134,
+      "negative": 29,
+      "positive": 18
+    }
+  ],
+  "countries": [
+    {
+      "group": "法语",
+      "label": "法语（法国为主）",
+      "count": 913,
+      "share_pct": 44,
+      "negative_pct": 24,
+      "positive_pct": 14,
+      "s0_s1": 28,
+      "posts": 122,
+      "top_issues": [
+        {
+          "name": "各个模式功能失效",
+          "count": 59
+        },
+        {
+          "name": "充放电策略与逻辑异常",
+          "count": 40
+        },
+        {
+          "name": "设备不放电。卡在待机模式",
+          "count": 38
+        }
+      ]
+    },
+    {
+      "group": "德语",
+      "label": "德语（德/奥/瑞）",
+      "count": 637,
+      "share_pct": 31,
+      "negative_pct": 33,
+      "positive_pct": 14,
+      "s0_s1": 25,
+      "posts": 64,
+      "top_issues": [
+        {
+          "name": "功能达不到预期",
+          "count": 44
+        },
+        {
+          "name": "品牌不满",
+          "count": 43
+        },
+        {
+          "name": "智能电表数据异常/不响应",
+          "count": 31
+        }
+      ]
+    },
+    {
+      "group": "荷兰语",
+      "label": "荷兰语（荷兰/比利时）",
+      "count": 329,
+      "share_pct": 16,
+      "negative_pct": 28,
+      "positive_pct": 13,
+      "s0_s1": 6,
+      "posts": 65,
+      "top_issues": [
+        {
+          "name": "各个模式功能失效",
+          "count": 32
+        },
+        {
+          "name": "充放电策略与逻辑异常",
+          "count": 24
+        },
+        {
+          "name": "设备离线 / 连接不稳定",
+          "count": 10
+        }
+      ]
+    },
+    {
+      "group": "英语",
+      "label": "英语",
+      "count": 61,
+      "share_pct": 3,
+      "negative_pct": 26,
+      "positive_pct": 11,
+      "s0_s1": 4,
+      "posts": 19,
+      "top_issues": [
+        {
+          "name": "设备离线 / 连接不稳定",
+          "count": 5
+        },
+        {
+          "name": "充放电策略与逻辑异常",
+          "count": 4
+        },
+        {
+          "name": "各个模式功能失效",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "group": "过短无法判断",
+      "label": "过短无法判断",
+      "count": 82,
+      "share_pct": 4,
+      "negative_pct": 11,
+      "positive_pct": 34,
+      "s0_s1": 3,
+      "posts": 0,
+      "top_issues": [
+        {
+          "name": "品牌认可",
+          "count": 10
+        },
+        {
+          "name": "好评晒单",
+          "count": 7
+        },
+        {
+          "name": "充放电策略与逻辑异常",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "group": "其他",
+      "label": "其他",
+      "count": 34,
+      "share_pct": 2,
+      "negative_pct": 29,
+      "positive_pct": 18,
+      "s0_s1": 0,
+      "posts": 7,
+      "top_issues": [
+        {
+          "name": "各个模式功能失效",
+          "count": 5
+        },
+        {
+          "name": "设备不放电。卡在待机模式",
+          "count": 2
+        },
+        {
+          "name": "充放电策略与逻辑异常",
+          "count": 2
+        }
+      ]
+    }
+  ],
+  "country_note": "后台渠道字段没有国家标签，这里按原文语种近似划分国家/语区，同一语种内的国家无法再拆开。",
+  "products": [
+    {
+      "name": "SolarFlow 2400 AC+",
+      "count": 193,
+      "negative_pct": 19,
+      "positive_pct": 12,
+      "top_issues": [
+        {
+          "name": "智能电表数据异常/不响应",
+          "count": 17
+        },
+        {
+          "name": "各个模式功能失效",
+          "count": 15
+        },
+        {
+          "name": "充放电策略与逻辑异常",
+          "count": 14
+        }
+      ]
+    },
+    {
+      "name": "SolarFlow 2400 Pro",
+      "count": 191,
+      "negative_pct": 27,
+      "positive_pct": 15,
+      "top_issues": [
+        {
+          "name": "价格/性价比不满",
+          "count": 18
+        },
+        {
+          "name": "设备不放电。卡在待机模式",
+          "count": 12
+        },
+        {
+          "name": "价格/促销咨询",
+          "count": 11
+        }
+      ]
+    },
+    {
+      "name": "SolarFlow 4000 Mix Pro",
+      "count": 136,
+      "negative_pct": 51,
+      "positive_pct": 12,
+      "top_issues": [
+        {
+          "name": "设备不放电。卡在待机模式",
+          "count": 19
+        },
+        {
+          "name": "好评晒单",
+          "count": 12
+        },
+        {
+          "name": "功能达不到预期",
+          "count": 11
+        }
+      ]
+    },
+    {
+      "name": "HEMS 2.0",
+      "count": 132,
+      "negative_pct": 27,
+      "positive_pct": 14,
+      "top_issues": [
+        {
+          "name": "各个模式功能失效",
+          "count": 8
+        },
+        {
+          "name": "功能达不到预期",
+          "count": 8
+        },
+        {
+          "name": "充放电策略与逻辑异常",
+          "count": 7
+        }
+      ]
+    },
+    {
+      "name": "SolarFlow 4000 Mix AC+",
+      "count": 100,
+      "negative_pct": 12,
+      "positive_pct": 8,
+      "top_issues": [
+        {
+          "name": "智能电表数据异常/不响应",
+          "count": 10
+        },
+        {
+          "name": "各个模式功能失效",
+          "count": 8
+        },
+        {
+          "name": "设备离线 / 连接不稳定",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "name": "SolarFlow 2400 AC",
+      "count": 75,
+      "negative_pct": 40,
+      "positive_pct": 8,
+      "top_issues": [
+        {
+          "name": "各个模式功能失效",
+          "count": 11
+        },
+        {
+          "name": "功能达不到预期",
+          "count": 4
+        },
+        {
+          "name": "品牌不满",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "name": "Zendure PowerHub",
+      "count": 75,
+      "negative_pct": 17,
+      "positive_pct": 12,
+      "top_issues": [
+        {
+          "name": "各个模式功能失效",
+          "count": 7
+        },
+        {
+          "name": "错误代码（23, 24）报错",
+          "count": 3
+        },
+        {
+          "name": "设备不放电。卡在待机模式",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "name": "SolarFlow Hyper 2000",
+      "count": 71,
+      "negative_pct": 32,
+      "positive_pct": 10,
+      "top_issues": [
+        {
+          "name": "设备离线 / 连接不稳定",
+          "count": 11
+        },
+        {
+          "name": "智能电表数据异常/不响应",
+          "count": 11
+        },
+        {
+          "name": "品牌不满",
+          "count": 9
+        }
+      ]
+    },
+    {
+      "name": "SolarFlow 800 Pro",
+      "count": 70,
+      "negative_pct": 44,
+      "positive_pct": 17,
+      "top_issues": [
+        {
+          "name": "功能达不到预期",
+          "count": 9
+        },
+        {
+          "name": "品牌不满",
+          "count": 7
+        },
+        {
+          "name": "充放电策略与逻辑异常",
+          "count": 6
+        }
+      ]
+    },
+    {
+      "name": "Zendure Smart Meter 3CT",
+      "count": 66,
+      "negative_pct": 18,
+      "positive_pct": 15,
+      "top_issues": [
+        {
+          "name": "智能电表数据异常/不响应",
+          "count": 23
+        },
+        {
+          "name": "设备离线 / 连接不稳定",
+          "count": 4
+        },
+        {
+          "name": "好评晒单",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "name": "AB3000L",
+      "count": 61,
+      "negative_pct": 23,
+      "positive_pct": 20,
+      "top_issues": [
+        {
+          "name": "设备离线 / 连接不稳定",
+          "count": 3
+        },
+        {
+          "name": "设备不放电。卡在待机模式",
+          "count": 2
+        },
+        {
+          "name": "授权经销商询问",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "name": "SolarFlow 800 Plus",
+      "count": 60,
+      "negative_pct": 33,
+      "positive_pct": 7,
+      "top_issues": [
+        {
+          "name": "各个模式功能失效",
+          "count": 7
+        },
+        {
+          "name": "设备离线 / 连接不稳定",
+          "count": 5
+        },
+        {
+          "name": "功能达不到预期",
+          "count": 4
+        }
+      ]
+    }
+  ],
+  "primary_categories": [
+    {
+      "name": "产品使用/技术问题",
+      "count": 1288
+    },
+    {
+      "name": "产品无关或社区治理",
+      "count": 309
+    },
+    {
+      "name": "负向产品或品牌评价",
+      "count": 183
+    },
+    {
+      "name": "正向产品或品牌评价",
+      "count": 139
+    },
+    {
+      "name": "售后服务/工单问题",
+      "count": 50
+    },
+    {
+      "name": "售前咨询",
+      "count": 47
+    },
+    {
+      "name": "竞品相关",
+      "count": 35
+    },
+    {
+      "name": "未分类",
+      "count": 5
+    }
+  ],
+  "secondary_issues": [
+    {
+      "name": "各个模式功能失效",
+      "count": 117
+    },
+    {
+      "name": "充放电策略与逻辑异常",
+      "count": 91
+    },
+    {
+      "name": "好评晒单",
+      "count": 79
+    },
+    {
+      "name": "智能电表数据异常/不响应",
+      "count": 75
+    },
+    {
+      "name": "功能达不到预期",
+      "count": 75
+    },
+    {
+      "name": "品牌不满",
+      "count": 73
+    },
+    {
+      "name": "设备不放电。卡在待机模式",
+      "count": 69
+    },
+    {
+      "name": "设备离线 / 连接不稳定",
+      "count": 53
+    },
+    {
+      "name": "品牌认可",
+      "count": 51
+    },
+    {
+      "name": "价格/性价比不满",
+      "count": 27
+    }
+  ],
+  "topics": [
+    {
+      "name": "固件版本",
+      "count": 108,
+      "negative_pct": 44,
+      "by_language": {
+        "德语": 51,
+        "法语": 29,
+        "荷兰语": 19,
+        "英语": 6,
+        "其他": 2,
+        "过短无法判断": 1
+      },
+      "versions": [
+        {
+          "name": "V2.1.0",
+          "count": 54
+        },
+        {
+          "name": "V7.3.0",
+          "count": 28
+        },
+        {
+          "name": "V2.0.5",
+          "count": 17
+        }
+      ]
+    },
+    {
+      "name": "漏电保护 / Type B",
+      "count": 14,
+      "negative_pct": 7,
+      "by_language": {
+        "荷兰语": 12,
+        "德语": 1,
+        "其他": 1
+      },
+      "versions": []
+    },
+    {
+      "name": "EDF Tempo 电价",
+      "count": 19,
+      "negative_pct": 47,
+      "by_language": {
+        "法语": 19
+      },
+      "versions": []
+    },
+    {
+      "name": "待机 / 不放电",
+      "count": 58,
+      "negative_pct": 51,
+      "by_language": {
+        "法语": 34,
+        "德语": 16,
+        "荷兰语": 7,
+        "英语": 1
+      },
+      "versions": []
+    },
+    {
+      "name": "离线 / 连接",
+      "count": 32,
+      "negative_pct": 47,
+      "by_language": {
+        "德语": 15,
+        "法语": 14,
+        "荷兰语": 2,
+        "英语": 1
+      },
+      "versions": []
+    }
+  ],
+  "quotes": [
+    {
+      "id": "2834375",
+      "language": "德语",
+      "severity": "S0",
+      "sentiment": "negative",
+      "likes": 1,
+      "date": "2026-12-14",
+      "url": "https://community.zendure.com/d/35105/9",
+      "original": "Hallo, zu meinem Entsetzen ist tatsächlich an der Steckverbindung zwischen dem 2400 und dem ab3000x die Isolierung an einem Kontakt weggeschmolzen. Das Gerät ist kein halbes Jahr alt und ich habe mir letzte Woche noch einen vierten ab3000x bestellt? Ich würde gerne Bilder hochladen, weiß aber leider nicht wie?",
+      "summary_zh": "用户反馈 2400 与 AB3000X 之间的连接插头触点绝缘层已熔化，属于过热导致的硬件损坏，存在起火与财产损失风险，且用户上周还追加订购了第四台 AB3000X，因此按安全隐患处理为 S0。次要诉求是希望上传图片但不知如何操作。",
+      "products": [
+        "SolarFlow 2400 AC",
+        "AB3000X"
+      ]
+    },
+    {
+      "id": "2865361",
+      "language": "法语",
+      "severity": "S0",
+      "sentiment": "negative",
+      "likes": 0,
+      "date": "2026-12-16",
+      "url": "https://community.zendure.com/d/35204/9",
+      "original": "@ZenUser11xu28vH#p279271 Regarde la connexion entre le 2400ac et la batterie juste en bas. J'avais un souci quand il a coupé de charger. (Il était fondu)",
+      "summary_zh": "用户描述了 2400AC 与电池之间的连接件在停止充电时出现烧熔，属于硬件过热/烧毁类问题，存在起火等安全隐患，因此定为 S0 并需立即人工与安全团队介入；同时该内容也是帮助他人排查充电故障的使用类交流。",
+      "products": [
+        "SolarFlow 2400 AC"
+      ]
+    },
+    {
+      "id": "2785522",
+      "language": "德语",
+      "severity": "S4",
+      "sentiment": "positive",
+      "likes": 33,
+      "date": "2026-12-11",
+      "url": "https://community.zendure.com/d/35019",
+      "original": "15 Raummeter Brennholz vom Sonnenstrahl direkt in den Ofen 🔥🔥🔥 ein ganzer Wintervorrat Brennholz – komplett Off-Grid gesägt! ☀️🪵⚡ Ich habe meinen kompletten Wintervorrat von 15 Raummetern Brennholz zu 100 % netzunabhängig (Off-Grid 17.74 kWh) auf Länge gesägt angetrieben allein durch die Kraft der Sonne und den SolarFlow. Das Setup im Praxiseinsatz<",
+      "summary_zh": "用户用德语兴奋地展示以SolarFlow实现100%离网、锯切15立方米柴火的实践成果，属于典型的好评晒单，无抱怨或改进诉求。内容仅泛称SolarFlow，未提及具体型号，故不提取产品型号；风险极低，无需人工处理。",
+      "products": []
+    },
+    {
+      "id": "2819558",
+      "language": "德语",
+      "severity": "S2",
+      "sentiment": "neutral",
+      "likes": 26,
+      "date": "2026-12-14",
+      "url": "https://community.zendure.com/d/35117",
+      "original": "(Not another HA Tool) Intro - der HEMS Ersatz Für alle Newcomer, 9 Anbei ein Bild des Gesamtproduktes: Shelly Multi Device Suite Die Suite kann alles was",
+      "summary_zh": "用户用德语展示Shelly Multi Device Suite并称其为“HEMS的替代方案”，还以“(Sorry Z…)”暗示Zendure HEMS功能不足，同时构成竞品推荐与对比。属具体竞品功能对比，需客观回应，但暂无明显放弃Zendure或群体转向迹象，定为S2。",
+      "products": [
+        "HEMS 2.0"
+      ]
+    },
+    {
+      "id": "2769149",
+      "language": "法语",
+      "severity": "S3",
+      "sentiment": "neutral",
+      "likes": 25,
+      "date": "2026-12-11",
+      "url": "https://community.zendure.com/d/34984",
+      "original": "2400AC rupture de stock définitive ? Quid des 2400AC la production et la mise à niveau reste assurée ou le produit est définitivement abandonné ?",
+      "summary_zh": "用户围绕 SolarFlow 2400 AC 的供货状态、是否停产以及后续生产与升级支持提出购买前咨询，未涉及价格吐槽或性能投诉。该问题需要官方信息核实，按常规售前库存与产品生命周期咨询定为 S3。",
+      "products": [
+        "SolarFlow 2400 AC"
+      ]
+    },
+    {
+      "id": "2835709",
+      "language": "法语",
+      "severity": "S4",
+      "sentiment": "positive",
+      "likes": 24,
+      "date": "2026-12-15",
+      "url": "https://community.zendure.com/d/35157",
+      "original": "Ma nouvelle interface Zendure Bonsoir, je vous présente mon nouveau tableau de bord de Zendure cela donnera peut-être des idées à d’autres personnes comme moi qui aime bien s’amuser lol Je vous souhaite beaucoup de soleil malgré cette période grise. <img src=\"https://lunt",
+      "summary_zh": "用户展示自定义的 Zendure 仪表盘界面并表达分享意愿，属于正向晒单与品牌认可，未提及具体产品型号，也无购买、故障或售后诉求，风险极低，可按 S4 普通互动处理。",
+      "products": []
+    },
+    {
+      "id": "2768057",
+      "language": "法语",
+      "severity": "S2",
+      "sentiment": "negative",
+      "likes": 22,
+      "date": "2026-12-11",
+      "url": "https://community.zendure.com/d/34980",
+      "original": "Économie dans l application totalement bidon L'application se contente souvent de multiplier les kWh injectés dans la maison par le tarif en vigueur au moment de la décharge (heures pleines). Elle affiche donc la valeur brute de l'énergie restituée comme une économie nette, sans déduire ce que v",
+      "summary_zh": "用户针对 App 的节省计算逻辑表达强烈不满，认为其展示方式具有误导性，属于对产品功能与价值呈现的负向评价。消息未提及具体产品型号，且为单个用户的功能体验抱怨，未出现售后升级或传播风险，因此定为 S2。",
+      "products": []
+    },
+    {
+      "id": "2817572",
+      "language": "法语",
+      "severity": "S3",
+      "sentiment": "positive",
+      "likes": 22,
+      "date": "2026-12-14",
+      "url": "https://community.zendure.com/d/35107",
+      "original": "Batterie additionnel Pour Solarflow 4000 Bonjour J’ai un solarflow 4000 pro qui fonctionne à merveille Pour cet été je voudrais coupler des Batteries additionnelles J’avais lu une sortie probable en fin d’année 2026 Quelqu’un a t’il plus d’info? Merci d’avance",
+      "summary_zh": "用户先肯定设备运行效果，随后询问扩展电池的兼容性与上市时间，属于购买前的配件可用性咨询，无负面情绪或争议。回复不能确认未公布的发布日期，需引导至官方渠道/支持核实，故为常规售前 S3。",
+      "products": []
+    },
+    {
+      "id": "2768056",
+      "language": "法语",
+      "severity": "S2",
+      "sentiment": "neutral",
+      "likes": 21,
+      "date": "2026-12-11",
+      "url": "https://community.zendure.com/d/34981",
+      "original": "Probleme de configuration Bonjour , j ai une batterie 4000 ac plus , un compteur zendure ct 01 s . Pour configurer j ai un partage de connexion. Ensuite je n ai plus internet . Ma question : j ai rien qui fonctionne des que je coupe mon partage de connexion",
+      "summary_zh": "用户描述的是配置与联网依赖问题：设备似乎仅在手机热点开启时才能通信，关闭共享后即失联，属于典型设备离线/连接不稳定，需技术团队排查网络配置与固件。问题不影响安全，但影响正常使用，定为 S2。",
+      "products": []
+    },
+    {
+      "id": "2771349",
+      "language": "英语",
+      "severity": "S3",
+      "sentiment": "neutral",
+      "likes": 21,
+      "date": "2026-12-11",
+      "url": "https://community.zendure.com/d/34987",
+      "original": "Prix batterie yoyo SF 2400 / SF 2400 pro Prix batterie yoyo Solarflow 2400 et 2400 pro",
+      "summary_zh": "用户仅询问 SolarFlow 2400 / 2400 Pro 配套电池（称“batterie yoyo”）的售价，未表达不满或故障，属于常规购前价格咨询（S3）。因型号与具体配置不明，回复应引导用户补充所在国家/地区与意向型号，并建议通过官方渠道确认最新价格。",
+      "products": [
+        "SolarFlow 2400 Pro"
+      ]
+    },
+    {
+      "id": "2775627",
+      "language": "法语",
+      "severity": "S1",
+      "sentiment": "negative",
+      "likes": 21,
+      "date": "2026-12-11",
+      "url": "https://community.zendure.com/d/34995",
+      "original": "Encore des problèmes de Veille de la batterie Mise a jour v2.1.0 sf 2400 pro Client Zendure depuis 3 mois cela fait 2 mois que le système ne fonctionne pas même avec la dernière mise à jour v2.1.0 . Y a-t-il d'autre personne dans mon cas ? Je pense que cela va finir en demande de remboursement c",
+      "summary_zh": "用户用法语描述 sf 2400 pro 在固件 v2.1.0 下电池待机/放电问题持续存在、系统长期不可用，属于关键功能失效，且已出现退款意向，因此按 S1 处理并需要人工跟进。核心诉求仍是技术排查，但风险已超出普通咨询。",
+      "products": [
+        "SolarFlow 2400 Pro"
+      ]
+    },
+    {
+      "id": "2799467",
+      "language": "德语",
+      "severity": "S2",
+      "sentiment": "negative",
+      "likes": 21,
+      "date": "2026-12-12",
+      "url": "https://community.zendure.com/d/35056",
+      "original": "Update 2.1.0 bei SF2000 Pro Mein solarflow 2400 pro im Automatik Modus mit Hems an & nur smart Plug EU !!! ohne smartmeter. - smart plug EU ohne Stromversorgung!!!. werden automatich 200W Eingespeist !!! - smart plugs EU mit Stromversorgung Erkennt er den smart plug EU un",
+      "summary_zh": "用户描述了 2.1.0 版本下自动模式（HEMS 控制、无智能电表、仅用 EU 智能插座）出现异常 200W 自动馈电、智能插座未供电时状态识别异常的问题，属于 HEMS 充放电控制逻辑/模式执行异常，故归为产品使用/技术问题。该问题影响正常使用体验但无明显安全或硬件损坏风险，定为 S2，需技术团队跟进核实固件与配置。",
+      "products": [
+        "SolarFlow 2400 Pro"
+      ]
+    },
+    {
+      "id": "2803887",
+      "language": "法语",
+      "severity": "S4",
+      "sentiment": "neutral",
+      "likes": 21,
+      "date": "2026-12-13",
+      "url": "https://community.zendure.com/d/35068",
+      "original": "Solarflow2400pro Bonjour, et bien ca y est , j'ai installé ma batterie, et le smart meter qui m'a demandé un peu plus de boulot, étant donné que je n'avais pas assez de \"mou\" sur les fils de phase pour passer la pince ampèremétrique ..jai du \"dégnaper\" le gaine pour ga",
+      "summary_zh": "用户用法语描述安装 SolarFlow 2400 Pro 与智能电表的经历，属已完成的经验分享，无故障报错或明确提问。唯一值得提示的是剥线操作涉及用电安全，回复中应温和提醒绝缘与合规检查，必要时引导走官方工单，整体风险低，定为 S4。",
+      "products": [
+        "SolarFlow 2400 Pro",
+        "Zendure Smart Meter 3CT"
+      ]
+    },
+    {
+      "id": "2817571",
+      "language": "法语",
+      "severity": "S2",
+      "sentiment": "negative",
+      "likes": 21,
+      "date": "2026-12-14",
+      "url": "https://community.zendure.com/d/35110",
+      "original": "Mise en veille du SF2400pro Bonjour J'ai un SF2400 pro qui se met en veille dès qu'un pic de consommation apparaît et ce depuis la dernière mise à jour. Je suis obligé de le sortir du hems en forçant la consommation pour le faire redémarrer et ce souvent avec difficultés. Est-ce",
+      "summary_zh": "用户描述SF2400 Pro在固件更新后遇到用电峰值即进入待机、需退出HEMS并强制负载才能重启，属于设备待机/放电逻辑与HEMS控制策略相关的技术故障。该问题影响正常使用但无安全或批量风险，按S2由技术团队跟进。",
+      "products": [
+        "SolarFlow 2400 Pro",
+        "HEMS 2.0"
+      ]
+    },
+    {
+      "id": "2829702",
+      "language": "德语",
+      "severity": "S2",
+      "sentiment": "negative",
+      "likes": 21,
+      "date": "2026-12-14",
+      "url": "https://community.zendure.com/d/35127",
+      "original": "Neues App Update Android. erste Infos dazu Ich habe das neue App Update installiert und auf Lokal umgestellt. Die kompletten Live Anzeigen unterm Bild/ Wohnform im Hems ist weg, de",
+      "summary_zh": "用户反馈安卓App更新并切换到本地模式后，HEMS房屋视图图片下方的实时数据显示消失；属于更新后功能异常的使用/技术问题，影响正常体验但不涉及安全或批量质量风险，故定为S2并引导走官方工单排查。",
+      "products": [
+        "HEMS 2.0"
+      ]
+    },
+    {
+      "id": "2818557",
+      "language": "法语",
+      "severity": "S3",
+      "sentiment": "neutral",
+      "likes": 20,
+      "date": "2026-12-14",
+      "url": "https://community.zendure.com/d/35112",
+      "original": "Que propose la mise a jour du sf2400pro Que propose la mise a jour du sf2400pro ? Merci de votre retour",
+      "summary_zh": "用户仅询问 sf2400pro 固件更新带来哪些新功能/改进，属于产品使用层面的信息咨询，未反映故障或异常，故定为 S3 低风险。由于缺少具体固件版本信息，回复应避免猜测更新内容，引导用户查看发布说明或联系官方支持。",
+      "products": [
+        "SolarFlow 2400 Pro"
+      ]
+    },
+    {
+      "id": "2821567",
+      "language": "法语",
+      "severity": "S3",
+      "sentiment": "positive",
+      "likes": 20,
+      "date": "2026-12-14",
+      "url": "https://community.zendure.com/d/35120",
+      "original": "Boîte zendure Hello tout le monde ! Officiellement j’ai reçu ma boîte de rangement Zendure elle est top Merci Zendure <img src=\"https:",
+      "summary_zh": "用户文本为法语晒单式好评：已收到 Zendure 收纳箱，称其“很棒”并感谢品牌，属于典型正向产品/品牌评价。文中未提及任何官方目录内型号（收纳箱为配件，不在产品目录中），故 involved_products 为空；内容无安全、法律或投诉风险，属普通好评，可正常互动。",
+      "products": []
+    },
+    {
+      "id": "2837763",
+      "language": "法语",
+      "severity": "S1",
+      "sentiment": "negative",
+      "likes": 20,
+      "date": "2026-12-15",
+      "url": "https://community.zendure.com/d/35161",
+      "original": "Problème solarflow 2400ac + Bonjour, Je viens juste de mettre en service mon système aucun problème la première semaine mais plus rien ne fonctionne depuis samedi le solarflow est descendu à 0%",
+      "summary_zh": "用户反映 SolarFlow 2400 AC+ 新装机仅一周便彻底停止运行、电量显示 0%，属于关键功能失效、设备无法使用，按标准定为 S1；同时命中重点产品规则，风险等级需上调并转人工技术跟进，不建议在社区内直接诊断。",
+      "products": [
+        "SolarFlow 2400 AC+"
+      ]
+    },
+    {
+      "id": "2841763",
+      "language": "法语",
+      "severity": "S2",
+      "sentiment": "negative",
+      "likes": 20,
+      "date": "2026-12-15",
+      "url": "https://community.zendure.com/d/35163",
+      "original": "Mise à jour 7.3 retirer Du play store ?? Hier disponible au téléchargement, et ce matin disparue ??? Je suis toujours en 7.2 donc elle à bien été retiré !! C'est quand même incroyable !!!",
+      "summary_zh": "用户就 App 7.3 版在 Play Store 突然下架、自己仍停留在 7.2 版表达强烈不满，属于对品牌发布与沟通方式的负向评价。消息未提及具体硬件产品型号，HEMS 2.0 仅为机器预匹配提示，不予采用。情绪较强烈但未涉及售后升级、安全或质量事故，定为 S2。",
+      "products": []
+    }
+  ]
+}
