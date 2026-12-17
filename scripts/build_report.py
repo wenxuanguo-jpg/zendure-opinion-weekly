@@ -361,8 +361,98 @@ def pack_highlight(text, quote):
         return {"text": text, "quote": quote}
     return text
 
+def clean_issue_label(name):
+    """Drop an unclosed bracket tail so a cut-off export label stays readable."""
+    s = str(name or "").strip()
+    for opener, closer in (("（", "）"), ("(", ")"), ("【", "】"), ("[", "]")):
+        if opener in s:
+            head, tail = s.split(opener, 1)
+            if closer not in tail:
+                s = head
+    s = re.sub(r"^[“\"'`]+|[”\"'`]+$", "", s.strip())
+    return s.strip(" ,，、;；")
+
+def _heat_melt_phrase(labels):
+    """One short phrase when several labels are the same overheating fault."""
+    if len(labels) < 2:
+        return ""
+    heat = ("过热", "烧熔", "熔化")
+    conn = ("插头", "连接", "触点", "绝缘", "部位")
+    if all(any(k in n for k in heat) for n in labels) and any(any(k in n for k in conn) for n in labels):
+        return "连接插头过热烧熔"
+    return ""
+
 def _fmt_issues(items, n=3):
-    return "、".join(f"“{s['name']}”{s['count']} 条" for s in (items or [])[:n])
+    parts = []
+    for s in (items or [])[:n]:
+        name = clean_issue_label(s.get("name") if isinstance(s, dict) else s)
+        if not name:
+            continue
+        count = s.get("count") if isinstance(s, dict) else None
+        parts.append(f"“{name}”{count} 条" if count is not None else f"“{name}”")
+    return "、".join(parts)
+
+def _risk_phrase(items):
+    cleaned = []
+    for s in items or []:
+        name = clean_issue_label(s.get("name") if isinstance(s, dict) else s)
+        if name:
+            cleaned.append((name, s.get("count") or 0 if isinstance(s, dict) else 0))
+    if not cleaned:
+        return ""
+    phrase = _heat_melt_phrase([n for n, _ in cleaned])
+    if phrase:
+        return f"{phrase}（{sum(c for _, c in cleaned)} 条）"
+    return "、".join(f"“{n}”{c} 条" for n, c in cleaned)
+
+_GRADING = re.compile(
+    r"处理为\s*S\d|判为\s*S\d|定为\s*S\d|按安全隐患|无需人工|风险极低|不提取产品|"
+    r"需客观回应|暂无明显|人工处理|人工介入|人工跟进|升级处理|群体转向|"
+    r"未涉及|无抱怨|无负面|无购买|可按\s*S\d|普通互动|需要官方|引导至|引导用户|"
+    r"回复应|回复不能|属于典型|故为常规|按常规|故不提取|风险极低"
+)
+
+def complaint_blurb(x, limit=80):
+    """One finished sentence about what the user wrote, without grader notes."""
+    raw = clean_text(x.get("语义分析"))
+    text = ""
+    if raw:
+        for sent in re.findall(r"[^。！？!?]+[。！？!?]?", raw):
+            kept = []
+            for clause in re.split(r"[，,]", sent):
+                clause = clause.strip(" ，,。！？!?")
+                if not clause or _GRADING.search(clause):
+                    continue
+                kept.append(clause)
+                if len("".join(kept)) >= 16:
+                    break
+            if not kept:
+                continue
+            acc = ""
+            for clause in kept:
+                trial = (acc + "，" + clause).strip("，") if acc else clause
+                if len(trial) > limit and acc:
+                    break
+                if len(trial) > limit:
+                    break
+                acc = trial
+            text = acc
+            if text:
+                break
+    if not text:
+        return ""
+    lg = x.get("_lg") or ""
+    named = re.match(r"^用户用(法语|德语|荷兰语|英语)(?:兴奋地|详细地)?", text)
+    if named:
+        text = named.group(1) + "用户" + text[named.end():]
+    elif lg in LG_ORDER and text.startswith("用户") and not text.startswith(lg):
+        text = lg + text
+    text = text.strip(" ，,")
+    if text and text[-1] not in "。！？":
+        text += "。"
+    if _GRADING.search(text):
+        return ""
+    return text
 
 def _top_products(rows, n=3):
     c = collections.Counter()
@@ -430,12 +520,12 @@ def build_highlights(rows, total, posts, sb, sev_counts, secondary, countries, p
         issues = top_secondary(s0_rows, 3)
         prods = "、".join(n for n, _ in _top_products(s0_rows, 3)) or "未标注产品"
         langs = "、".join(f"{n} {c}" for n, c in _top_langs(s0_rows, 3)) or "语种分散"
-        risk = _fmt_issues(issues) or "尚未归入具体问题标签"
+        risk = _risk_phrase(issues) or "尚未归入具体问题标签"
         lead = max(s0_rows, key=lambda x: (likes(x), len(x.get("_clean") or "")))
-        sem = clean_text(lead.get("语义分析"))
-        sem_bit = f"其中一条写到：{sem[:80]}。" if sem else ""
+        desc = complaint_blurb(lead)
+        desc_bit = f"代表反馈：{desc}" if desc else ""
         add(
-            f"高风险差评：本周非官号 S0 有 {len(s0_rows)} 条，涉及 {prods}，语种上 {langs}。核心风险是{risk}。{sem_bit}",
+            f"高风险差评：本周非官号 S0 有 {len(s0_rows)} 条，涉及 {prods}，语种上 {langs}。核心风险是{risk}。{desc_bit}",
             [lambda x: sev(x) == "S0"],
             min_len=12,
         )
@@ -499,7 +589,10 @@ def build_highlights(rows, total, posts, sb, sev_counts, secondary, countries, p
     high = [x for x in voc if likes(x) >= QUOTE_LIKE_FLOOR]
     standout = sorted(high or voc, key=lambda x: (-likes(x), -len(x.get("_clean") or "")))[:3]
     if standout and likes(standout[0]) > 0:
-        bits = [f"{likes(x)} 赞（{_voc_bucket(x)}）" for x in standout]
+        bits = []
+        for x in standout:
+            desc = complaint_blurb(x)
+            bits.append(f"{likes(x)} 赞，{desc.rstrip('。')}" if desc else f"{likes(x)} 赞（{_voc_bucket(x)}）")
         substantive = [x for x in standout if _voc_bucket(x) in ("竞品/替代", "产品与体验不满", "购买与功能需求")]
         prefer_ids = {str(x.get("记录编号") or "") for x in (substantive or standout)}
         all_ids = {str(x.get("记录编号") or "") for x in standout}
