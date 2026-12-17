@@ -11,9 +11,9 @@
 
 ## 每周自动更新
 
-`.github/workflows/weekly-opinion.yml` 每周五 09:00（北京时间）运行：
+`.github/workflows/weekly-opinion.yml` 每周四 09:00（北京时间）运行：
 
-- 统计周期为**上周五至本周四**（7 天），保证周五早上数据完整。
+- 统计周期为**上周五至本周四**（7 天）。周四早上运行时，取截至当天的这一周，而不是再往前一周。
 - 从后台导出该周期的数据，生成 `data/weeks/<开始>_<结束>.json`，并更新 `data/index.json`。
 - 提交到仓库后，GitHub Pages 自动发布新一期。页面右上角可以切换历史周期。
 
