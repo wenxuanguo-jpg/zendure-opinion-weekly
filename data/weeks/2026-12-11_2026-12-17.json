@@ -3,7 +3,7 @@
   "week_id": "2026-12-11_2026-12-17",
   "range_start": "2026-12-11",
   "range_end": "2026-12-17",
-  "generated_at": "2026-12-17T14:52:33+08:00",
+  "generated_at": "2026-12-17T15:24:15+08:00",
   "generated_by": "auto",
   "overview": {
     "total": 2056,
@@ -30,7 +30,25 @@
   "highlights": [
     "本周共 2056 条内容（277 个主贴、1779 条评论）。已分析的 2051 条中，负向情绪占 27%，正向占 15%；S0 2 条，S1 64 条。",
     {
-      "text": "技术与体验类问题居前：“各个模式功能失效”117 条、“充放电策略与逻辑异常”91 条、“好评晒单”79 条。",
+      "text": "高风险差评：本周非官号 S0 有 2 条，涉及 SolarFlow 2400 AC、AB3000X，语种上 法语 1、德语 1。核心风险是“连接部位过热烧熔（硬件安全隐患”1 条、“连接插头过热/绝缘层熔化（安全隐患, 图片上传方式咨询”1 条。其中一条写到：用户反馈 2400 与 AB3000X 之间的连接插头触点绝缘层已熔化，属于过热导致的硬件损坏，存在起火与财产损失风险，且用户上周还追加订购了第四台 AB300。",
+      "quote": {
+        "id": "2834375",
+        "language": "德语",
+        "severity": "S0",
+        "sentiment": "negative",
+        "likes": 1,
+        "date": "2026-12-14",
+        "url": "https://community.zendure.com/d/35105/9",
+        "original": "Hallo, zu meinem Entsetzen ist tatsächlich an der Steckverbindung zwischen dem 2400 und dem ab3000x die Isolierung an einem Kontakt weggeschmolzen. Das Gerät ist kein halbes Jahr alt und ich habe mir letzte Woche noch einen vierten ab3000x bestellt? Ich würde gerne Bilder hochladen, weiß aber leider nicht wie?",
+        "summary_zh": "用户反馈 2400 与 AB3000X 之间的连接插头触点绝缘层已熔化，属于过热导致的硬件损坏，存在起火与财产损失风险，且用户上周还追加订购了第四台 AB3000X，因此按安全隐患处理为 S0。次要诉求是希望上传图片但不知如何操作。",
+        "products": [
+          "SolarFlow 2400 AC",
+          "AB3000X"
+        ]
+      }
+    },
+    {
+      "text": "最集中的核心问题是“各个模式功能失效”117 条、“充放电策略与逻辑异常”91 条、“智能电表数据异常/不响应”75 条。产品上 SolarFlow 2400 AC+、Zendure Smart Meter 3CT 更集中，语种上 法语、德语 更多。",
       "quote": {
         "id": "2799179",
         "language": "法语",
@@ -45,39 +63,7 @@
       }
     },
     {
-      "text": "语种维度：法语（法国为主）声量最大（913 条，占 44%）；德语（德/奥/瑞）负向占比最高（33%），主要问题是功能达不到预期、品牌不满。",
-      "quote": {
-        "id": "2834377",
-        "language": "德语",
-        "severity": "S1",
-        "sentiment": "negative",
-        "likes": 3,
-        "date": "2026-12-15",
-        "url": "https://community.zendure.com/d/35129/4",
-        "original": "ich weiss es nicht, ob bis zum Soc geladen wurde, denn da war die Sonnen bereits wieder weg. Und auf die Anfrage beim Support kam nur KI erzeugtes, inhaltlich nutzloses, technisch widersrpüches Geschwafel. So langsam werden in mir die Zweifel größer, ob die Entscheidung für Zendure Produkte richitg war. eine Zeit lang bin ich noch bereit, mir das anzugucken, aber falls die Probleme nicht gelöst werden können, werde i…",
-        "summary_zh": "用户已联系客服但仅得到AI生成的无用回复，问题未解决且情绪明显升级，出现品牌信任动摇和退货意向，符合S1明确强烈负面评价及售后体验差的标准。",
-        "products": []
-      }
-    },
-    {
-      "text": "产品维度：SolarFlow 4000 Mix Pro 负向占比最高（51%，提及 136 条），主要问题是设备不放电。卡在待机模式、好评晒单。",
-      "quote": {
-        "id": "2813422",
-        "language": "德语",
-        "severity": "S1",
-        "sentiment": "negative",
-        "likes": 2,
-        "date": "2026-12-13",
-        "url": "https://community.zendure.com/d/35071/5",
-        "original": "Es gibt Anwender, die sagen das vor allem der Eingang für String 1 Probleme macht. Probier doch mal den anderen für String 2 aus. Ansonsten habe ich das ähnliche Problem. Meine Anlage erkennt seit den letzten beiden Updates morgens den PV Eingang nicht und bleibt im Standby. Somit immer manueller Neustart und keine erfolgreiche Hilfe vom Support.",
-        "summary_zh": "用户描述了更新后 PV 输入无法识别、设备卡在待机且需手动重启的关键功能故障，属于产品质量/技术问题；该问题影响设备正常使用，按标准归为 S1。",
-        "products": [
-          "SolarFlow 4000 Mix Pro"
-        ]
-      }
-    },
-    {
-      "text": "话题监测：“固件版本”被提及 108 条（V2.1.0 54 条、V7.3.0 28 条、V2.0.5 17 条），其中负向 44%；语种分布：德语 51、法语 29、荷兰语 19。",
+      "text": "监测话题：“固件版本”108 条，负向 44%。版本上 V2.1.0 54 条、V7.3.0 28 条、V2.0.5 17 条。语种以德语 51、法语 29、荷兰语 19为主。",
       "quote": {
         "id": "2775627",
         "language": "法语",
@@ -90,6 +76,23 @@
         "summary_zh": "用户用法语描述 sf 2400 pro 在固件 v2.1.0 下电池待机/放电问题持续存在、系统长期不可用，属于关键功能失效，且已出现退款意向，因此按 S1 处理并需要人工跟进。核心诉求仍是技术排查，但风险已超出普通咨询。",
         "products": [
           "SolarFlow 2400 Pro"
+        ]
+      }
+    },
+    {
+      "text": "高赞声音：33 赞（好评与认可）、26 赞（竞品/替代）、25 赞（购买与功能需求）。",
+      "quote": {
+        "id": "2819558",
+        "language": "德语",
+        "severity": "S2",
+        "sentiment": "neutral",
+        "likes": 26,
+        "date": "2026-12-14",
+        "url": "https://community.zendure.com/d/35117",
+        "original": "(Not another HA Tool) Intro - der HEMS Ersatz Für alle Newcomer, 9 Anbei ein Bild des Gesamtproduktes: Shelly Multi Device Suite Die Suite kann alles was",
+        "summary_zh": "用户用德语展示Shelly Multi Device Suite并称其为“HEMS的替代方案”，还以“(Sorry Z…)”暗示Zendure HEMS功能不足，同时构成竞品推荐与对比。属具体竞品功能对比，需客观回应，但暂无明显放弃Zendure或群体转向迹象，定为S2。",
+        "products": [
+          "HEMS 2.0"
         ]
       }
     }
@@ -246,16 +249,16 @@
       "posts": 0,
       "top_issues": [
         {
-          "name": "品牌认可",
-          "count": 10
-        },
-        {
-          "name": "好评晒单",
-          "count": 7
-        },
-        {
           "name": "充放电策略与逻辑异常",
           "count": 4
+        },
+        {
+          "name": "价格/性价比不满",
+          "count": 2
+        },
+        {
+          "name": "放电深度/最低放电限制不可调",
+          "count": 1
         }
       ]
     },
@@ -337,12 +340,12 @@
           "count": 19
         },
         {
-          "name": "好评晒单",
-          "count": 12
-        },
-        {
           "name": "功能达不到预期",
           "count": 11
+        },
+        {
+          "name": "品牌不满",
+          "count": 10
         }
       ]
     },
@@ -481,7 +484,7 @@
           "count": 4
         },
         {
-          "name": "好评晒单",
+          "name": "各个模式功能失效",
           "count": 4
         }
       ]
@@ -571,10 +574,6 @@
       "count": 91
     },
     {
-      "name": "好评晒单",
-      "count": 79
-    },
-    {
       "name": "智能电表数据异常/不响应",
       "count": 75
     },
@@ -595,12 +594,16 @@
       "count": 53
     },
     {
-      "name": "品牌认可",
-      "count": 51
-    },
-    {
       "name": "价格/性价比不满",
       "count": 27
+    },
+    {
+      "name": "产品故障维修",
+      "count": 24
+    },
+    {
+      "name": "竞品对比",
+      "count": 15
     }
   ],
   "topics": [
