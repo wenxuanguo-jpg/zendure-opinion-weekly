@@ -2,8 +2,23 @@ name: 每周四更新舆论周报
 
 on:
   schedule:
-    # 每周四 09:00（北京时间）= 周四 01:00 UTC
-    - cron: "0 1 * * 4"
+    # GitHub 兜底：每周四 09:00 Asia/Shanghai。
+    # 正常应由外部在同一时刻 workflow_dispatch；若未触发，这条 schedule 再补。
+    - cron: "0 9 * * 4"
+      timezone: "Asia/Shanghai"
+    # 非整点兜底。若本周报告已经发布，这些运行会跳过。
+    - cron: "7 9 * * 4"
+      timezone: "Asia/Shanghai"
+    - cron: "23 9 * * 4"
+      timezone: "Asia/Shanghai"
+    - cron: "53 9 * * 4"
+      timezone: "Asia/Shanghai"
+    - cron: "37 10 * * 4"
+      timezone: "Asia/Shanghai"
+    - cron: "17 14 * * 4"
+      timezone: "Asia/Shanghai"
+    - cron: "17 20 * * 4"
+      timezone: "Asia/Shanghai"
   workflow_dispatch:
     inputs:
       start:
@@ -26,19 +41,82 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - name: 本周已发布则跳过重复运行
+        id: gate
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          SCHEDULE: ${{ github.event.schedule }}
+          START: ${{ github.event.inputs.start }}
+          END: ${{ github.event.inputs.end }}
+        run: |
+          python3 - <<'PY'
+          import datetime as dt
+          import json, os, sys
+          from zoneinfo import ZoneInfo
+
+          sys.path.insert(0, "scripts")
+          from build_report import auto_window
+
+          TZ = ZoneInfo("Asia/Shanghai")
+          event_name = os.environ.get("EVENT_NAME", "")
+          schedule = (os.environ.get("SCHEDULE") or "").strip()
+          start_in = (os.environ.get("START") or "").strip()
+          end_in = (os.environ.get("END") or "").strip()
+          start, end = auto_window()
+          week_id = f"{start}_{end}"
+          thursday = dt.date.fromisoformat(end)
+          index_path = os.path.join("data", "index.json")
+          week_path = os.path.join("data", "weeks", f"{week_id}.json")
+          latest = ""
+          if os.path.exists(index_path):
+              latest = json.load(open(index_path, encoding="utf-8")).get("latest") or ""
+          published = latest == week_id and os.path.exists(week_path)
+          succeeded_this_thursday = False
+          generated_at = ""
+          if published:
+              generated_at = json.load(open(week_path, encoding="utf-8")).get("generated_at") or ""
+              if generated_at:
+                  generated = dt.datetime.fromisoformat(generated_at)
+                  if generated.tzinfo is None:
+                      generated = generated.replace(tzinfo=TZ)
+                  succeeded_this_thursday = generated.astimezone(TZ).date() == thursday
+          custom_range = bool(start_in and end_in)
+          if event_name == "schedule":
+              skip = published
+          elif event_name == "workflow_dispatch" and not custom_range:
+              skip = succeeded_this_thursday
+          else:
+              skip = False
+          print(
+              f"event={event_name} schedule={schedule!r} week_id={week_id} "
+              f"latest={latest!r} published={published} generated_at={generated_at!r} "
+              f"succeeded_this_thursday={succeeded_this_thursday} skip={skip}"
+          )
+          with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as fh:
+              fh.write(f"skip={'true' if skip else 'false'}\n")
+              fh.write(f"week_id={week_id}\n")
+          PY
+
       - uses: actions/setup-python@v5
+        if: steps.gate.outputs.skip != 'true'
         with:
           python-version: "3.12"
           cache: pip
 
-      - run: pip install -r requirements.txt
+      - if: steps.gate.outputs.skip != 'true'
+        run: pip install -r requirements.txt
 
       - name: 抓取并生成周报数据
+        if: steps.gate.outputs.skip != 'true'
         env:
           COMMRES_ADMIN_TOKEN: ${{ secrets.COMMRES_ADMIN_TOKEN }}
           START: ${{ github.event.inputs.start }}
           END: ${{ github.event.inputs.end }}
         run: |
+          if [ -z "$COMMRES_ADMIN_TOKEN" ]; then
+            echo "COMMRES_ADMIN_TOKEN is not set"
+            exit 1
+          fi
           if [ -n "$START" ] && [ -n "$END" ]; then
             python scripts/build_report.py --start "$START" --end "$END"
           else
@@ -46,6 +124,7 @@ jobs:
           fi
 
       - name: 提交更新
+        if: steps.gate.outputs.skip != 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -53,6 +132,6 @@ jobs:
           if git diff --cached --quiet; then
             echo "没有数据变化"
           else
-            git commit -m "更新舆论周报数据 $(date -u -d '+8 hours' +%Y-%m-%d)"
+            git commit -m "更新舆论周报数据 $(TZ=Asia/Shanghai date +%Y-%m-%d)"
             git push
           fi
