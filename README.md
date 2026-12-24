@@ -13,13 +13,15 @@
 
 ## 每周自动更新
 
-`.github/workflows/weekly-opinion.yml` 每周四 09:00（北京时间）运行：
+`.github/workflows/weekly-opinion.yml` 由 GitHub Actions 在每周四 09:00（Asia/Shanghai）定时运行：
 
 - 统计周期为**上周五至本周四**（7 天）。周四早上运行时，取截至当天的这一周，而不是再往前一周。
 - 从后台导出该周期的数据，生成 `data/weeks/<开始>_<结束>.json`，并更新 `data/index.json`。
 - 提交到仓库后，GitHub Pages 自动发布新一期。页面右上角可以切换历史周期。
 
-也可以在 Actions 页面手动运行（workflow_dispatch），并指定开始、结束日期。
+GitHub 的 `schedule` 可能延迟，负载高时也可能丢弃排队中的任务。因此同一工作流还在周四 09:17、10:32、12:17、15:32、18:17 以及周五 09:17（均为 Asia/Shanghai）设置了补跑。补跑只在本周数据尚未发布时生成；周四 09:00 主触发和手动运行仍会重新生成。
+
+也可以在 Actions 页面手动运行（workflow_dispatch），并指定开始、结束日期。定时任务只在默认分支 `main` 上生效。
 
 ## 需要配置的 Secret
 
