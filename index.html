@@ -4,73 +4,727 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light">
+  <meta name="robots" content="noindex">
   <link rel="icon" href="data:,">
-  <title>舆论监控周报｜Zendure 官网论坛</title>
-  <link rel="stylesheet" href="./styles.css">
-  <script src="./app.js" defer></script>
-</head>
+  <title>四品牌社群与论坛一周汇总 · 2026.12.17–2026.12.24</title>
+  <style>
+:root{
+  --bg:#f6f7f9; --card:#fff; --ink:#1d2330; --muted:#6b7280; --line:#e6e8ee;
+  --neg:#d64545; --pos:#2f9e6b; --neu:#9aa3b2; --accent:#1f4fd1; --accent-soft:#e8eefc;
+  --s0:#b42318; --s1:#d97706;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",Segoe UI,Roboto,sans-serif;line-height:1.6}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+.topbar{display:flex;justify-content:space-between;align-items:center;padding:14px 32px;background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+.brand{font-weight:700;font-size:18px;letter-spacing:.5px}
+.brand span{color:var(--accent)}
+.week-picker{display:flex;gap:8px;align-items:center;font-size:14px;color:var(--muted)}
+select{font:inherit;padding:6px 10px;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink)}
+main{max-width:1180px;margin:0 auto;padding:28px 24px 48px}
+.hero{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;margin-bottom:20px}
+.eyebrow{margin:0 0 4px;color:var(--accent);font-size:13px;letter-spacing:.4px}
+h1{margin:0;font-size:30px;line-height:1.25}
+.range{margin:6px 0 0;color:var(--muted);font-size:16px}
+.hero-meta{font-size:13px;color:var(--muted);text-align:right}
+.kpis{display:grid;grid-template-columns:repeat(6,1fr);gap:12px;margin-bottom:20px}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.kpi .k{font-size:13px;color:var(--muted)}
+.kpi .v{font-size:28px;font-weight:700;margin-top:2px;font-variant-numeric:tabular-nums}
+.kpi .s{font-size:12px;color:var(--muted)}
+.kpi.neg .v{color:var(--neg)} .kpi.pos .v{color:var(--pos)} .kpi.risk .v{color:var(--s0)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px 24px;margin-bottom:20px}
+h2{margin:0 0 14px;font-size:20px;display:flex;align-items:center;gap:10px}
+h2 .num{display:inline-flex;width:28px;height:28px;border-radius:8px;background:var(--accent-soft);color:var(--accent);align-items:center;justify-content:center;font-size:14px}
+h3{font-size:15px;margin:14px 0 8px;color:#374151}
+.note{margin:-6px 0 14px;color:var(--muted);font-size:13px}
+.highlights{margin:0;padding-left:0;list-style:none;counter-reset:hl}
+.highlights li{counter-increment:hl;position:relative;padding:12px 14px 12px 48px;border-radius:12px;background:#fafbfe;border:1px solid var(--line);margin-bottom:10px}
+.highlights li::before{content:counter(hl);position:absolute;left:14px;top:12px;width:24px;height:24px;border-radius:50%;background:var(--accent);color:#fff;font-size:13px;display:flex;align-items:center;justify-content:center}
+.hl-text{margin:0}
+.hl-quote{margin-top:12px}
+.two-col{display:grid;grid-template-columns:1fr;gap:18px;align-items:start}
+.chart{width:100%}
+.bar-row{display:grid;grid-template-columns:minmax(150px,240px) 1fr 56px;gap:10px;align-items:center;margin:7px 0;font-size:13px}
+.bar-row .lbl{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar-track{height:16px;background:#f0f2f6;border-radius:6px;overflow:hidden;display:flex}
+.bar-seg{height:100%}
+.bar-row .val{text-align:right;font-variant-numeric:tabular-nums;color:#374151}
+.stack{display:flex;width:100%;height:16px}
+.table-wrap{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:13.5px}
+th,td{padding:9px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{font-weight:600;color:#4b5563;background:#fafbfe;white-space:nowrap}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.pill{display:inline-block;padding:1px 8px;border-radius:999px;font-size:12px;font-weight:600}
+.pill.neg{background:#fde8e8;color:var(--neg)} .pill.pos{background:#e3f5ec;color:var(--pos)}
+.pill.s0{background:#b42318;color:#fff}.pill.s1{background:#fef0c7;color:#b54708}.pill.s2{background:#eef2ff;color:#3730a3}.pill.sx{background:#f3f4f6;color:#4b5563}
+.topics{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px}
+.topic{border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.topic .t{font-weight:600}
+.topic .c{font-size:24px;font-weight:700;font-variant-numeric:tabular-nums}
+.topic .m{font-size:12px;color:var(--muted)}
+.quotes{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.quote{border:1px solid var(--line);border-radius:14px;padding:16px 18px;background:#fff;display:flex;flex-direction:column;gap:8px}
+.quote .meta{display:flex;gap:8px;align-items:center;flex-wrap:wrap;font-size:12px;color:var(--muted)}
+.quote blockquote{margin:0;font-size:14.5px;color:#1f2937;border-left:3px solid #d1d5db;padding-left:12px;white-space:pre-wrap}
+.quote .zh{font-size:14px;color:#111827;background:#f8fafc;border-radius:8px;padding:8px 10px}
+.quote.positive blockquote{border-left-color:var(--pos)}
+.quote.negative blockquote,.quote.very_negative blockquote{border-left-color:var(--neg)}
+footer{max-width:1180px;margin:0 auto;padding:0 24px 32px;display:flex;justify-content:space-between;gap:12px;color:var(--muted);font-size:12px;flex-wrap:wrap}
+@media (max-width:900px){
+  .kpis{grid-template-columns:repeat(3,1fr)}
+  .two-col,.quotes{grid-template-columns:1fr}
+  .hero{flex-direction:column;align-items:flex-start}
+  .hero-meta{text-align:left}
+}
+@media (max-width:520px){.kpis{grid-template-columns:repeat(2,1fr)}.topbar{padding:12px 16px}main{padding:20px 14px}}
+
+.nm{white-space:nowrap;font-weight:500}
+td.focus{min-width:260px}
+.chart.compact{max-width:820px}
+  
+    .ov-topic-n{display:inline-block;margin-left:6px;padding:0 7px;border-radius:999px;background:#eef2f8;color:#374151;font-size:12px;font-weight:600;font-variant-numeric:tabular-nums;white-space:nowrap}
+
+</style>
+  <style>
+    .kpis{grid-template-columns:minmax(260px,360px)}
+    .kpi .v{font-size:34px}
+    .brand-tabs{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 14px}
+    .brand-tab{font:inherit;font-size:15px;font-weight:600;padding:9px 22px;border-radius:999px;border:1px solid var(--line);background:#fff;color:#374151;cursor:pointer;display:inline-flex;align-items:center;gap:8px}
+    .brand-tab:hover{border-color:#c7d2fe}
+    .brand-tab[aria-selected="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
+    .brand-tab .dot{width:9px;height:9px;border-radius:50%;background:var(--c)}
+    .brand-tab[aria-selected="true"] .dot{background:#fff}
+    .brand-panel[hidden]{display:none}
+    .panel-head{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin:0 0 14px}
+    .panel-head h2{margin:0}
+    .panel-head .sub{font-size:13px;color:var(--muted)}
+    .hl-links{margin-top:8px;font-size:13px}
+    .hl-links a{margin-right:14px}
+    .quote .src{font-size:12px;color:var(--muted)}
+    .sites{display:grid;grid-template-columns:repeat(auto-fill,minmax(104px,1fr));gap:18px 10px}
+    .site{display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center;color:var(--ink)}
+    .site:hover{text-decoration:none}
+    .site:hover .circle{box-shadow:0 0 0 3px var(--accent-soft)}
+    .circle{width:64px;height:64px;border-radius:50%;border:3px solid var(--c);display:flex;align-items:center;justify-content:center;font-size:22px;font-weight:700;font-variant-numeric:tabular-nums;background:#fff;color:var(--ink)}
+    .circle.pending{border-style:dashed;border-color:#cbd0da;color:#9aa3b2;font-size:14px;background:repeating-linear-gradient(45deg,#fafafa,#fafafa 5px,#f0f1f4 5px,#f0f1f4 10px)}
+    .site .nm2{font-size:12px;color:#4b5563;line-height:1.35}
+    .site .nm2 small{display:block;color:var(--muted);font-size:11px}
+    .z{--c:#1f4fd1}.a{--c:#0ea5e9}.e{--c:#6b7280}.m{--c:#d97706}.f{--c:#8ea4f5}
+    .trend{list-style:none;margin:0;padding:0}
+    .trend li{padding:12px 14px;border-radius:12px;background:#fafbfe;border:1px solid var(--line);margin-bottom:10px;border-left:4px solid var(--neu)}
+    .trend li.pos{border-left-color:var(--pos)}.trend li.neg{border-left-color:var(--neg)}.trend li.mix{border-left-color:var(--s1)}
+    .trend li b{margin-right:4px}
+    .focus{margin:0;padding-left:0;list-style:none;counter-reset:fc}
+    .focus li{counter-increment:fc;position:relative;padding:12px 14px 12px 48px;border-radius:12px;background:#fafbfe;border:1px solid var(--line);margin-bottom:10px}
+    .focus li::before{content:counter(fc);position:absolute;left:14px;top:12px;width:24px;height:24px;border-radius:50%;background:var(--accent);color:#fff;font-size:13px;display:flex;align-items:center;justify-content:center}
+    td.links a{display:block;white-space:nowrap}
+    .tag{display:inline-block;padding:1px 8px;border-radius:999px;font-size:12px;font-weight:600;white-space:nowrap}
+    .tag.z{background:#e8eefc;color:#1f4fd1}.tag.a{background:#e0f2fe;color:#0369a1}.tag.e{background:#f3f4f6;color:#374151}.tag.m{background:#fef0c7;color:#b54708}
+    footer{flex-direction:column;gap:4px}
+
+    /* v5: pages */
+    .page[hidden]{display:none}
+    .brand-tab.s{--c:#6b7280}
+    a.brand-tab{text-decoration:none}
+    a.brand-tab[aria-current="page"]{background:var(--accent);border-color:var(--accent);color:#fff}
+    a.brand-tab[aria-current="page"] .dot{background:#fff}
+    .overview{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+    .ov{border:1px solid var(--line);border-radius:14px;padding:16px 18px;background:#fafbfe;border-top:4px solid var(--c);display:flex;flex-direction:column;gap:10px}
+    .ov-head{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+    .ov-head h3{margin:0;font-size:17px;color:var(--ink);display:flex;align-items:center;gap:8px}
+    .ov-head h3 .dot{width:10px;height:10px;border-radius:50%;background:var(--c)}
+    .stance{display:inline-block;padding:2px 10px;border-radius:999px;font-size:12px;font-weight:600;background:#fde8e8;color:var(--neg)}
+    .ov-row .lbl{font-size:12px;font-weight:700;color:var(--muted);letter-spacing:.5px;margin-bottom:3px}
+    .ov-row p{margin:0;font-size:14px}
+    .ov-topics{margin:0;padding-left:18px;font-size:14px}
+    .ov-topics li{margin:3px 0}
+    .ov-topics b{font-weight:600}
+    .ov-more{margin-top:auto;font-size:13px;font-weight:600}
+    .brand-hero h1{font-size:26px}
+    .back-link{font-size:13px}
+    .empty-note{margin:0;color:var(--muted);font-size:14px}
+    @media (max-width:900px){.overview{grid-template-columns:1fr}}
+  
+    /* v6 */
+    .o{--c:#c3c8d2}
+    .brand-share{display:grid;gap:12px}
+    .bs-row{display:grid;grid-template-columns:190px 1fr 130px;gap:4px 14px;align-items:center}
+    .bs-name{font-weight:600;display:flex;align-items:center;gap:8px}
+    .bs-name .dot{width:10px;height:10px;border-radius:50%;background:var(--c);flex:none}
+    .bs-track{height:18px;background:#f0f2f6;border-radius:6px;overflow:hidden}
+    .bs-bar{height:100%;background:var(--c);border-radius:6px}
+    .bs-val{text-align:right;font-variant-numeric:tabular-nums;color:#374151}
+    .bs-val b{font-size:18px;color:var(--ink)}
+    .bs-val span{display:inline-block;min-width:52px;margin-left:8px;color:var(--muted)}
+    .bs-comp{grid-column:2 / 4;font-size:12px;color:var(--muted);margin-top:-2px}
+    .share{border:1px solid var(--line);border-left:4px solid var(--c);border-radius:12px;background:#fafbfe;padding:12px 16px;margin:0 0 14px}
+    .share-lead{margin:0 0 8px;font-size:14.5px}
+    .vp-list{list-style:none;margin:0 0 8px;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+    .vp-list li{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);background:#fff;border-radius:999px;padding:3px 10px;font-size:13px}
+    .vp-no{display:inline-flex;width:18px;height:18px;border-radius:50%;background:var(--accent-soft);color:var(--accent);font-size:11px;align-items:center;justify-content:center;font-weight:700}
+    .vp-list b{font-variant-numeric:tabular-nums}
+    .vp-pct{color:var(--muted);font-variant-numeric:tabular-nums}
+    .share-rest{margin:0;font-size:13px;color:var(--muted)}
+    .case{margin:0}
+    .case-title{margin:0 0 8px;font-weight:700;font-size:15.5px}
+    .case-count{display:inline-block;margin-left:10px;padding:1px 9px;border-radius:999px;background:#eef2ff;color:#3730a3;font-size:12.5px;font-weight:600;vertical-align:middle;white-space:nowrap}
+    .case-rows{margin:0;display:grid;gap:6px}
+    .case-row{display:grid;grid-template-columns:7.5em 1fr;gap:10px}
+    .case-row dt{font-weight:600;color:#4b5563;font-size:13px;padding-top:2px}
+    .case-row dd{margin:0}
+
+    /* v7: brand counts in overview blocks */
+    .ov-right{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+    .ov-count{display:inline-flex;align-items:baseline;gap:4px;font-size:13px;color:#374151;font-variant-numeric:tabular-nums;white-space:nowrap}
+    .ov-count b{font-size:20px;color:var(--ink);line-height:1}
+    .ov-count .pct{color:var(--muted);margin-left:4px;padding-left:8px;border-left:1px solid var(--line)}
+    .ov-src{margin:-4px 0 0;font-size:12px;color:var(--muted);line-height:1.5}
+    @media (max-width:700px){.bs-row{grid-template-columns:1fr auto}.bs-track{grid-column:1 / 3;grid-row:2}.bs-comp{grid-column:1 / 3}.case-row{grid-template-columns:1fr;gap:0}}
+  </style>
+
 <body>
   <header class="topbar">
-    <div class="brand">舆论监控 <span>周报</span></div>
-    <div class="week-picker">
-      <label for="week-select">查看周期</label>
-      <select id="week-select"></select>
-    </div>
+    <div class="brand">社群论坛 <span>一周汇总</span></div>
+    <div class="week-picker"><span>统计日期</span><span style="color:var(--ink)">2026.12.17 – 2026.12.24</span></div>
   </header>
-
   <main>
+  <div class="page" id="page-summary" data-page="summary">
     <section class="hero">
       <div>
-        <p class="eyebrow">Zendure 官网论坛 · Community Responder</p>
-        <h1 id="title">舆论监控周报</h1>
-        <p class="range" id="range"></p>
+        <p class="eyebrow">Zendure · Anker SOLIX · EcoFlow · Marstek · Facebook 官方群 / 用户群 / 论坛 / Zendure 官方论坛</p>
+        <h1>四品牌社群与论坛一周汇总 · 2026.12.17–2026.12.24</h1>
+        <p class="range">2026.12.17 10:08 – 2026.12.24 10:08（北京时间）</p>
       </div>
-      <div class="hero-meta" id="hero-meta"></div>
+      <div class="hero-meta">数据源：Facebook 群组、德国光伏论坛、Tweakers 荷兰大帖，Zendure 官方论坛 community.zendure.com</div>
     </section>
-
-    <section class="kpis" id="kpis" aria-label="本周概览"></section>
-
-    <section class="card dim-card" aria-labelledby="h-dims">
-      <h2 id="h-dims" class="plain">维度汇总</h2>
-      <div class="dims" id="dims"></div>
-    </section>
-
-    <section class="card" aria-labelledby="h-high">
-      <h2 id="h-high"><span class="num">一</span>本周核心要点</h2>
-      <ol class="highlights" id="highlights"></ol>
-    </section>
-
-    <section class="card" aria-labelledby="h-country">
-      <h2 id="h-country"><span class="num">二</span>国家维度</h2>
-      <p class="note" id="country-note"></p>
-      <div class="two-col">
-        <div class="chart" id="country-chart"></div>
-        <div class="table-wrap"><table id="country-table"></table></div>
+    <nav class="brand-tabs" aria-label="页面切换">
+      <a class="brand-tab s" href="#summary" data-page="summary"><span class="dot"></span>汇总</a>
+      <a class="brand-tab z" href="#zendure" data-page="zendure"><span class="dot"></span>Zendure</a>
+      <a class="brand-tab a" href="#anker" data-page="anker"><span class="dot"></span>Anker SOLIX</a>
+      <a class="brand-tab e" href="#ecoflow" data-page="ecoflow"><span class="dot"></span>EcoFlow</a>
+      <a class="brand-tab m" href="#marstek" data-page="marstek"><span class="dot"></span>Marstek</a>
+    </nav>
+    <section class="card" aria-labelledby="h-overview">
+      <h2 id="h-overview"><span class="num">一</span>各品牌舆论概览</h2>
+      <p class="note">每个品牌看两方面：倾向和重点讨论的话题。详细内容和原文引用见各品牌分页。<br>统计口径：统计窗口为 2026.12.17 10:08 – 2026.12.24 10:08（北京时间）。论坛逐条计数：Tweakers 和德国光伏论坛的回复逐条计入；Zendure 官方论坛新帖计入、老帖上窗口内的新回复计入，新帖下的回复不单独计数。Facebook 只计窗口内的新帖，评论不单独计数；老帖上的新回复大多没有查，没有估算计入。德国光伏论坛 EcoFlow 的 board 279（16 条）和 board 278（3 条）与日报一样不计入。<br>品牌标题旁的占比，分母是本次收集到的全部条数（约 1783–1785 条，其中其他品牌 227 条与四个品牌一样计入分母，不单独设品牌框）。四个品牌合计：Zendure 约 813 条（论坛 693、Facebook 约 120），Anker SOLIX 约 433 条（论坛 235、Facebook 约 198），EcoFlow 72 条（论坛 20、Facebook 德国群 52），Marstek 约 238–240 条（论坛 174、Facebook 约 64–66）。「约」和范围表示含 Facebook 估计：Anker 德国群约 110 条为人工计数（约 ±10%），Zendure 法国用户群约 45 条、Marstek 荷兰用户群约 50 条、荷兰官方群约 9–11 条为估计。重点讨论的话题后面的条数和占比，按该品牌自己收集到的条数计算。</p>
+      <div class="overview">
+        <div class="ov z">
+          <div class="ov-head"><h3><span class="dot"></span>Zendure</h3><div class="ov-right"><span class="ov-count"><b>约 813</b> 条<span class="pct">约 45.6%</span></span><span class="stance">整体偏负面，但有分化</span></div></div>
+          <div class="ov-row"><div class="lbl">倾向</div><p>整体偏负面，但有分化。最大的讨论是 App V7.3.0 与离线本地模式：有人称赞按秒调节，也有人抱怨旧设备被冷落、切到本地模式后回不到在线模式。负面集中在 Shelly 云事件后电表无法重新接入、固件更新后的待机功耗和更新失败，以及法国、荷兰和官方论坛的售后拖延。正面声音主要是官方论坛的圣诞活动、社区第三方工具，以及个别用户反馈新固件配合新 App 后运行正常。</p></div>
+          <div class="ov-row"><div class="lbl">重点讨论的话题</div>
+            <ul class="ov-topics">
+              <li><b>App V7.3.0 与离线本地模式：</b><span class="ov-topic-n">约 171 条 · 约 21%</span>官方论坛德、法、荷、英问答帖 131 条，Tweakers 36 条，Facebook 约 4 条。有人称赞「按秒调节」；也有人说旧设备对 Zendure「已经不值得再投入」。官方说明 Hyper 2000 因硬件通信能力限制暂不支持离线本地运行。</li>
+              <li><b>Shelly 云事件后电表无法重新接入：</b><span class="ov-topic-n">约 87 条 · 约 11%</span>官方论坛 73 条，Facebook 德、法、荷群约 14 条。用户重新授权时提示「Shelly 维护中」，有人说「两家互相推责任，也没有信息」，并要求官方说明修复进度。</li>
+              <li><b>固件更新后的待机功耗与更新失败：</b><span class="ov-topic-n">约 67 条 · 约 8%</span>官方论坛 43 条、德国光伏论坛 Mix 帖 15 条、Facebook 约 9 条。有用户说更新后待机功耗从 5 W 升到 27–29 W；法国群有 Mix 更新卡在 77%。</li>
+              <li><b>荷兰证书与保险（IEC 62619）：</b><span class="ov-topic-n">约 49 条 · 约 6%</span>Tweakers 47 条，Facebook 荷兰群约 2 条。争论 Zendure 给的是 IEC 62619 测试报告还是 CB 证书；Zendure 称 AB3000L 的 IEC 62619 认证正在完成，预计 5–6 周。</li>
+              <li><b>售后与客服拖延：</b><span class="ov-topic-n">约 19 条 · 约 2%</span>官方论坛 15 条，Facebook 约 4 条。法国用户说电池不到 3 个月就坏，光拿到退货标签就等了一个月；荷兰用户说 10 月报的问题两个多月没修好，「不会再买 Zendure」。</li>
+            </ul>
+          </div>
+          <a class="ov-more" href="#zendure">查看 Zendure 详情 →</a>
+        </div>
+        <div class="ov a">
+          <div class="ov-head"><h3><span class="dot"></span>Anker SOLIX</h3><div class="ov-right"><span class="ov-count"><b>约 433</b> 条<span class="pct">约 24.3%</span></span><span class="stance" style="background:#fef0c7;color:#b54708">整体中性，德国偏正面</span></div></div>
+          <div class="ov-row"><div class="lbl">倾向</div><p>整体中性，德国偏正面。德国 Facebook 群大量年终报告图片，多位用户表示满意；负面主要是荷兰 Tweakers 和英国群的夜间 AI / 智能模式没有按计划充电，德国群的 Wallbox V1 与 Power Dock 兼容和连接问题，以及法国群 Wallbox V1 按钮消失、充电异常。德国 1 月前的强制安全固件更新和 EEG 2027 以咨询和提醒为主。</p></div>
+          <div class="ov-row"><div class="lbl">重点讨论的话题</div>
+            <ul class="ov-topics">
+              <li><b>德国群年终报告与正面反馈：</b><span class="ov-topic-n">约 25 条 · 约 6%</span>德国群大量按 Anker 模板生成的年终报告图片，有人写「和 Anker 太阳能一起度过了很好的一年」；也有评论称这类帖子是「炫耀帖」。</li>
+              <li><b>夜间 AI / 智能模式没有按计划充电：</b><span class="ov-topic-n">约 34 条 · 约 8%</span>Tweakers 28 条，英国群约 6 条。荷兰用户说电价很低、AI 计划里也写了要充电，但夜里没有充满；英国用户说智能模式充了一小时后从凌晨 1 点开始放电。</li>
+              <li><b>强制安全固件更新与 EEG 2027：</b><span class="ov-topic-n">约 32 条 · 约 7%</span>德国光伏论坛 1 月强制更新帖 14 条、SB2 冬季模式帖 15 条，德国群约 3 条。要求 2027 年 1 月 20 日前完成；有人认为这个信息本应通过 App 通知。</li>
+              <li><b>Wallbox V1、Power Dock 兼容与法国充电问题：</b><span class="ov-topic-n">约 17 条 · 约 4%</span>德国光伏论坛约 4 条，德国群约 7 条，法国群约 6 条。有人买了即将停产的 Wallbox V1，发现不能和 SB4 配合做余电充电；法国用户说充电启停按钮和快速充电按钮消失。</li>
+            </ul>
+          </div>
+          <a class="ov-more" href="#anker">查看 Anker SOLIX 详情 →</a>
+        </div>
+        <div class="ov e">
+          <div class="ov-head"><h3><span class="dot"></span>EcoFlow</h3><div class="ov-right"><span class="ov-count"><b>72</b> 条<span class="pct">约 4.0%</span></span><span class="stance" style="background:#fef0c7;color:#b54708">可见内容中性偏负面</span></div></div>
+          <div class="ov-row"><div class="lbl">倾向</div><p>可见内容中性偏负面。德国 Facebook 群以咨询、活动和晒单为主，负面集中在 Shelly 和 Tibber Pulse 电表掉线，有人抱怨几千名用户自己处理问题却没有收到 EcoFlow 的通知；另有 Home Assistant 云 API 反复出问题。德国光伏论坛还有 Delta 2 Max 蓝牙/WiFi 失效。法国、荷兰、英国群未加入，没有读到，以下判断只代表德国群和德国光伏论坛，不能代表 EcoFlow 整体。</p></div>
+          <div class="ov-row"><div class="lbl">重点讨论的话题</div>
+            <ul class="ov-topics">
+              <li><b>Shelly 与 Tibber Pulse 电表掉线：</b><span class="ov-topic-n">约 16 条 · 约 22%</span>德国群 Shelly 约 5 条、Tibber Pulse 3 条，德国光伏论坛 Stream 帖 8 条。论坛用户报「E-348 电表通信异常」，重新绑定卡在最后一步；后来 Shelly 自行恢复。</li>
+              <li><b>Delta 2 Max 蓝牙/WiFi 失效：</b><span class="ov-topic-n">8 条 · 约 11%</span>用户说设备才买 4 个月，蓝牙和 WiFi 都连不上，App 里的设备自己消失了。</li>
+              <li><b>Home Assistant 云 API 问题：</b><span class="ov-topic-n">1 条 · 约 1%</span>用户说 Home Assistant 里的 EcoFlow 云 API 反复出问题，希望 Stream 5000 支持本地 Modbus，并说这决定他是否购买。</li>
+            </ul>
+          </div>
+          <a class="ov-more" href="#ecoflow">查看 EcoFlow 详情 →</a>
+        </div>
+        <div class="ov m">
+          <div class="ov-head"><h3><span class="dot"></span>Marstek</h3><div class="ov-right"><span class="ov-count"><b>约 238–240</b> 条<span class="pct">约 13.3–13.5%</span></span><span class="stance">整体偏负面</span></div></div>
+          <div class="ov-row"><div class="lbl">倾向</div><p>整体偏负面。负面主要是荷兰用户群固件 V150/V151 之后的配对和 Modbus 问题、换货后旧机迟迟不被取走的售后拖延，以及德国论坛 Venus A 的 KI 模式和售后。Venus E 3.0 的联网问题讨论最多，但也有用户说改用 LAN 后稳定。Marstek 官方账号在德国论坛回复「我们还在」，之后仍有用户调侃官方不便评论 Venus A。</p></div>
+          <div class="ov-row"><div class="lbl">重点讨论的话题</div>
+            <ul class="ov-topics">
+              <li><b>荷兰用户群固件 V150/V151 问题：</b><span class="ov-topic-n">约 8 条 · 约 3%</span>是否该更新、更新后 CT003 无法配对、一台更新失败、V151 的 Modbus 问题；有人建议降回 V148，评论说客服只提供恢复出厂设置。</li>
+              <li><b>售后换货拖延、旧机不取走：</b><span class="ov-topic-n">约 9 条 · 约 4%</span>荷兰用户群约 2 条、荷兰官方群约 1 条、德语 Jupiter C+ 群 1 条，德国论坛 Venus A 帖约 4 条、Venus E 换机 1 条。德国用户说坏掉的主机从 9 月起一直放着，要到明年才来取。</li>
+              <li><b>Venus E 3.0 联网：</b><span class="ov-topic-n">约 57 条 · 约 24%</span>德国论坛 Venus E 3.0 主帖 54 条、与电表失联进待机 3 条。有新用户说只能通过蓝牙稳定连接；也有人说用 LAN 后 App 到处都能用，回复称「用 LAN 稳定得多」。</li>
+              <li><b>Venus A 的 KI 模式：</b><span class="ov-topic-n">约 4 条 · 约 2%</span>德国论坛用户说所谓 KI 模式在便宜时段充电后马上放电，「算上充放电损耗，比不用储能还多花钱」。</li>
+            </ul>
+          </div>
+          <a class="ov-more" href="#marstek">查看 Marstek 详情 →</a>
+        </div>
       </div>
     </section>
-
-    <section class="card" aria-labelledby="h-product">
-      <h2 id="h-product"><span class="num">三</span>产品维度</h2>
-      <div class="two-col">
-        <div class="chart" id="product-chart"></div>
-        <div class="table-wrap"><table id="product-table"></table></div>
+    <section class="card" aria-labelledby="h-sites">
+      <h2 id="h-sites"><span class="num">二</span>关注站点</h2>
+      <p class="note">圆圈内为统计窗口内各站点的大概条数；「~」和范围表示估计。「待审」表示入群申请待审核，「未加入」表示尚未加入、看不到内容。<br>Facebook 只计新帖，评论不单独计数。论坛圆圈为计入条数：德国光伏论坛阳台储能版块 341 条（含其他品牌 226 条），厂商专区为 Marstek 174 条加 EcoFlow 11 条；Zendure 官方论坛计入 531 条（新帖 343、老帖新回复 188），其中 1 条是 Solis，归其他品牌。EcoFlow 的 board 279（16 条）和 board 278（3 条）不计入。</p>
+      <div class="sites">
+        <a class="site z" href="https://www.facebook.com/groups/167439306092447/" target="_blank" rel="noopener"><span class="circle">~16</span><span class="nm2">Zendure 德国<small>FB 官方群</small></span></a>
+        <a class="site z" href="https://www.facebook.com/groups/8540388606004002/" target="_blank" rel="noopener"><span class="circle">~30</span><span class="nm2">Zendure 法国<small>FB 官方群</small></span></a>
+        <a class="site z" href="https://www.facebook.com/groups/1253930799957312/" target="_blank" rel="noopener"><span class="circle">~10</span><span class="nm2">Zendure 荷兰<small>FB 官方群</small></span></a>
+        <a class="site z" href="https://www.facebook.com/groups/2013096569057541/" target="_blank" rel="noopener"><span class="circle">~45</span><span class="nm2">Zendure 法国<small>FB 用户群（估计）</small></span></a>
+        <a class="site z" href="https://www.facebook.com/groups/674213125584749/" target="_blank" rel="noopener"><span class="circle">~15</span><span class="nm2">Zendure 荷兰<small>FB 用户群</small></span></a>
+        <a class="site z" href="https://www.facebook.com/groups/1388806272424910/" target="_blank" rel="noopener"><span class="circle">~4</span><span class="nm2">Zendure 德国<small>FB 用户群 SolarFlow 800 Pro</small></span></a>
+        <a class="site a" href="https://www.facebook.com/groups/ankersolixde/" target="_blank" rel="noopener"><span class="circle">~110</span><span class="nm2">Anker 德国<small>FB 群（人工计数 ±10%）</small></span></a>
+        <a class="site a" href="https://www.facebook.com/groups/ankersolixfr/" target="_blank" rel="noopener"><span class="circle">~11</span><span class="nm2">Anker 法国<small>FB 群</small></span></a>
+        <a class="site a" href="https://www.facebook.com/groups/1095092075836926/" target="_blank" rel="noopener"><span class="circle pending">待审</span><span class="nm2">Anker 荷兰<small>FB 群</small></span></a>
+        <a class="site a" href="https://www.facebook.com/groups/ankersolixrenewableenergysupporthub/" target="_blank" rel="noopener"><span class="circle">~77</span><span class="nm2">Anker 英国<small>FB 群</small></span></a>
+        <a class="site e" href="https://www.facebook.com/groups/ecoflowclubdeutsch/" target="_blank" rel="noopener"><span class="circle">52</span><span class="nm2">EcoFlow 德国<small>FB 群（逐条计数）</small></span></a>
+        <a class="site e" href="https://www.facebook.com/groups/ecoflowfrancophone/" target="_blank" rel="noopener"><span class="circle pending">未加入</span><span class="nm2">EcoFlow 法国<small>FB 群</small></span></a>
+        <a class="site e" href="https://www.facebook.com/groups/efnetherlands" target="_blank" rel="noopener"><span class="circle pending">未加入</span><span class="nm2">EcoFlow 荷兰<small>FB 群</small></span></a>
+        <a class="site e" href="https://www.facebook.com/groups/ecoflowuk/" target="_blank" rel="noopener"><span class="circle pending">未加入</span><span class="nm2">EcoFlow 英国<small>FB 群</small></span></a>
+        <a class="site m" href="https://www.facebook.com/groups/4100738610206720/" target="_blank" rel="noopener"><span class="circle">~9–11</span><span class="nm2">Marstek 荷兰<small>FB 官方群</small></span></a>
+        <a class="site m" href="https://www.facebook.com/groups/9076528425802065/" target="_blank" rel="noopener"><span class="circle">~50</span><span class="nm2">Marstek 荷兰<small>FB 用户群（估计）</small></span></a>
+        <a class="site m" href="https://www.facebook.com/groups/1484510439594908/" target="_blank" rel="noopener"><span class="circle">5</span><span class="nm2">Marstek 德语<small>FB 用户群 Jupiter C+</small></span></a>
+        <a class="site f" href="https://www.photovoltaikforum.com/board/156-pv-anlage-ohne-eeg-balkonkraftwerke/" target="_blank" rel="noopener"><span class="circle">341</span><span class="nm2">德国光伏论坛<small>阳台储能版块</small></span></a>
+        <a class="site f" href="https://www.photovoltaikforum.com/" target="_blank" rel="noopener"><span class="circle">185</span><span class="nm2">德国光伏论坛<small>Marstek / EcoFlow 厂商专区</small></span></a>
+        <a class="site z" href="https://community.zendure.com/" target="_blank" rel="noopener"><span class="circle">531</span><span class="nm2">Zendure 官方论坛<small>community.zendure.com</small></span></a>
+        <a class="site z" href="https://gathering.tweakers.net/forum/list_messages/2281796" target="_blank" rel="noopener"><span class="circle">147</span><span class="nm2">Zendure 荷兰<small>Tweakers 大帖</small></span></a>
+        <a class="site a" href="https://gathering.tweakers.net/forum/list_messages/2315764/last" target="_blank" rel="noopener"><span class="circle">145</span><span class="nm2">Anker 荷兰<small>Tweakers 大帖</small></span></a>
       </div>
     </section>
-
-    <section class="card" aria-labelledby="h-topics">
-      <h2 id="h-topics"><span class="num">四</span>话题监测</h2>
-      <div class="topics" id="topics"></div>
+    <section class="card" aria-labelledby="h-issues">
+      <h2 id="h-issues"><span class="num">三</span>存在的问题与评论区回复</h2>
+      <p class="note">Facebook 这次大多没有保留帖子链接，没有链接的只写群名和作者。</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>品牌 / 国家</th><th>存在的问题</th><th>评论区回复</th><th>链接</th></tr></thead>
+          <tbody>
+            <tr><td><span class="tag z">Zendure</span> 德国、法国、荷兰 · 官方论坛</td><td>Shelly 云 12 月 17 日发生安全事件后，用户改密码，Zendure App 里的 Shelly 读数冻结，重新授权时提示「Shelly 平台维护中」，无法重新接入。</td><td>版主多次说明原因在 Shelly 一侧，Zendure 正与 Shelly 一起处理，建议解绑后重新绑定，不行就开工单；部分用户已恢复。有用户要求官方说明修复进度，也有人说两家互相推责任。</td><td class="links"><a href="https://community.zendure.com/d/35541" target="_blank" rel="noopener">官方论坛帖 ↗</a><a href="https://community.zendure.com/d/35608" target="_blank" rel="noopener">官方论坛帖 ↗</a></td></tr>
+            <tr><td><span class="tag z">Zendure</span> 德国 · Facebook 官方群</td><td>SolarFlow 4000 Mix Pro 夜间更新后电量从 39% 掉到 0%，无法充电也无法关机（Christoph Gowin）。</td><td>管理员 Oliver Scheithauer 说自己也遇到同样问题，办法是拔掉电源和光伏、长按按钮 30 秒、至少等 30 秒再接回。另有用户说三台 SF4000 Pro 在固件 2.2.0 上没有问题。</td><td class="links">德国官方群 · Christoph Gowin</td></tr>
+            <tr><td><span class="tag z">Zendure</span> 德国 · 官方论坛、光伏论坛</td><td>更新到新固件后待机功耗上升：官方论坛用户说从 5 W 升到 27–29 W；光伏论坛用户说夜里耗 66 W，以前是 5 W。</td><td>官方论坛楼主后来认为是逆变器被反复唤醒导致的。光伏论坛同一帖里也有用户说更新后一切正常，配合新 App 7.3.0 本地模式也能用。</td><td class="links"><a href="https://community.zendure.com/d/35526" target="_blank" rel="noopener">官方论坛帖 ↗</a><a href="https://www.photovoltaikforum.com/thread/261157/?postID=4967280#post4967280" target="_blank" rel="noopener">光伏论坛回复 ↗</a></td></tr>
+            <tr><td><span class="tag z">Zendure</span> 法国 · Facebook 官方群、用户群</td><td>电池不到 3 个月就坏，光拿到退货标签就等了一个月，回复大约每 5 天一次，售后仓库圣诞期间关闭 3 周（Sebastien Grouet）。</td><td>有人说自己的 Hyper 换货等了 4 个月；用户群里他再次发帖，建议大家千万不要在收到新机前先寄回旧机。</td><td class="links">法国官方群、法国用户群 · Sebastien Grouet</td></tr>
+            <tr><td><span class="tag z">Zendure</span> 荷兰 · Facebook 用户群</td><td>10 月 12 日报的问题两个多月仍未修好，Zendure 同意换电池但没有库存；用户表示不会再买 Zendure（Wim Rietveld）。</td><td>评论里有人说自己也有类似问题。</td><td class="links">荷兰用户群 · Wim Rietveld</td></tr>
+            <tr><td><span class="tag z">Zendure</span> 荷兰 · Tweakers</td><td>开启离线本地模式后切不回在线模式；另有 P1 电表在 App 显示断开，但用电曲线仍在更新。</td><td>本地模式的问题，楼主问有没有人有经验。P1 的问题，拔插电源后恢复；另一位用户认为应该报告给 Zendure，看起来是 App 的软件问题。</td><td class="links"><a href="https://gathering.tweakers.net/forum/list_messages/86843270#86843270" target="_blank" rel="noopener">本地模式 ↗</a><a href="https://gathering.tweakers.net/forum/list_messages/86856300#86856300" target="_blank" rel="noopener">P1 电表 ↗</a></td></tr>
+            <tr><td><span class="tag z">Zendure</span> 荷兰 · Tweakers</td><td>用户认为 Zendure 提供的是 IEC 62619 测试报告，而不是保险公司要求的 CB 证书。</td><td>12 月 23 日有用户转述 Zendure：AB3000L 的 IEC 62619 认证正在完成并已优先处理，预计 5–6 周后可在下载中心获取。</td><td class="links"><a href="https://gathering.tweakers.net/forum/list_messages/86821272#86821272" target="_blank" rel="noopener">证书讨论 ↗</a><a href="https://gathering.tweakers.net/forum/list_messages/86859004#86859004" target="_blank" rel="noopener">Zendure 说法 ↗</a></td></tr>
+            <tr><td><span class="tag a">Anker</span> 荷兰 · Tweakers；英国 · Facebook</td><td>夜间 AI / 智能模式没有按计划充电。荷兰用户说电价很低、AI 计划里写了充电，但夜里没有充满；英国用户说智能模式充了一小时后从凌晨 1 点开始放电，也有人连续 3 天分时模式没有充电。</td><td>有人质疑价差太小不值得充放电，楼主回应价差约 9 欧分，问题在 Anker 的 AI 控制不工作。英国评论提到 App 的「超级非高峰」设置，以及 Home Assistant 集成更新后的问题；Anker UK 回复了其中一位用户。</td><td class="links"><a href="https://gathering.tweakers.net/forum/list_messages/86851330#86851330" target="_blank" rel="noopener">荷兰回复 ↗</a><br>英国群 · Ben Stewart</td></tr>
+            <tr><td><span class="tag a">Anker</span> 德国 · 光伏论坛、Facebook</td><td>1 月前的强制安全固件更新：要求 2027 年 1 月 20 日前完成，不更新的设备会失去云连接；德国群的安全固件通知有 83 条评论，多位用户还没收到更新。</td><td>有人担心把系统收起来冬眠的用户会漏掉，也有人说冬天收起来的只需接电开机更新；有用户认为这个信息本应通过 App 通知。</td><td class="links"><a href="https://www.photovoltaikforum.com/thread/266811/?postID=4965109#post4965109" target="_blank" rel="noopener">光伏论坛回复 ↗</a><br>德国群 · David Pochstein</td></tr>
+            <tr><td><span class="tag a">Anker</span> 德国、法国 · Facebook；德国 · 光伏论坛</td><td>Wallbox V1 与 Solarbank 4 不能直接配合做余电充电；德国群有人说 Power Dock 和 Wallbox V1 每 15–20 分钟断开一次；法国用户说充电启停按钮和 OCPP 连接丢失，快速充电按钮消失、充电卡在 1.4 kW。</td><td>回复说需要 Power Dock，而 SB4 的软件支持还没有；Solarbank Max 与 Power Dock 的兼容预计 1 月固件支持。德国一位用户安全更新后无法停止充电（55 条回复），后来更新说 Anker 已修复。</td><td class="links"><a href="https://www.photovoltaikforum.com/thread/260628/?postID=4965352#post4965352" target="_blank" rel="noopener">光伏论坛回复 ↗</a><br>德国群 · Nic Eh；法国群 · Nicolas LF</td></tr>
+            <tr><td><span class="tag e">EcoFlow</span> 德国 · Facebook、光伏论坛</td><td>Shelly 云事件后电表掉线或无法配对；随后 Tibber Pulse 也出现掉线。论坛用户报「E-348 电表通信异常」，重新绑定卡在最后一步。</td><td>评论说后来恢复了；有人抱怨几千名用户自己处理问题，却没有收到 EcoFlow 的通知。论坛回复建议解除 Shelly 账号关联后重新绑定。</td><td class="links"><a href="https://www.photovoltaikforum.com/thread/246325/?postID=4965601#post4965601" target="_blank" rel="noopener">光伏论坛回复 ↗</a><br>德国群 · Philipp Dreitausend、Anna Reuter</td></tr>
+            <tr><td><span class="tag e">EcoFlow</span> 德国 · 光伏论坛</td><td>Delta 2 Max 买了 4 个月，蓝牙和 WiFi 都连不上，App 里的设备自己消失。</td><td>有人建议用第二部手机在旁边看是否能搜到蓝牙；也有人指出 App 更新后要在「设备」页查看。</td><td class="links"><a href="https://www.photovoltaikforum.com/thread/266767/?postID=4963488#post4963488" target="_blank" rel="noopener">光伏论坛帖 ↗</a></td></tr>
+            <tr><td><span class="tag m">Marstek</span> 荷兰 · Facebook 用户群</td><td>固件 V150/V151 之后 CT003 无法配对、一台更新失败、V151 出现 Modbus 问题。</td><td>有人建议降回 V148；评论说客服只提供恢复出厂设置。</td><td class="links">荷兰用户群 · Pascal Dautzenberg、Emanuel Bron 等</td></tr>
+            <tr><td><span class="tag m">Marstek</span> 荷兰 · Facebook；德国 · 光伏论坛、Facebook</td><td>换货后旧机迟迟不被取走：荷兰用户收到替换的 E3，但坏机没有被取走；德国用户说坏掉的主机从 9 月起一直放着，要到明年才来取。</td><td>德语 Jupiter C+ 群有回复说换货 2–3 周到，但 8、9 月的坏机一直没被取走。德国 Venus A 帖另一位用户在首次确认约 4 天后收到同意换货的邮件。</td><td class="links"><a href="https://www.photovoltaikforum.com/thread/251994/?postID=4967488#post4967488" target="_blank" rel="noopener">光伏论坛回复 ↗</a><br>荷兰用户群 · Bert Bellen</td></tr>
+            <tr><td><span class="tag m">Marstek</span> 德国 · 光伏论坛</td><td>Venus E 3.0 只能通过蓝牙稳定连接；另有自用模式下约 4 小时后与电表失联并进入待机。</td><td>有用户说改用 LAN、关闭蓝牙后 App 到处都能用；失联帖的回复称「用 LAN 稳定得多」。</td><td class="links"><a href="https://www.photovoltaikforum.com/thread/250638/?postID=4963513#post4963513" target="_blank" rel="noopener">联网问题 ↗</a><a href="https://www.photovoltaikforum.com/thread/266843/?postID=4967379#post4967379" target="_blank" rel="noopener">LAN 回复 ↗</a></td></tr>
+          </tbody>
+        </table>
+      </div>
     </section>
+  </div>
 
-    <section class="card" aria-labelledby="h-quotes">
-      <h2 id="h-quotes"><span class="num">五</span>代表性评论</h2>
-      <div class="quotes" id="quotes"></div>
+  <div class="page" id="page-zendure" data-page="zendure" hidden>
+    <section class="hero brand-hero">
+      <div>
+        <p class="eyebrow">四品牌社群与论坛一周汇总 · Zendure 分页</p>
+        <h1>Zendure · 过去一周</h1>
+        <p class="range">2026.12.17 10:08 – 2026.12.24 10:08（北京时间）</p>
+      </div>
+      <div class="hero-meta"><a class="back-link" href="#summary">← 返回汇总页</a></div>
     </section>
+    <nav class="brand-tabs" aria-label="页面切换">
+      <a class="brand-tab s" href="#summary" data-page="summary"><span class="dot"></span>汇总</a>
+      <a class="brand-tab z" href="#zendure" data-page="zendure"><span class="dot"></span>Zendure</a>
+      <a class="brand-tab a" href="#anker" data-page="anker"><span class="dot"></span>Anker SOLIX</a>
+      <a class="brand-tab e" href="#ecoflow" data-page="ecoflow"><span class="dot"></span>EcoFlow</a>
+      <a class="brand-tab m" href="#marstek" data-page="marstek"><span class="dot"></span>Marstek</a>
+    </nav>
+    <section class="card" id="panel-zendure" role="tabpanel">
+      <div class="panel-head"><h2><span class="num">一</span>Zendure · 过去一周核心要点</h2></div>
+      <div class="share z"><p class="share-lead"><b>帖子数量与占比：</b>Zendure 共收集到约 813 条：论坛 693 条（Zendure 官方论坛 530、Tweakers 荷兰大帖 147、德国光伏论坛阳台储能版块中 Zendure 相关 16），Facebook 约 120 条（官方群德国约 16、法国约 30、荷兰约 10，用户群法国约 45、荷兰约 15、德国约 4）。其中与下面第 2–6 条观点相关的约 393 条，占约 48%；其余约 420 条，占约 52%。</p><ul class="vp-list"><li><span class="vp-no">2</span>App V7.3.0 与离线本地模式<b>约 171 条</b><span class="vp-pct">约 21%</span></li><li><span class="vp-no">3</span>Shelly 云事件后电表无法重新接入<b>约 87 条</b><span class="vp-pct">约 11%</span></li><li><span class="vp-no">4</span>固件更新后的待机功耗与更新失败<b>约 67 条</b><span class="vp-pct">约 8%</span></li><li><span class="vp-no">5</span>荷兰证书与保险<b>约 49 条</b><span class="vp-pct">约 6%</span></li><li><span class="vp-no">6</span>售后与客服拖延<b>约 19 条</b><span class="vp-pct">约 2%</span></li></ul><p class="share-rest">其余约 420 条主要是：官方论坛的第三方工具（PV-Monitor、HA 工具等，59 条）、圣诞活动与社区感谢帖（48 条）、积分与兑换（9 条）、ZENKI 模式异常（10 条），以及官方论坛的使用、设置及其他问题（142 条）；Tweakers 的 P1 电表在 App 显示断开（25 条）、RS485 / 3CT-S 能否本地控制（21 条）和其他使用问题；德国光伏论坛 1 条；以及 Facebook 群里的安装咨询、冬季用电策略、圣诞活动和晒单等。</p></div>
+      <ol class="highlights">
+        <li><p class="hl-text">整体偏负面，但有分化。讨论最多的是 App V7.3.0 与离线本地模式，称赞和抱怨都有：有人称赞本地模式按秒调节，也有人说旧设备被冷落，还有人切到本地模式后回不到在线模式。负面最集中的是 Shelly 云 12 月 17 日事件后电表无法重新接入，用户说两家互相推责任，要求官方说明。其次是固件更新后的问题：有人说待机功耗从 5 W 升到 27–29 W，法国群有更新卡在 77%，德国官方群有 4000 Mix Pro 更新后电量掉到 0%。售后方面，法国用户说电池坏了以后受理很慢，荷兰用户说问题两个多月没修好、不会再买。荷兰 Tweakers 继续争论 IEC 62619 测试报告和 CB 证书。</p></li>
+
+        <li><div class="hl-text case"><p class="case-title">App V7.3.0 与离线本地模式：官方论坛本周最大讨论<span class="case-count">约 171 条 · 约 21%</span></p><dl class="case-rows">
+          <div class="case-row"><dt>构成</dt><dd>官方论坛德、法、荷、英问答帖 131 条，Tweakers 36 条，Facebook 约 4 条（法国官方群、法国用户群的本地模式问题，荷兰官方群的 V7.3.0 公告帖）。</dd></div>
+          <div class="case-row"><dt>正面</dt><dd>德国用户试用离线本地模式后说「按秒调节」，快得让他惊喜；但也发现三台储能的充电量差得太多，希望调整。德国光伏论坛也有用户说更新后一切正常，配合新 App 本地模式也能用。</dd></div>
+          <div class="case-row"><dt>抱怨</dt><dd>有人说旧设备（hub 1200、hub2000 等）对 Zendure 已经不值得再投入。法国用户希望有折中方案：保留数据统计，同时能本地控制。Tweakers 有用户开启离线本地模式后回不到在线模式；法国群也有用户试了离线模式后回不到云端模式。</dd></div>
+          <div class="case-row"><dt>官方说明</dt><dd>Zendure 产品团队回复：Hyper 2000 因硬件通信能力限制暂不支持离线本地运行；800 Pro / 800 Pro 2 预计 1 月中旬的固件支持。</dd></div>
+        </dl></div>
+          <div class="hl-links"><a href="https://community.zendure.com/d/35219" target="_blank" rel="noopener">官方论坛德语问答帖 ↗</a><a href="https://gathering.tweakers.net/forum/list_messages/86843270#86843270" target="_blank" rel="noopener">Tweakers 回复 ↗</a></div>
+          <article class="quote hl-quote positive">
+            <div class="meta"><span>🇩🇪 德语</span><span>Zendure 官方论坛 · ZenUser1603Ya59 · 12/18 18:58</span><a href="https://community.zendure.com/d/35219" target="_blank" rel="noopener">查看原帖</a></div>
+            <blockquote>ich probierte den Offline-Lokalmodus gleich aus. Ich war begeistert wie schnell er sofort im Sekundentakt regelt.</blockquote>
+            <div class="zh">我马上试了离线本地模式，它能按秒调节，快得让我惊喜。</div>
+          </article>
+          <article class="quote hl-quote negative">
+            <div class="meta"><span>🇩🇪 德语</span><span>Zendure 官方论坛 · w.friedrich · 12/17 16:48</span><a href="https://community.zendure.com/d/35219" target="_blank" rel="noopener">查看原帖</a></div>
+            <blockquote>die alten Geräte (hub 1200, hub2000 usw.) sind für Zendure keine Investition mehr wert.</blockquote>
+            <div class="zh">旧设备（hub 1200、hub2000 等）对 Zendure 来说已经不值得再投入。</div>
+          </article>
+          <article class="quote hl-quote">
+            <div class="meta"><span>🇩🇪 德语</span><span>Zendure 官方论坛 · Zendure Product Team · 12/21 18:23</span><a href="https://community.zendure.com/d/35219" target="_blank" rel="noopener">查看原帖</a></div>
+            <blockquote>die 800 Pro und 800 Pro 2 werden voraussichtlich in der Firmware-Version Mitte Januar die Offline-Lokalisierung unterstützen. […] Der Hyper 2000 wird diese Funktion aufgrund der Einschränkungen der Hardware-Kommunikationsfähigkeit vorerst nicht unterstützen.</blockquote>
+            <div class="zh">800 Pro 和 800 Pro 2 预计在 1 月中旬的固件版本中支持离线本地运行。[…] Hyper 2000 由于硬件通信能力的限制，暂时不支持这一功能。</div>
+          </article>
+        </li>
+
+        <li><div class="hl-text case"><p class="case-title">Shelly 云事件后，电表无法重新接入 Zendure<span class="case-count">约 87 条 · 约 11%</span></p><dl class="case-rows">
+          <div class="case-row"><dt>构成</dt><dd>官方论坛 73 条（71 个新帖），Facebook 约 14 条：德国官方群约 3 条、法国官方群数条、法国用户群约 5 条、荷兰官方群约 1 条。</dd></div>
+          <div class="case-row"><dt>发生了什么</dt><dd>12 月 17 日 Shelly 云发生安全事件。用户改密码后，Zendure App 里的 Shelly 读数冻结，重新授权时提示「Shelly 平台维护中」。</dd></div>
+          <div class="case-row"><dt>用户怎么说</dt><dd>有用户要求官方说明 Zendure 与 Shelly 连接的修复进度和后续安排；另一位用户说两家互相推责任，也没有信息，并批评支持很差。法国用户群 Cedric Pradillon 的帖子有 40 条评论，问 Zendure 什么时候修好。</dd></div>
+          <div class="case-row"><dt>官方与评论区</dt><dd>版主多次转述客服说明：原因是 Shelly 服务器的安全事件，Shelly 临时改了集成接口，新设备授权暂时不行；建议解绑后重新绑定，不行就开工单。部分用户已恢复。德国官方群活跃用户 Peter Stubbe 发了事件说明和重设密码建议，有 29 条评论。</dd></div>
+        </dl></div>
+          <div class="hl-links"><a href="https://community.zendure.com/d/35541" target="_blank" rel="noopener">官方论坛帖 ↗</a><a href="https://community.zendure.com/d/35608" target="_blank" rel="noopener">官方论坛帖 ↗</a></div>
+          <article class="quote hl-quote negative">
+            <div class="meta"><span>🇩🇪 德语</span><span>Zendure 官方论坛 · ZenUser25FCRJV · 12/23 21:39</span><a href="https://community.zendure.com/d/35608" target="_blank" rel="noopener">查看原帖</a></div>
+            <blockquote>Beide schieben sich die Probleme zu und es gibt keine Informationen. Das spricht nicht für die Firmen. Support sehr schlecht…</blockquote>
+            <div class="zh">两家互相推责任，也没有信息。这不能为这两家公司加分。支持很差……</div>
+          </article>
+          <article class="quote hl-quote">
+            <div class="meta"><span>🇩🇪 德语</span><span>Zendure 官方论坛 · ZenUser241A2jqf · 12/22 21:15</span><a href="https://community.zendure.com/d/35541" target="_blank" rel="noopener">查看原帖</a></div>
+            <blockquote>Bitte eine offizielle Info zum Stand und Ausblick der Reparatur der Zendure Shelly Kopplung</blockquote>
+            <div class="zh">请给一个关于 Zendure 与 Shelly 连接修复进度和后续安排的官方说明。</div>
+          </article>
+        </li>
+
+        <li><div class="hl-text case"><p class="case-title">固件更新后的待机功耗与更新失败<span class="case-count">约 67 条 · 约 8%</span></p><dl class="case-rows">
+          <div class="case-row"><dt>构成</dt><dd>官方论坛固件更新后的待机、校准与故障 43 条，德国光伏论坛 SolarFlow Mix 帖 15 条，Facebook 约 9 条（德国官方群约 2 条、法国官方群约 3 条、法国用户群约 2 条、荷兰用户群约 2 条）。</dd></div>
+          <div class="case-row"><dt>待机功耗</dt><dd>官方论坛 Thomas1305 说 4000 Mix AC+ 更新后待机功耗从 5 W 升到 27–29 W，要求尽快修复或允许降级；他后来认为是逆变器被反复唤醒导致的。光伏论坛 HulleBulle 说夜里耗 66 W，以前是 5 W。</dd></div>
+          <div class="case-row"><dt>更新失败与故障</dt><dd>法国用户群有 SF4000 Mix AC+ 更新到固件 2.2.0 失败或卡在 77%；德国官方群 Christoph Gowin 说 4000 Mix Pro 夜间更新后电量从 39% 掉到 0%，无法充电也无法关机，管理员说自己也遇到，给出断电长按复位的办法。法国官方群有人提醒固件 2.1.0 会把充放电限制在约 450 W。</dd></div>
+          <div class="case-row"><dt>正面反馈</dt><dd>光伏论坛 Ralf77 说更新后一切正常，配合新 App 7.3.0 本地模式也能用。</dd></div>
+        </dl></div>
+          <div class="hl-links"><a href="https://community.zendure.com/d/35526" target="_blank" rel="noopener">官方论坛帖 ↗</a><a href="https://www.photovoltaikforum.com/thread/261157/?postID=4967280#post4967280" target="_blank" rel="noopener">光伏论坛回复 ↗</a></div>
+          <article class="quote hl-quote negative">
+            <div class="meta"><span>🇩🇪 德语</span><span>Zendure 官方论坛 · Thomas1305 · 12/22 17:21</span><a href="https://community.zendure.com/d/35526" target="_blank" rel="noopener">查看原帖</a></div>
+            <blockquote>Nach dem Update auf die neue FW ist der Standby Verbrauch von 5 Watt auf 27-29 Watt gestiegen. Bitte behebt das schnellstmöglich oder bietet ein Downgrade auf die vorherige FW an.</blockquote>
+            <div class="zh">更新到新固件后，待机功耗从 5 W 升到了 27–29 W。请尽快修复，或者提供降级回旧固件的办法。</div>
+          </article>
+          <article class="quote hl-quote positive">
+            <div class="meta"><span>🇩🇪 德语</span><span>德国光伏论坛 · Ralf77 · 12/20 17:14</span><a href="https://www.photovoltaikforum.com/thread/261157/?postID=4965707#post4965707" target="_blank" rel="noopener">查看原回复</a></div>
+            <blockquote>Ja, habe das Update drauf und es läuft jetzt alles super. Mit der neuen App 7.3.0 geht jetzt auch der lokale Modus.</blockquote>
+            <div class="zh">是的，我已经装了更新，现在一切都很好。配合新 App 7.3.0，本地模式也能用了。</div>
+          </article>
+        </li>
+
+        <li><div class="hl-text case"><p class="case-title">荷兰：IEC 62619 测试报告还是 CB 证书，以及保险要求<span class="case-count">约 49 条 · 约 6%</span></p><dl class="case-rows">
+          <div class="case-row"><dt>构成</dt><dd>Tweakers Zendure 大帖 47 条，Facebook 约 2 条（荷兰官方群的证书下载说明、荷兰用户群的保险讨论）。</dd></div>
+          <div class="case-row"><dt>用户怎么说</dt><dd>Tweakers 用户 Jan-tweak 认为 Zendure 给错了文件：拿到的是 IEC 62619 测试报告，而不是保险公司要求的 CB 证书，并指出报告上写明它本身不能作为 CB 测试报告。保险公司（Achmea、Interpolis、Centraal Beheer、FBTO）对插头电池、固定安装、800 W 和总容量的要求说法不一。</dd></div>
+          <div class="case-row"><dt>Zendure 说法</dt><dd>12 月 23 日 Taro 转述 Zendure：AB3000L 的 IEC 62619 认证正在完成并已优先处理，整个过程预计 5–6 周，之后可在下载中心获取。荷兰官方群版主也说 IEC 62619 证书已可下载，AB3000L 的证书仍在进行中。</dd></div>
+        </dl></div>
+          <div class="hl-links"><a href="https://gathering.tweakers.net/forum/list_messages/86821272#86821272" target="_blank" rel="noopener">Tweakers 回复 ↗</a><a href="https://gathering.tweakers.net/forum/list_messages/86859004#86859004" target="_blank" rel="noopener">Zendure 说法 ↗</a></div>
+          <article class="quote hl-quote negative">
+            <div class="meta"><span>🇳🇱 荷兰语</span><span>Tweakers Zendure 大帖 · Jan-tweak · 12/17 17:38</span><a href="https://gathering.tweakers.net/forum/list_messages/86821272#86821272" target="_blank" rel="noopener">查看原回复</a></div>
+            <blockquote>eigenlijk heeft Zendure het verkeerde document aangeboden; wat je krijgt is het test rapport IEC 62619 maar eigenlijk niet het test (CB) certificaat IEC 62619 wat eigenlijk de eis van de verzekeraar is</blockquote>
+            <div class="zh">Zendure 其实给错了文件；你拿到的是 IEC 62619 测试报告，而不是 IEC 62619 的（CB）证书，而后者才是保险公司的要求。</div>
+          </article>
+        </li>
+
+        <li><div class="hl-text case"><p class="case-title">售后与客服拖延：法国、荷兰和官方论坛<span class="case-count">约 19 条 · 约 2%</span></p><dl class="case-rows">
+          <div class="case-row"><dt>构成</dt><dd>官方论坛售后与客服 15 条，Facebook 约 4 条（法国官方群、法国用户群的同一位用户投诉，荷兰用户群 1 条，德国用户群 1 条）。</dd></div>
+          <div class="case-row"><dt>法国</dt><dd>Sebastien Grouet 说电池不到 3 个月就坏，光拿到退货标签就等了一个月，回复大约每 5 天一次，售后仓库圣诞期间关闭 3 周，他将超过 3 个月没有电池可用。评论里有人说自己的 Hyper 换货等了 4 个月。</dd></div>
+          <div class="case-row"><dt>荷兰</dt><dd>荷兰用户群 Wim Rietveld 说 10 月 12 日报的问题两个多月仍未修好，Zendure 同意换电池但没有库存，表示不会再买 Zendure。官方论坛一位荷兰用户说邮件有回复但没有处理，并称会到处公开。</dd></div>
+          <div class="case-row"><dt>官方论坛</dt><dd>德国用户 iceman 说 Hub1200 更换后四周一直有问题，二十多封邮件只收到同样的工单状态询问和 AI 客服回复。版主两次表示会把工单号转给内部联系人。</dd></div>
+        </dl></div>
+          <div class="hl-links"><a href="https://community.zendure.com/d/35276" target="_blank" rel="noopener">官方论坛帖 ↗</a><a href="https://community.zendure.com/d/35277" target="_blank" rel="noopener">官方论坛帖 ↗</a></div>
+          <article class="quote hl-quote negative">
+            <div class="meta"><span>🇳🇱 荷兰语</span><span>Zendure 官方论坛 · ZenUser14AUE6qf · 12/17 17:14</span><a href="https://community.zendure.com/d/35277" target="_blank" rel="noopener">查看原帖</a></div>
+            <blockquote>Slechte behandeling Zendure […] Mijn mail wordt beantwoord maar er gebeurt niks mee. Ben het echt moe!</blockquote>
+            <div class="zh">Zendure 对待很差。[…] 我的邮件有回复，但没有任何处理。我真的受够了！</div>
+            <div class="src">Facebook 群里的售后投诉，抓取记录只保留了摘要，没有保留原文和链接。</div>
+          </article>
+        </li>
+      </ol>
+    </section>
+    <section class="card">
+      <h2><span class="num">二</span>趋势与正负面反馈</h2>
+      <ul class="trend">
+        <li class="pos"><b>正面：</b>离线本地模式按秒调节得到称赞；德国光伏论坛有用户说更新后运行正常。官方论坛的圣诞活动、社区感谢帖和用户自制的 PV-Monitor 等第三方工具整体偏正面。法国官方群有用户晒一年用电从 9800 kWh 降到 3890 kWh。</li>
+        <li class="neg"><b>负面：</b>Shelly 事件后电表无法重新接入，用户抱怨两家互相推责任、缺少官方说明；固件更新后待机功耗上升、更新失败；旧设备不支持离线本地模式；法国、荷兰售后拖延。</li>
+        <li class="mix"><b>其他：</b>Tweakers 上 P1 电表在 App 显示断开但曲线仍更新（25 条），以及 RS485 / 3CT-S 能否本地控制的争论（21 条），语气比较冲。</li>
+      </ul>
+    </section>
+    <section class="card">
+      <h2><span class="num">三</span>建议重点关心的问题</h2>
+      <ol class="focus">
+        <li>Shelly 事件后的电表问题：用户要求 Zendure 正式说明修复进度，并认为两家在互相推责任。</li>
+        <li>App V7.3.0 离线本地模式：旧设备（Hyper 2000、HUB2000）暂不支持，已有旧设备用户表达不满；也有用户切到本地模式后回不到在线模式。</li>
+        <li>固件更新后的待机功耗上升和更新卡在 77%，以及德国官方群 4000 Mix Pro 更新后电量掉到 0%。</li>
+        <li>售后：法国换货等待时间长，荷兰用户两个多月问题未修、表示不会再买。</li>
+        <li>荷兰 AB3000L 的 IEC 62619 认证，Zendure 称预计还需 5–6 周。</li>
+      </ol>
+    </section>
+  </div>
+
+  <div class="page" id="page-anker" data-page="anker" hidden>
+    <section class="hero brand-hero">
+      <div>
+        <p class="eyebrow">四品牌社群与论坛一周汇总 · Anker SOLIX 分页</p>
+        <h1>Anker SOLIX · 过去一周</h1>
+        <p class="range">2026.12.17 10:08 – 2026.12.24 10:08（北京时间）</p>
+      </div>
+      <div class="hero-meta"><a class="back-link" href="#summary">← 返回汇总页</a></div>
+    </section>
+    <nav class="brand-tabs" aria-label="页面切换">
+      <a class="brand-tab s" href="#summary" data-page="summary"><span class="dot"></span>汇总</a>
+      <a class="brand-tab z" href="#zendure" data-page="zendure"><span class="dot"></span>Zendure</a>
+      <a class="brand-tab a" href="#anker" data-page="anker"><span class="dot"></span>Anker SOLIX</a>
+      <a class="brand-tab e" href="#ecoflow" data-page="ecoflow"><span class="dot"></span>EcoFlow</a>
+      <a class="brand-tab m" href="#marstek" data-page="marstek"><span class="dot"></span>Marstek</a>
+    </nav>
+    <section class="card" id="panel-anker" role="tabpanel">
+      <div class="panel-head"><h2><span class="num">一</span>Anker SOLIX · 过去一周核心要点</h2></div>
+      <div class="share a"><p class="share-lead"><b>帖子数量与占比：</b>Anker SOLIX 共收集到约 433 条：论坛 235 条（Tweakers 荷兰大帖 145、德国光伏论坛阳台储能版块中 Anker 相关 90），Facebook 约 198 条（德国群约 110、英国群约 77、法国群约 11；荷兰群入群仍待审核，没有读到）。其中与下面第 2–5 条观点相关的约 108 条，占约 25%；其余约 325 条，占约 75%。</p><ul class="vp-list"><li><span class="vp-no">2</span>德国群年终报告与正面反馈<b>约 25 条</b><span class="vp-pct">约 6%</span></li><li><span class="vp-no">3</span>夜间 AI / 智能模式没有按计划充电<b>约 34 条</b><span class="vp-pct">约 8%</span></li><li><span class="vp-no">4</span>强制安全固件更新与 EEG 2027<b>约 32 条</b><span class="vp-pct">约 7%</span></li><li><span class="vp-no">5</span>Wallbox V1、Power Dock 兼容与法国充电问题<b>约 17 条</b><span class="vp-pct">约 4%</span></li></ul><p class="share-rest">其余约 325 条主要是：Tweakers 的电表 / CT / P1 问题（32 条）、待机功耗与低功率效率（16 条）、SOC 校准（13 条）、Home Assistant 官方集成 1.6.0（15 条）、冬季存放与安装电路等（41 条）；德国光伏论坛的 Solarbank 4 其他讨论、Solarbank 3 关闭馈网后仍馈电（13 条）、Max AC 与 EcoTracker 接入（8 条）等；以及 Facebook 德国群的新成员感谢、冬至帖、换手机后 App 丢失系统、智能电表错误 35、新显示屏预告，英国群的 0% 增值税、安装商、线缆、MCS 证书和抽奖帖，法国群的 Tempo 电价充电安排等。</p></div>
+      <ol class="highlights">
+        <li><p class="hl-text">整体中性，德国偏正面。德国 Facebook 群大量年终报告图片，多位用户表示满意，成员之间互助也很活跃；德国群讨论最多的一条是新显示屏带发电预测的预告（106 条评论）。负面主要在荷兰和英国：荷兰 Tweakers 多位用户说夜间 AI 模式没有按计划充电，英国群也有智能模式夜里充电后放电、分时模式连续几天不充电的帖子，英国群整体偏中性到负面。德国方面，1 月前的强制安全固件更新和 EEG 2027 以提醒和咨询为主；Wallbox V1 与 Power Dock 的兼容和连接问题、法国 Wallbox V1 按钮消失是具体的产品抱怨。</p></li>
+
+        <li><div class="hl-text case"><p class="case-title">德国 Facebook 群：大量年终报告图片，偏正面<span class="case-count">约 25 条 · 约 6%</span></p><dl class="case-rows">
+          <div class="case-row"><dt>发生了什么</dt><dd>德国群本周大量用户发布按 Anker 模板生成的年终报告图片，多数没有文字或文字很少。条数是按笔记中点名的帖子估计的。</dd></div>
+          <div class="case-row"><dt>用户怎么说</dt><dd>Martin Bewersdorff 写道和 Anker 太阳能一起度过了很好的一年。Wolfgang Klancar 说 8 月以来用 Solarbank 3 加 4 块组件，「非常满意」。也有满意反馈不在年终报告里：Weidemann Klaus 用 Solarbank 1600 AC 两年，「仍然很满意」。</dd></div>
+          <div class="case-row"><dt>评论区</dt><dd>Jürgen Reimers 的年终报告有 62 条评论，评论里有人称之为「炫耀帖」。Stefan Lang 的帖子下有人提醒一年还没结束，建议大家也晒一下自己的配置。抓取记录提示个别正面帖像 AI 写的推广文字。</dd></div>
+        </dl></div>
+          <article class="quote hl-quote positive">
+            <div class="meta"><span>🇩🇪 德语</span><span>Facebook Anker 德国群 · Martin Bewersdorff</span></div>
+            <blockquote>Es war ein gutes Jahr mit Anker Solarstrom</blockquote>
+            <div class="zh">和 Anker 太阳能一起度过了很好的一年。</div>
+            <div class="src">Facebook 抓取记录没有保留这条帖子的链接。</div>
+          </article>
+        </li>
+
+        <li><div class="hl-text case"><p class="case-title">夜间 AI / 智能模式没有按计划充电：荷兰 Tweakers 与英国群<span class="case-count">约 34 条 · 约 8%</span></p><dl class="case-rows">
+          <div class="case-row"><dt>构成</dt><dd>Tweakers Anker 大帖 28 条，英国 Facebook 群约 6 条。</dd></div>
+          <div class="case-row"><dt>荷兰</dt><dd>Homer-Simpson 说夜里 Solarbank Max AC 没有充满，尽管电价很低、AI 计划里也写了要充电。Pieter Hermens 提到 Facebook 上已有七个人回复同样情况。另有用户早上发现电池只剩设定的最低 5%。</dd></div>
+          <div class="case-row"><dt>讨论</dt><dd>有人质疑价差只有约 5 欧分，能赚什么；楼主回应价差约 9 欧分，问题在于 Anker 的 AI 控制不工作，而且这是省钱不是赚钱。之后还讨论了 Anker App 里的电价比 Tibber 晚出现。</dd></div>
+          <div class="case-row"><dt>英国</dt><dd>Ben Stewart 说智能模式充了一小时，然后从凌晨 1 点开始放电（36 条回复）；Cheryl Stubbs 说 E5000 夜里没有充电；Neil Spellings 说分时模式连续 3 天没有充电，还误报「智能电表离线」。评论提到 App 的「超级非高峰」设置和 Home Assistant 集成更新后的问题；Anker UK 回复了 Ben。</dd></div>
+        </dl></div>
+          <div class="hl-links"><a href="https://gathering.tweakers.net/forum/list_messages/86851330#86851330" target="_blank" rel="noopener">Tweakers 回复 ↗</a><a href="https://gathering.tweakers.net/forum/list_messages/86852202#86852202" target="_blank" rel="noopener">价差讨论 ↗</a></div>
+          <article class="quote hl-quote negative">
+            <div class="meta"><span>🇳🇱 荷兰语</span><span>Tweakers Anker 大帖 · Homer-Simpson · 12/22 14:43</span><a href="https://gathering.tweakers.net/forum/list_messages/86851330#86851330" target="_blank" rel="noopener">查看原回复</a></div>
+            <blockquote>Vannacht heeft mijn solarbank Max AC niet volledig geladen ondanks de lage stroomprijzen en het AI schema waarin wel zou worden geladen.</blockquote>
+            <div class="zh">昨晚我的 Solarbank Max AC 没有充满，尽管电价很低，而且 AI 计划里写了要充电。</div>
+          </article>
+        </li>
+
+        <li><div class="hl-text case"><p class="case-title">德国：1 月前的强制安全固件更新与 EEG 2027<span class="case-count">约 32 条 · 约 7%</span></p><dl class="case-rows">
+          <div class="case-row"><dt>构成</dt><dd>德国光伏论坛新帖「Zwangsupdate im Januar」（1 月强制更新）14 条、SB2 冬季模式帖 15 条；德国 Facebook 群约 3 条（安全固件通知、EEG 2027 通过的消息、EEG 2027 指南转发）。</dd></div>
+          <div class="case-row"><dt>强制更新</dt><dd>要求 2027 年 1 月 20 日前完成。用户整理的版本：SB2 Pro 1.0.9.12、SB2 AC v1.0.9.11、SB3 Pro 1.0.8.14、Smart Meter 1 v0.0.0.47。德国群版主的安全固件通知有 83 条评论：不更新的设备会失去云连接，多位用户还没收到更新。</dd></div>
+          <div class="case-row"><dt>用户怎么说</dt><dd>有人说对把系统收起来冬眠的用户来说可就热闹了；也有人说冬天收起来的只需接电开机更新。有用户认为这个信息本应通过 App 通知。</dd></div>
+          <div class="case-row"><dt>EEG 2027</dt><dd>德国群版主发帖说联邦参议院通过了 EEG 2027，评论询问 50% 规则和智能电表；版主之后又转发了 EEG 2027 指南。</dd></div>
+        </dl></div>
+          <div class="hl-links"><a href="https://www.photovoltaikforum.com/thread/266811/?postID=4965400#post4965400" target="_blank" rel="noopener">光伏论坛回复 ↗</a></div>
+          <article class="quote hl-quote negative">
+            <div class="meta"><span>🇩🇪 德语</span><span>德国光伏论坛 · Sonnenstromie · 12/20 00:28</span><a href="https://www.photovoltaikforum.com/thread/266811/?postID=4965400#post4965400" target="_blank" rel="noopener">查看原回复</a></div>
+            <blockquote>Es wäre auch sinnvoll gewesen, wenn diese Info grundsätzlich über die App kommuniziert worden wäre Anker sieht das anscheinend leider anders.</blockquote>
+            <div class="zh">如果这个信息本来就通过 App 通知，会更合理。可惜 Anker 看起来不这么认为。</div>
+          </article>
+        </li>
+
+        <li><div class="hl-text case"><p class="case-title">Wallbox V1、Power Dock 兼容与法国充电问题<span class="case-count">约 17 条 · 约 4%</span></p><dl class="case-rows">
+          <div class="case-row"><dt>构成</dt><dd>德国光伏论坛约 4 条（SB4 帖中的 Wallbox V1 兼容讨论、Wallbox 共用智能电表帖），德国 Facebook 群约 7 条，法国 Facebook 群约 6 条。</dd></div>
+          <div class="case-row"><dt>德国兼容</dt><dd>a.e.neumann 买了即将停产的 Wallbox V1，发现不能和 SB4 配合做余电充电，说查资料时也没找到任何说不行的地方。德国群 Nic Eh 问 Wallbox V1 能否和 SB4 Pro、智能电表联动，回复说需要 Power Dock，而 SB4 的软件支持还没有；另有用户说 Solarbank Max 还不能配合 Power Dock，预计 1 月固件支持。</dd></div>
+          <div class="case-row"><dt>德国连接</dt><dd>Sascha Kneer 说 Power Dock 和 Wallbox V1 每 15–20 分钟断开一次；Ingo Grabosch 有同样问题，并怀疑 Anker。Philipp Bitterling 说 V1 安全更新后无法停止充电（55 条回复），后来更新说 Anker 已修复；Andreas Borst 说 App 里的 V1 按钮又能用了，并感谢 Anker。</dd></div>
+          <div class="case-row"><dt>法国</dt><dd>Nicolas LF 说充电启停按钮和 OCPP 服务器连接丢失，有人说自己从昨天起也一样；Lucas Taramasco 说快速充电按钮消失，充电卡在 1.4 kW，其他人也有同样情况。</dd></div>
+        </dl></div>
+          <div class="hl-links"><a href="https://www.photovoltaikforum.com/thread/260628/?postID=4965352#post4965352" target="_blank" rel="noopener">光伏论坛回复 ↗</a></div>
+          <article class="quote hl-quote negative">
+            <div class="meta"><span>🇩🇪 德语</span><span>德国光伏论坛 · a.e.neumann · 12/19 23:36</span><a href="https://www.photovoltaikforum.com/thread/260628/?postID=4965352#post4965352" target="_blank" rel="noopener">查看原回复</a></div>
+            <blockquote>Naja, ich bin schon etwas davon ausgegangen, dass es funktioniert,wenn alles von einen Hersteller ist. Hatte bei meiner Recherche auch nichts gefunden, was dagegen sprach.</blockquote>
+            <div class="zh">嗯，我本来有点想当然，以为都是一个厂家的就能配合。我查资料时也没找到任何说不行的地方。</div>
+          </article>
+          <article class="quote hl-quote negative">
+            <div class="meta"><span>🇩🇪 德语</span><span>Facebook Anker 德国群 · Ingo Grabosch（评论）</span></div>
+            <blockquote>Das stinkt zum Himmel… wegen §14a?</blockquote>
+            <div class="zh">这事可疑得很……是因为 §14a 吗？</div>
+            <div class="src">Facebook 抓取记录没有保留这条评论的链接。</div>
+          </article>
+        </li>
+      </ol>
+    </section>
+    <section class="card">
+      <h2><span class="num">二</span>趋势与正负面反馈</h2>
+      <ul class="trend">
+        <li class="pos"><b>正面：</b>德国群年终报告和满意反馈多；V1 按钮恢复、安全更新后无法停止充电的问题已修复。德国群讨论最多的是新显示屏带发电预测的预告。</li>
+        <li class="neg"><b>负面：</b>荷兰 Tweakers 和英国群夜间智能充电没有按计划；德国和法国的 Wallbox V1 / Power Dock 兼容与连接问题；英国有用户因 C2000 延迟近两个月、客服不佳而取消订单。</li>
+        <li class="mix"><b>其他：</b>Tweakers 上有用户认为 Anker 在低功率时比 Zendure、Samduo 效率低不少；Home Assistant 官方集成 1.6.0 后读不到用户设置的最大功率。</li>
+      </ul>
+    </section>
+    <section class="card">
+      <h2><span class="num">三</span>建议重点关心的问题</h2>
+      <ol class="focus">
+        <li>夜间 AI / 智能模式没有按计划充电，荷兰 Tweakers 和英国群都有多位用户反映。</li>
+        <li>德国 1 月 20 日前的强制安全固件更新：用户希望通过 App 通知，冬天收起系统的用户可能漏掉。</li>
+        <li>Wallbox V1 与 SB4 / Power Dock 的兼容说明，以及法国 Wallbox V1 按钮消失、充电卡在 1.4 kW。</li>
+      </ol>
+    </section>
+  </div>
+
+  <div class="page" id="page-ecoflow" data-page="ecoflow" hidden>
+    <section class="hero brand-hero">
+      <div>
+        <p class="eyebrow">四品牌社群与论坛一周汇总 · EcoFlow 分页</p>
+        <h1>EcoFlow · 过去一周</h1>
+        <p class="range">2026.12.17 10:08 – 2026.12.24 10:08（北京时间）</p>
+      </div>
+      <div class="hero-meta"><a class="back-link" href="#summary">← 返回汇总页</a></div>
+    </section>
+    <nav class="brand-tabs" aria-label="页面切换">
+      <a class="brand-tab s" href="#summary" data-page="summary"><span class="dot"></span>汇总</a>
+      <a class="brand-tab z" href="#zendure" data-page="zendure"><span class="dot"></span>Zendure</a>
+      <a class="brand-tab a" href="#anker" data-page="anker"><span class="dot"></span>Anker SOLIX</a>
+      <a class="brand-tab e" href="#ecoflow" data-page="ecoflow"><span class="dot"></span>EcoFlow</a>
+      <a class="brand-tab m" href="#marstek" data-page="marstek"><span class="dot"></span>Marstek</a>
+    </nav>
+    <section class="card" id="panel-ecoflow" role="tabpanel">
+      <div class="panel-head"><h2><span class="num">一</span>EcoFlow · 过去一周核心要点</h2></div>
+      <div class="share e"><p class="share-lead"><b>帖子数量与占比：</b>EcoFlow 共收集到 72 条：论坛 20 条（德国光伏论坛 EcoFlow 厂商专区 11、阳台储能版块中 EcoFlow 相关 9），Facebook 德国群 52 条（逐条计数）。Facebook 法国、荷兰、英国群未加入，没有读到。其中与下面第 2–4 条观点相关的 25 条，占约 35%；其余 47 条，占约 65%。德国光伏论坛 board 279（16 条）和 board 278（3 条）与日报一样不计入。</p><ul class="vp-list"><li><span class="vp-no">2</span>Shelly 与 Tibber Pulse 电表掉线<b>约 16 条</b><span class="vp-pct">约 22%</span></li><li><span class="vp-no">3</span>Delta 2 Max 蓝牙/WiFi 失效<b>8 条</b><span class="vp-pct">约 11%</span></li><li><span class="vp-no">4</span>Home Assistant 云 API 问题<b>1 条</b><span class="vp-pct">约 1%</span></li></ul><p class="share-rest">其余 47 条主要是：德国 Facebook 群的 Advent 抽奖、冬至帖、新成员欢迎、River Gen 4 和 Delta 3 Classic 的好评、Stream 5000 更新与放电下限提示、冬季发电量、并网登记手续、EcoCredits 延期、2029 年电网费新闻讨论，以及 Stream 接线、配件不全、翻新机等咨询；德国光伏论坛的 PowerOcean Plus 自身功耗（2 条）和 STREAM 5000 组件接线（1 条）。</p></div>
+      <ol class="highlights">
+        <li><p class="hl-text">可见内容中性偏负面，但不能代表 EcoFlow 整体：Facebook 只读到德国群，法国、荷兰、英国群未加入。德国群以咨询、活动和晒单为主，也有 River Gen 4 等好评。负面最集中的是电表掉线：12 月 21 日前后德国群多条帖子说 Shelly 电表离线或无法配对，其中一条有 100 条评论；19 日前后又有 Tibber Pulse 掉线。德国光伏论坛 Stream 帖也报「E-348 电表通信异常」。有用户抱怨几千名用户自己处理问题，却没有收到 EcoFlow 的通知。另有用户说 Home Assistant 里的 EcoFlow 云 API 反复出问题，希望 Stream 5000 支持本地 Modbus。</p></li>
+
+        <li><div class="hl-text case"><p class="case-title">Shelly 与 Tibber Pulse 电表掉线<span class="case-count">约 16 条 · 约 22%</span></p><dl class="case-rows">
+          <div class="case-row"><dt>构成</dt><dd>Facebook 德国群约 8 条（Shelly 约 5 条、Tibber Pulse 3 条），德国光伏论坛 Stream 帖 8 条（该帖 9 条中，另 1 条是旧款 Stream 接入 HEMS 的问题）。</dd></div>
+          <div class="case-row"><dt>德国群</dt><dd>12 月 21 日前后，Philipp Dreitausend（100 条评论）、Daniel Ha（31 条）、Kerstin Hagemann（17 条）、Sebastian Heuer（13 条）等发帖说 Shelly 电表离线或无法配对。19 日前后 Anna Reuter（33 条）、Sascha Bareis（24 条）、Ronny Polster（18 条）发帖说 Tibber Pulse 掉线，当天恢复。</dd></div>
+          <div class="case-row"><dt>评论区</dt><dd>评论说后来恢复了；有人抱怨几千名用户自己处理问题，却没有收到 EcoFlow 的通知。</dd></div>
+          <div class="case-row"><dt>德国光伏论坛</dt><dd>Fanalord 有一台 Shelly Pro 3EM 和 5 台 Stream，出现「E-348 Abnormale Zählerkommunikation」（E-348 电表通信异常），重新绑定卡在最后一步并提示 Shelly 离线；第二天突然恢复。另有用户说用 Tibber Pulse 时也遇到同样的电表通信异常。</dd></div>
+        </dl></div>
+          <div class="hl-links"><a href="https://www.photovoltaikforum.com/thread/246325/?postID=4965601#post4965601" target="_blank" rel="noopener">光伏论坛回复 ↗</a></div>
+          <article class="quote hl-quote negative">
+            <div class="meta"><span>🇩🇪 德语</span><span>德国光伏论坛 · Fanalord · 12/20 06:55</span><a href="https://www.photovoltaikforum.com/thread/246325/?postID=4965601#post4965601" target="_blank" rel="noopener">查看原回复</a></div>
+            <blockquote>Bis heute hatte alles funktioniert. Habe einen Shelly Pro 3EM und insgesamt 5 Ecoflow Stream Speicher. Vorhin hat er dann gebracht E-348 Abnormale Zählerkommunikation.</blockquote>
+            <div class="zh">直到今天一切都正常。我有一台 Shelly Pro 3EM 和一共 5 台 EcoFlow Stream 储能。刚才它报了 E-348 电表通信异常。</div>
+            <div class="src">Facebook 德国群的电表掉线帖，抓取记录只保留了摘要，没有保留原文和链接。</div>
+          </article>
+        </li>
+
+        <li><div class="hl-text case"><p class="case-title">Delta 2 Max 蓝牙/WiFi 失效<span class="case-count">8 条 · 约 11%</span></p><dl class="case-rows">
+          <div class="case-row"><dt>发生了什么</dt><dd>德国光伏论坛阳台储能版块，bar10 发帖说 Delta 2 Max 几天来都不在网上，蓝牙和 WiFi 都连不上，断电、等待、长按按钮都没用，设备才买 4 个月。</dd></div>
+          <div class="case-row"><dt>后续</dt><dd>他后来按客服建议重装 App，设备仍然无法添加。回复建议用第二部手机看能否搜到蓝牙；也有人指出 App 更新后要在「设备」页查看。</dd></div>
+        </dl></div>
+          <div class="hl-links"><a href="https://www.photovoltaikforum.com/thread/266767/?postID=4963488#post4963488" target="_blank" rel="noopener">光伏论坛帖 ↗</a></div>
+          <article class="quote hl-quote negative">
+            <div class="meta"><span>🇩🇪 德语</span><span>德国光伏论坛 · bar10 · 12/17 15:16</span><a href="https://www.photovoltaikforum.com/thread/266767/?postID=4963488#post4963488" target="_blank" rel="noopener">查看原帖</a></div>
+            <blockquote>Meine D2M ist seit ein paar Tagen nicht mehr im Netz. Weder per BT noch per Wlan zu verbinden. […] Die Kiste ist jetzt gerade mal 4 Monate alt.....</blockquote>
+            <div class="zh">我的 D2M 几天来都不在网上了，蓝牙和 WiFi 都连不上。[…] 这东西才买了 4 个月……</div>
+          </article>
+        </li>
+
+        <li><div class="hl-text case"><p class="case-title">Home Assistant 云 API 反复出问题，用户希望本地 Modbus<span class="case-count">1 条 · 约 1%</span></p><dl class="case-rows">
+          <div class="case-row"><dt>用户怎么说</dt><dd>德国群 Tim Brzoska 在 12 月 24 日 01:10 发帖，说 Home Assistant 里的 EcoFlow 云 API 反复出问题，希望 Stream 5000 支持本地 Modbus，并说这决定他是否购买。</dd></div>
+        </dl></div>
+          <p class="note" style="margin-top:8px">Facebook 德国群 · Tim Brzoska。抓取记录只保留了摘要，没有保留原文和链接。</p>
+        </li>
+      </ol>
+    </section>
+    <section class="card">
+      <h2><span class="num">二</span>趋势与正负面反馈</h2>
+      <ul class="trend">
+        <li class="pos"><b>正面：</b>德国群有 River Gen 4、Delta 3 Classic 的好评；Stream 5000 更新和放电下限提示下的评论大多正面。</li>
+        <li class="neg"><b>负面：</b>Shelly 和 Tibber Pulse 电表掉线，有人抱怨没有官方通知；Delta 2 Max 蓝牙/WiFi 失效；Home Assistant 云 API 问题。另有用户说买翻新机后两台 Delta 2 都要更换，「再也不买翻新机」。</li>
+        <li class="mix"><b>覆盖：</b>法国、荷兰、英国群未加入，没有读到；以上判断只代表德国群和德国光伏论坛。</li>
+      </ul>
+    </section>
+  </div>
+
+  <div class="page" id="page-marstek" data-page="marstek" hidden>
+    <section class="hero brand-hero">
+      <div>
+        <p class="eyebrow">四品牌社群与论坛一周汇总 · Marstek 分页</p>
+        <h1>Marstek · 过去一周</h1>
+        <p class="range">2026.12.17 10:08 – 2026.12.24 10:08（北京时间）</p>
+      </div>
+      <div class="hero-meta"><a class="back-link" href="#summary">← 返回汇总页</a></div>
+    </section>
+    <nav class="brand-tabs" aria-label="页面切换">
+      <a class="brand-tab s" href="#summary" data-page="summary"><span class="dot"></span>汇总</a>
+      <a class="brand-tab z" href="#zendure" data-page="zendure"><span class="dot"></span>Zendure</a>
+      <a class="brand-tab a" href="#anker" data-page="anker"><span class="dot"></span>Anker SOLIX</a>
+      <a class="brand-tab e" href="#ecoflow" data-page="ecoflow"><span class="dot"></span>EcoFlow</a>
+      <a class="brand-tab m" href="#marstek" data-page="marstek"><span class="dot"></span>Marstek</a>
+    </nav>
+    <section class="card" id="panel-marstek" role="tabpanel">
+      <div class="panel-head"><h2><span class="num">一</span>Marstek · 过去一周核心要点</h2></div>
+      <div class="share m"><p class="share-lead"><b>帖子数量与占比：</b>Marstek 共收集到约 238–240 条：论坛 174 条（德国光伏论坛厂商专区 Venus 247 共 133、Jupiter 250 共 41），Facebook 约 64–66 条（荷兰官方群约 9–11、荷兰用户群约 50、德语 Jupiter C+ 群 5）。其中与下面第 2–5 条观点相关的约 78 条，占约 33%；其余约 160–162 条，占约 67%。</p><ul class="vp-list"><li><span class="vp-no">2</span>荷兰用户群固件 V150/V151 问题<b>约 8 条</b><span class="vp-pct">约 3%</span></li><li><span class="vp-no">3</span>售后换货拖延、旧机不取走<b>约 9 条</b><span class="vp-pct">约 4%</span></li><li><span class="vp-no">4</span>Venus E 3.0 联网<b>约 57 条</b><span class="vp-pct">约 24%</span></li><li><span class="vp-no">5</span>Venus A 的 KI 模式<b>约 4 条</b><span class="vp-pct">约 2%</span></li></ul><p class="share-rest">其余约 160–162 条主要是：德国论坛 Venus D 帖（36 条，扩容、Modbus 集成、Venus A 停产与 E Pro 对比）、Venus A 帖中 KI 模式和售后以外的讨论、Jupiter 的 App/固件 151 迟滞（14 条）、MPPT 在 FW 255 后变砖（8 条）、Jupiter C+ 与 Shelly Pro 3EM（6 条）、固件 143/144 等；以及 Facebook 荷兰用户群的 Venus E Max 关注、P1 卡在诊断、电表柜温度、在德国购买和增值税、保险的 IEC 62619 要求、出售交换帖，荷兰官方群的净计量结束讨论、买房附带 Marstek 等。</p></div>
+      <ol class="highlights">
+        <li><p class="hl-text">整体偏负面。讨论最多的是德国论坛 Venus E 3.0 的联网：有新用户说只能通过蓝牙稳定连接，也有人说改用 LAN 后稳定。负面集中在固件和售后：荷兰用户群本周主要话题是固件 V150/V151，更新后 CT003 无法配对、更新失败、Modbus 问题，评论说客服只提供恢复出厂设置；荷兰、德国都有用户说换货后旧机迟迟不被取走。德国论坛有用户说 Venus A 的 KI 模式在便宜时段充电后马上放电，比不用储能还多花钱。德国论坛 Venus D 帖里有用户说感觉 Marstek 在这里已经不活跃了，之后 Marstek 官方账号回复「我们还在」。</p></li>
+
+        <li><div class="hl-text case"><p class="case-title">荷兰用户群：固件 V150/V151 之后的配对、更新与 Modbus 问题<span class="case-count">约 8 条 · 约 3%</span></p><dl class="case-rows">
+          <div class="case-row"><dt>构成</dt><dd>按荷兰用户群笔记中点名的帖子估计，约 8 条；笔记说相关帖子很多，实际可能更多。</dd></div>
+          <div class="case-row"><dt>发生了什么</dt><dd>多条帖子讨论要不要更新：更新后 CT003 无法配对、一台更新失败、V151 出现 Modbus 问题。Pascal Dautzenberg 说从 v150/151 起 CT003 无法配对，客服没有帮助，建议降回 V148。Emanuel Bron 发帖比较 V151 和 V148（77 条评论）。</dd></div>
+          <div class="case-row"><dt>评论区</dt><dd>评论说客服只提供恢复出厂设置。另有第三方应用作者 Roel de Wit 说，因为 Marstek 即将推出的固件会加密蓝牙，他的 iONLink 将停止更新。</dd></div>
+        </dl></div>
+          <p class="note" style="margin-top:8px">Facebook 荷兰用户群 · Pascal Dautzenberg、Emanuel Bron、Bas Boshoven、Marc Knapen 等。抓取记录只保留了摘要，没有保留原文和链接。</p>
+        </li>
+
+        <li><div class="hl-text case"><p class="case-title">售后换货拖延：换了新机，旧机迟迟不被取走<span class="case-count">约 9 条 · 约 4%</span></p><dl class="case-rows">
+          <div class="case-row"><dt>构成</dt><dd>Facebook 约 4 条（荷兰用户群约 2 条、荷兰官方群约 1 条、德语 Jupiter C+ 群 1 条），德国光伏论坛约 5 条（Venus A 帖约 4 条、Venus E 换机时间线 1 条）。</dd></div>
+          <div class="case-row"><dt>德国</dt><dd>Mainthaler 说自己坏掉的主机要到明年才来取，从 9 月起就一直包装好放在屋檐下。同一帖另一位用户在首次确认约 4 天后收到售后同意换货的邮件。德语 Jupiter C+ 群有回复说换货 2–3 周到，但 8、9 月的坏机一直没被取走。</dd></div>
+          <div class="case-row"><dt>荷兰</dt><dd>荷兰用户群 Bert Bellen 收到了替换的 E3，但坏机没有被取走（27 条评论）。荷兰官方群 Johan Hink 说很遗憾 Marstek 对自己的产品不提供服务；回复说按欧盟规定应找卖家，也有人说电池便宜，别指望太多服务。</dd></div>
+        </dl></div>
+          <div class="hl-links"><a href="https://www.photovoltaikforum.com/thread/251994/?postID=4967488#post4967488" target="_blank" rel="noopener">光伏论坛回复 ↗</a></div>
+          <article class="quote hl-quote negative">
+            <div class="meta"><span>🇩🇪 德语</span><span>德国光伏论坛 · Mainthaler · 12/22 22:05</span><a href="https://www.photovoltaikforum.com/thread/251994/?postID=4967488#post4967488" target="_blank" rel="noopener">查看原回复</a></div>
+            <blockquote>Mein Schrotthauptmodul wird erst nächste Jahr abgeholt. Lagert schon seit September voll verpackt unter dem Vordach. Frohe Weihnachten!</blockquote>
+            <div class="zh">我那台坏掉的主机要到明年才来取。从九月起就一直包装好放在屋檐下。圣诞快乐！</div>
+          </article>
+        </li>
+
+        <li><div class="hl-text case"><p class="case-title">德国论坛：Venus E 3.0 联网，蓝牙与 LAN<span class="case-count">约 57 条 · 约 24%</span></p><dl class="case-rows">
+          <div class="case-row"><dt>构成</dt><dd>德国光伏论坛 Venus E 3.0 主帖 54 条，与电表失联进待机的新帖 3 条。</dd></div>
+          <div class="case-row"><dt>用户怎么说</dt><dd>seulit00 说新买的 Venus E 3.0 基本很好用，但只能通过蓝牙稳定连接。Chili-FFM 说自己的经历完全相反：设备用 LAN 连接、关闭蓝牙，App 到处都能用。</dd></div>
+          <div class="case-row"><dt>电表失联</dt><dd>有用户说自用模式下约 4 小时后与电表失联并进入待机，回复称「用 LAN 稳定得多」。另有 waro 发帖问 Venus E 3.0 接 LAN 后 CT002 离线，谁在用 LAN 加 CT002。</dd></div>
+        </dl></div>
+          <div class="hl-links"><a href="https://www.photovoltaikforum.com/thread/250638/?postID=4963513#post4963513" target="_blank" rel="noopener">联网问题 ↗</a><a href="https://www.photovoltaikforum.com/thread/266843/?postID=4967379#post4967379" target="_blank" rel="noopener">LAN 回复 ↗</a></div>
+          <article class="quote hl-quote">
+            <div class="meta"><span>🇩🇪 德语</span><span>德国光伏论坛 · Chili-FFM · 12/17 16:05</span><a href="https://www.photovoltaikforum.com/thread/250638/?postID=4963525#post4963525" target="_blank" rel="noopener">查看原回复</a></div>
+            <blockquote>Meine Erfahrungen sind komplett gegenteilig. Die Venusse sind über LAN angebunden, Bluetooth ist deaktiviert. Die App funktioniert von überall.</blockquote>
+            <div class="zh">我的经历完全相反。我的 Venus 是通过 LAN 连接的，蓝牙已关闭。App 在任何地方都能用。</div>
+          </article>
+        </li>
+
+        <li><div class="hl-text case"><p class="case-title">德国论坛：Venus A 的 KI 模式在便宜时段充电后马上放电<span class="case-count">约 4 条 · 约 2%</span></p><dl class="case-rows">
+          <div class="case-row"><dt>构成</dt><dd>德国光伏论坛 Venus A 帖中的 KI 模式讨论，加上「Marstek KI 模式」帖 3 条。</dd></div>
+          <div class="case-row"><dt>用户怎么说</dt><dd>tomberber 说所谓 KI 模式更像笑话：在便宜时段充电，但随后马上放电，尽管电价还低；算上充放电损耗，比不用储能还多花钱。</dd></div>
+        </dl></div>
+          <div class="hl-links"><a href="https://www.photovoltaikforum.com/thread/251994/?postID=4963561#post4963561" target="_blank" rel="noopener">光伏论坛回复 ↗</a></div>
+          <article class="quote hl-quote negative">
+            <div class="meta"><span>🇩🇪 德语</span><span>德国光伏论坛 · tomberber · 12/17 16:57</span><a href="https://www.photovoltaikforum.com/thread/251994/?postID=4963561#post4963561" target="_blank" rel="noopener">查看原回复</a></div>
+            <blockquote>Was noch mehr ein Witz ist, dieser sog. KI Modus..Laden zum günstigen Zeitpunkt..ok, aber dann sofortiges Entladen, trotz niedrigem Preis. In Summe zahle ich durch die Lade- Entladeverluste so mehr Geld als ohne Speicher.</blockquote>
+            <div class="zh">更像笑话的是所谓 KI 模式：在便宜的时候充电，好，但随后马上放电，尽管电价还很低。算上充放电损耗，我这样比不用储能还要多花钱。</div>
+          </article>
+        </li>
+      </ol>
+    </section>
+    <section class="card">
+      <h2><span class="num">二</span>趋势与正负面反馈</h2>
+      <ul class="trend">
+        <li class="pos"><b>正面：</b>有用户说 Venus E 3.0 改用 LAN 后稳定；Venus A 帖一位用户约 4 天后收到同意换货的邮件；Marstek 官方账号在德国论坛回复产品区别。</li>
+        <li class="neg"><b>负面：</b>荷兰用户群固件 V150/V151 问题；荷兰、德国售后换货后旧机不被取走；Venus A 的 KI 模式；德语 Jupiter C+ 群有用户送出 CT002 并说已离开 Marstek，另有用户抱怨固件悄悄更新、没有更新说明。</li>
+        <li class="mix"><b>其他：</b>荷兰用户群对 Venus E Max 关注较多，也讨论了 83 kg 的设备插普通插座、电表柜测到 70.5 °C。</li>
+      </ul>
+    </section>
+  </div>
   </main>
-
   <footer>
-    <span>数据来源：Community Responder 后台导出 · 每周四由 GitHub Actions 自动更新</span>
-    <span id="generated"></span>
+    <span>数据来源：Facebook 群组、德国光伏论坛、Tweakers 荷兰大帖，Zendure 官方论坛 community.zendure.com · 统计窗口 2026.12.17 10:08 – 2026.12.24 10:08（北京时间）</span>
+    <span>Anker 荷兰群入群申请仍在等待审核；EcoFlow 法国、荷兰、英国群尚未加入，这几个群的内容未纳入。Facebook 只计新帖，老帖上的新回复大多没有查，未估算计入。</span>
   </footer>
+
+  <script>
+    (function () {
+      const pages = ["summary", "zendure", "anker", "ecoflow", "marstek"];
+      const links = Array.from(document.querySelectorAll(".brand-tab"));
+      const names = {zendure:"Zendure", anker:"Anker SOLIX", ecoflow:"EcoFlow", marstek:"Marstek"};
+      function show() {
+        let p = location.hash.slice(1);
+        if (!pages.includes(p)) p = "summary";
+        pages.forEach((k) => { document.getElementById("page-" + k).hidden = (k !== p); });
+        links.forEach((a) => {
+          const on = a.dataset.page === p;
+          if (on) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current");
+        });
+        document.title = (p === "summary" ? "汇总" : names[p]) + " · 四品牌社群与论坛一周汇总";
+        window.scrollTo(0, 0);
+      }
+      window.addEventListener("hashchange", show);
+      show();
+    })();
+  </script>
 </body>
 </html>
