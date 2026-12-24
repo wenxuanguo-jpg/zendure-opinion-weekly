@@ -1,0 +1,988 @@
+{
+  "title": "舆论监控周报（官网论坛）",
+  "week_id": "2026-12-18_2026-12-24",
+  "range_start": "2026-12-18",
+  "range_end": "2026-12-24",
+  "generated_at": "2026-12-24T15:00:41+08:00",
+  "generated_by": "auto",
+  "overview": {
+    "total": 2592,
+    "posts": 332,
+    "comments": 2260,
+    "sources": {
+      "forum": 2499,
+      "facebook": 93
+    },
+    "unanalyzed": 7,
+    "severity": {
+      "S4": 1371,
+      "S2": 705,
+      "S3": 450,
+      "S1": 55,
+      "S0": 2,
+      "未分级": 9
+    },
+    "analyzed": 2585,
+    "negative": 580,
+    "positive": 613,
+    "negative_pct": 22,
+    "positive_pct": 24
+  },
+  "highlights": [
+    "整体情绪相对均衡。已完成分析的 2585 条里，负向情绪占 22%，正向占 24%。最高风险的 S0 有 2 条，S1 有 55 条。",
+    {
+      "text": "固件 V2.2.0 是本周最大的话题。固件相关讨论共 70 条，其中提到 V2.2.0 的有 31 条，负向占 38%，德语用户最多。法语用户法语描述固件升级到 2.2.0 重启后设备发出数次爆裂声（détonations）并报故障代码 83。",
+      "quote": {
+        "id": "2982139",
+        "language": "法语",
+        "severity": "S0",
+        "sentiment": "negative",
+        "likes": 15,
+        "date": "2026-12-23",
+        "url": "https://community.zendure.com/d/35565",
+        "original": "SolarFlow 3000 en panne après mise à jour du firmware Bonjour à tous, je viens de fair ela mise à jour du firmware de ma SolarFlow vers la version 2.2.0 et après avoir redemarrer, j'ai entendu plusieurs detonations en provenance de l'appareil et j'ai un code defaut 83. Après avoir arreté totalement l'appa",
+        "summary_zh": "用户法语描述固件升级到 2.2.0 重启后设备发出数次爆裂声（détonations）并报故障代码 83，最终彻底关机；这属于固件升级后的设备故障技术问题，同时存在爆炸/烧毁类安全隐患，故判定为 S0、红卡并需立即人工与飞书告警。预匹配的 HEMS 2.0 原文未出现属误报，标题中的 SolarFlow 3000 对应目录型号 SolarFlow 3000 Mix AC+。",
+        "products": []
+      }
+    },
+    {
+      "text": "充放电策略和待机问题仍是技术类投诉的主体。“智能电表数据异常/不响应”268 条，“充放电策略与逻辑异常”106 条，“各个模式功能失效”86 条。法语用户更多。多名用户在同一帖中反馈相同现象：Shelly 更新后智能电表数据未能驱动 Hyper 2000 集群跟随光伏余电。产品里 SolarFlow 4000 Mix AC+ 负向占比最高，为 46%，主要也是固件升级后待机功耗异常升高。",
+      "quote": {
+        "id": "2995381",
+        "language": "法语",
+        "severity": "S1",
+        "sentiment": "negative",
+        "likes": 4,
+        "date": "2026-12-21",
+        "url": "https://www.facebook.com/groups/8540388606004002/posts/29864483669834520/?comment_id=29865871526362401&__cft__[0]=AZgR1PibpbJSGdT1xa2OAteV3leWsKsDlZn2l9VDacAVSTDZQwvdKFs5AL8Dy1wuFyMW4IkpLHltJmkrr1TsybK7R9EBKb85aE2bS7XlUkUe8oeujHL70coGFAkFt-6a6oU0WxROuQ3n0ohO&__tn__=R]-R",
+        "original": "idem, depuis la grosse mise à jour shelly, plus rien ne marche en cluster, 3 hyper 2000 aucune réactivité sur le surplus solaire, obligé de passer en hems. y a-t-il des cas idem ? et qu'avez-vous fait pour contrer le problème ? [Don Diego Delas Bodeguas] Cédric Dchr Comme vous. Après une soirée à chercher, je viens de passer mon système en HEMs [Alex Plapla] Cédric Dchr j'y ai passé 1heure. Il faut changer sont mot d…",
+        "summary_zh": "多名用户在同一帖中反馈相同现象：Shelly 更新后智能电表数据未能驱动 Hyper 2000 集群跟随光伏余电，自动模式实质失效，只能改用 HEMS 或手动，符合“智能电表数据异常/不响应”与“各个模式功能失效”。多人复现且关键功能失效、常规重置手段（改密码、删除重加）无效，属需技术团队介入的批量性问题，定为 S1。",
+        "products": [
+          "SolarFlow Hyper 2000",
+          "Shelly Pro 3EM",
+          "HEMS 2.0"
+        ]
+      }
+    },
+    {
+      "text": "本周2条 S0，主要是固件更新后设备异响/疑似硬件损坏。法语用户法语描述固件升级到 2.2.0 重启后设备发出数次爆裂声（détonations）并报故障代码 83。条数不多，但是安全隐患。",
+      "quote": {
+        "id": "3007646",
+        "language": "法语",
+        "severity": "S0",
+        "sentiment": "very_negative",
+        "likes": 1,
+        "date": "2026-12-24",
+        "url": "https://community.zendure.com/d/35564/5",
+        "original": "sur ma solrflow 3000mix AC+, la mise à jour s'est terminée et je pense que j'ai des condensateurs ou des transistors de puissance qui ont explosé(vu le bruit entendu) lors du redemarrage post mise à jour donc…. je ne tenterai pas de forcer à votre place.",
+        "summary_zh": "评论反馈 SolarFlow 3000 Mix AC+ 更新完成后重启时出现爆裂声，怀疑电容/功率晶体管损坏并拒绝强制重启，属于固件升级后的疑似硬件烧毁，存在起火、财产损失等安全风险，符合 S0 标准。用户对同帖另一用户（SolarFlow 4000 Mix AC+ 更新卡在 77%）的建议只是自述经历，无其他独立议题；预匹配的 HEMS 2.0 无依据已剔除。",
+        "products": [
+          "SolarFlow 3000 Mix AC+",
+          "SolarFlow 4000 Mix AC+"
+        ]
+      }
+    },
+    "高赞讨论里有两条值得单独看。一条 200 赞，评论仅一句嘲讽“Une usine à gaz。另一条 200 赞，原文“Ça craint quand même tout ça”是对帖主靠ChatGPT加班25小时才搞定的轻声负面回应。"
+  ],
+  "daily": [
+    {
+      "date": "2026-12-18",
+      "count": 298,
+      "negative": 60,
+      "positive": 52
+    },
+    {
+      "date": "2026-12-19",
+      "count": 338,
+      "negative": 69,
+      "positive": 78
+    },
+    {
+      "date": "2026-12-20",
+      "count": 388,
+      "negative": 86,
+      "positive": 90
+    },
+    {
+      "date": "2026-12-21",
+      "count": 391,
+      "negative": 69,
+      "positive": 126
+    },
+    {
+      "date": "2026-12-22",
+      "count": 495,
+      "negative": 124,
+      "positive": 121
+    },
+    {
+      "date": "2026-12-23",
+      "count": 523,
+      "negative": 128,
+      "positive": 116
+    },
+    {
+      "date": "2026-12-24",
+      "count": 159,
+      "negative": 44,
+      "positive": 30
+    }
+  ],
+  "countries": [
+    {
+      "group": "法语",
+      "label": "法语（法国为主）",
+      "count": 919,
+      "share_pct": 35,
+      "negative_pct": 24,
+      "positive_pct": 25,
+      "s0_s1": 25,
+      "posts": 140,
+      "top_issues": [
+        {
+          "name": "智能电表数据异常/不响应",
+          "count": 124
+        },
+        {
+          "name": "各个模式功能失效",
+          "count": 48
+        },
+        {
+          "name": "充放电策略与逻辑异常",
+          "count": 46
+        }
+      ]
+    },
+    {
+      "group": "德语",
+      "label": "德语（德/奥/瑞）",
+      "count": 1024,
+      "share_pct": 40,
+      "negative_pct": 23,
+      "positive_pct": 19,
+      "s0_s1": 20,
+      "posts": 105,
+      "top_issues": [
+        {
+          "name": "智能电表数据异常/不响应",
+          "count": 121
+        },
+        {
+          "name": "设备离线 / 连接不稳定",
+          "count": 44
+        },
+        {
+          "name": "官号过滤 / 智能电表数据异常/不响应",
+          "count": 44
+        }
+      ]
+    },
+    {
+      "group": "荷兰语",
+      "label": "荷兰语（荷兰/比利时）",
+      "count": 386,
+      "share_pct": 15,
+      "negative_pct": 27,
+      "positive_pct": 15,
+      "s0_s1": 9,
+      "posts": 71,
+      "top_issues": [
+        {
+          "name": "各个模式功能失效",
+          "count": 28
+        },
+        {
+          "name": "充放电策略与逻辑异常",
+          "count": 26
+        },
+        {
+          "name": "智能电表数据异常/不响应",
+          "count": 15
+        }
+      ]
+    },
+    {
+      "group": "英语",
+      "label": "英语",
+      "count": 60,
+      "share_pct": 2,
+      "negative_pct": 17,
+      "positive_pct": 25,
+      "s0_s1": 1,
+      "posts": 13,
+      "top_issues": [
+        {
+          "name": "智能电表数据异常/不响应",
+          "count": 5
+        },
+        {
+          "name": "充放电策略与逻辑异常",
+          "count": 4
+        },
+        {
+          "name": "各个模式功能失效",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "group": "过短无法判断",
+      "label": "过短无法判断",
+      "count": 164,
+      "share_pct": 6,
+      "negative_pct": 5,
+      "positive_pct": 55,
+      "s0_s1": 1,
+      "posts": 2,
+      "top_issues": [
+        {
+          "name": "各个模式功能失效",
+          "count": 5
+        },
+        {
+          "name": "设备不放电。卡在待机模式",
+          "count": 2
+        },
+        {
+          "name": "智能电表数据异常/不响应",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "group": "其他",
+      "label": "其他",
+      "count": 39,
+      "share_pct": 2,
+      "negative_pct": 3,
+      "positive_pct": 59,
+      "s0_s1": 1,
+      "posts": 1,
+      "top_issues": [
+        {
+          "name": "价格/促销咨询",
+          "count": 2
+        },
+        {
+          "name": "活动礼品邮件沟通跟进",
+          "count": 1
+        },
+        {
+          "name": "配件/替换插头购买渠道互助",
+          "count": 1
+        }
+      ]
+    }
+  ],
+  "country_note": "后台渠道字段没有国家标签，这里按原文语种近似划分国家/语区，同一语种内的国家无法再拆开。",
+  "products": [
+    {
+      "name": "Shelly Pro 3EM",
+      "count": 179,
+      "negative_pct": 40,
+      "positive_pct": 9,
+      "top_issues": [
+        {
+          "name": "智能电表数据异常/不响应",
+          "count": 84
+        },
+        {
+          "name": "设备离线 / 连接不稳定",
+          "count": 20
+        },
+        {
+          "name": "官号过滤 / 智能电表数据异常/不响应",
+          "count": 12
+        }
+      ]
+    },
+    {
+      "name": "SolarFlow 2400 AC+",
+      "count": 177,
+      "negative_pct": 24,
+      "positive_pct": 18,
+      "top_issues": [
+        {
+          "name": "充放电策略与逻辑异常",
+          "count": 13
+        },
+        {
+          "name": "设备不放电。卡在待机模式",
+          "count": 9
+        },
+        {
+          "name": "产品故障维修",
+          "count": 6
+        }
+      ]
+    },
+    {
+      "name": "HEMS 2.0",
+      "count": 160,
+      "negative_pct": 34,
+      "positive_pct": 10,
+      "top_issues": [
+        {
+          "name": "充放电策略与逻辑异常",
+          "count": 21
+        },
+        {
+          "name": "智能电表数据异常/不响应",
+          "count": 19
+        },
+        {
+          "name": "设备离线 / 连接不稳定",
+          "count": 16
+        }
+      ]
+    },
+    {
+      "name": "SolarFlow 2400 Pro",
+      "count": 155,
+      "negative_pct": 21,
+      "positive_pct": 24,
+      "top_issues": [
+        {
+          "name": "充放电策略与逻辑异常",
+          "count": 14
+        },
+        {
+          "name": "智能电表数据异常/不响应",
+          "count": 10
+        },
+        {
+          "name": "设备不放电。卡在待机模式",
+          "count": 8
+        }
+      ]
+    },
+    {
+      "name": "SolarFlow Hyper 2000",
+      "count": 152,
+      "negative_pct": 33,
+      "positive_pct": 19,
+      "top_issues": [
+        {
+          "name": "智能电表数据异常/不响应",
+          "count": 32
+        },
+        {
+          "name": "设备离线 / 连接不稳定",
+          "count": 17
+        },
+        {
+          "name": "各个模式功能失效",
+          "count": 10
+        }
+      ]
+    },
+    {
+      "name": "Zendure Smart Meter 3CT",
+      "count": 106,
+      "negative_pct": 15,
+      "positive_pct": 12,
+      "top_issues": [
+        {
+          "name": "智能电表数据异常/不响应",
+          "count": 31
+        },
+        {
+          "name": "设备离线 / 连接不稳定",
+          "count": 5
+        },
+        {
+          "name": "错误代码（33, 34, 71, 223等",
+          "count": 5
+        }
+      ]
+    },
+    {
+      "name": "SolarFlow 2400 AC",
+      "count": 74,
+      "negative_pct": 28,
+      "positive_pct": 19,
+      "top_issues": [
+        {
+          "name": "产品故障维修",
+          "count": 8
+        },
+        {
+          "name": "设备不放电。卡在待机模式",
+          "count": 7
+        },
+        {
+          "name": "充放电策略与逻辑异常",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "name": "AB3000L",
+      "count": 64,
+      "negative_pct": 20,
+      "positive_pct": 23,
+      "top_issues": [
+        {
+          "name": "价格/促销咨询",
+          "count": 4
+        },
+        {
+          "name": "授权经销商询问",
+          "count": 3
+        },
+        {
+          "name": "充放电策略与逻辑异常",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "name": "Zendure PowerHub",
+      "count": 59,
+      "negative_pct": 14,
+      "positive_pct": 10,
+      "top_issues": [
+        {
+          "name": "充放电策略与逻辑异常",
+          "count": 7
+        },
+        {
+          "name": "各个模式功能失效",
+          "count": 6
+        },
+        {
+          "name": "品牌不满",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "name": "SolarFlow 800 Pro",
+      "count": 53,
+      "negative_pct": 15,
+      "positive_pct": 25,
+      "top_issues": [
+        {
+          "name": "智能电表数据异常/不响应",
+          "count": 2
+        },
+        {
+          "name": "充放电策略与逻辑异常",
+          "count": 2
+        },
+        {
+          "name": "错误代码（33, 34, 71, 223等",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "name": "SolarFlow 4000 Mix Pro",
+      "count": 50,
+      "negative_pct": 14,
+      "positive_pct": 32,
+      "top_issues": [
+        {
+          "name": "功能达不到预期",
+          "count": 2
+        },
+        {
+          "name": "电池容量/电量显示与App数据一致性待确认",
+          "count": 1
+        },
+        {
+          "name": "智能电表型号/兼容性待确认",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "SolarFlow 4000 Mix AC+",
+      "count": 50,
+      "negative_pct": 46,
+      "positive_pct": 6,
+      "top_issues": [
+        {
+          "name": "固件升级后待机功耗异常升高",
+          "count": 4
+        },
+        {
+          "name": "各个模式功能失效",
+          "count": 3
+        },
+        {
+          "name": "固件更新后待机功耗异常升高",
+          "count": 3
+        }
+      ]
+    }
+  ],
+  "primary_categories": [
+    {
+      "name": "产品使用/技术问题",
+      "count": 1544
+    },
+    {
+      "name": "产品无关或社区治理",
+      "count": 624
+    },
+    {
+      "name": "正向产品或品牌评价",
+      "count": 187
+    },
+    {
+      "name": "负向产品或品牌评价",
+      "count": 118
+    },
+    {
+      "name": "售后服务/工单问题",
+      "count": 63
+    },
+    {
+      "name": "竞品相关",
+      "count": 25
+    },
+    {
+      "name": "售前咨询",
+      "count": 22
+    },
+    {
+      "name": "未分类",
+      "count": 7
+    },
+    {
+      "name": "offtomic_placeholder",
+      "count": 1
+    },
+    {
+      "name": "offtople_community_correction_pl",
+      "count": 1
+    }
+  ],
+  "secondary_issues": [
+    {
+      "name": "智能电表数据异常/不响应",
+      "count": 268
+    },
+    {
+      "name": "充放电策略与逻辑异常",
+      "count": 106
+    },
+    {
+      "name": "各个模式功能失效",
+      "count": 86
+    },
+    {
+      "name": "设备离线 / 连接不稳定",
+      "count": 82
+    },
+    {
+      "name": "设备不放电。卡在待机模式",
+      "count": 69
+    },
+    {
+      "name": "功能达不到预期",
+      "count": 46
+    },
+    {
+      "name": "官号过滤 / 智能电表数据异常/不响应",
+      "count": 45
+    },
+    {
+      "name": "品牌不满",
+      "count": 43
+    },
+    {
+      "name": "本地控制",
+      "count": 21
+    },
+    {
+      "name": "产品故障维修",
+      "count": 19
+    }
+  ],
+  "topics": [
+    {
+      "name": "固件版本",
+      "count": 70,
+      "negative_pct": 38,
+      "by_language": {
+        "德语": 36,
+        "法语": 21,
+        "荷兰语": 11,
+        "过短无法判断": 1,
+        "英语": 1
+      },
+      "versions": [
+        {
+          "name": "V2.2.0",
+          "count": 31
+        },
+        {
+          "name": "V2.1.0",
+          "count": 16
+        },
+        {
+          "name": "V7.3.0",
+          "count": 12
+        }
+      ]
+    },
+    {
+      "name": "漏电保护 / Type B",
+      "count": 1,
+      "negative_pct": 0,
+      "by_language": {
+        "荷兰语": 1
+      },
+      "versions": []
+    },
+    {
+      "name": "EDF Tempo 电价",
+      "count": 12,
+      "negative_pct": 67,
+      "by_language": {
+        "法语": 12
+      },
+      "versions": []
+    },
+    {
+      "name": "待机 / 不放电",
+      "count": 61,
+      "negative_pct": 65,
+      "by_language": {
+        "荷兰语": 23,
+        "法语": 20,
+        "德语": 14,
+        "英语": 4
+      },
+      "versions": []
+    },
+    {
+      "name": "离线 / 连接",
+      "count": 41,
+      "negative_pct": 46,
+      "by_language": {
+        "德语": 29,
+        "法语": 8,
+        "荷兰语": 4
+      },
+      "versions": []
+    }
+  ],
+  "quotes": [
+    {
+      "id": "2982139",
+      "language": "法语",
+      "severity": "S0",
+      "sentiment": "negative",
+      "likes": 15,
+      "date": "2026-12-23",
+      "url": "https://community.zendure.com/d/35565",
+      "original": "SolarFlow 3000 en panne après mise à jour du firmware Bonjour à tous, je viens de fair ela mise à jour du firmware de ma SolarFlow vers la version 2.2.0 et après avoir redemarrer, j'ai entendu plusieurs detonations en provenance de l'appareil et j'ai un code defaut 83. Après avoir arreté totalement l'appa",
+      "summary_zh": "用户法语描述固件升级到 2.2.0 重启后设备发出数次爆裂声（détonations）并报故障代码 83，最终彻底关机；这属于固件升级后的设备故障技术问题，同时存在爆炸/烧毁类安全隐患，故判定为 S0、红卡并需立即人工与飞书告警。预匹配的 HEMS 2.0 原文未出现属误报，标题中的 SolarFlow 3000 对应目录型号 SolarFlow 3000 Mix AC+。",
+      "products": []
+    },
+    {
+      "id": "3007646",
+      "language": "法语",
+      "severity": "S0",
+      "sentiment": "very_negative",
+      "likes": 1,
+      "date": "2026-12-24",
+      "url": "https://community.zendure.com/d/35564/5",
+      "original": "sur ma solrflow 3000mix AC+, la mise à jour s'est terminée et je pense que j'ai des condensateurs ou des transistors de puissance qui ont explosé(vu le bruit entendu) lors du redemarrage post mise à jour donc…. je ne tenterai pas de forcer à votre place.",
+      "summary_zh": "评论反馈 SolarFlow 3000 Mix AC+ 更新完成后重启时出现爆裂声，怀疑电容/功率晶体管损坏并拒绝强制重启，属于固件升级后的疑似硬件烧毁，存在起火、财产损失等安全风险，符合 S0 标准。用户对同帖另一用户（SolarFlow 4000 Mix AC+ 更新卡在 77%）的建议只是自述经历，无其他独立议题；预匹配的 HEMS 2.0 无依据已剔除。",
+      "products": [
+        "SolarFlow 3000 Mix AC+",
+        "SolarFlow 4000 Mix AC+"
+      ]
+    },
+    {
+      "id": "2995282",
+      "language": "法语",
+      "severity": "S3",
+      "sentiment": "negative",
+      "likes": 200,
+      "date": "2026-12-21",
+      "url": "https://www.facebook.com/groups/8540388606004002/posts/29857112597238294/?comment_id=29867686776180876&__cft__[0]=AZijI1v6WD6pB33hZvWnmCxA5LgcXOd4cWBMN8EqxNn3MV14bBbogKngs-AfPNGh-Sf3f2dvE-shQGgOwCca4GDPje9iUoPH1kekwlRd_QJp-13G-NjkPjl3JRA4tEk_TJpTVgaMKbJ4TsfyLHZy&__tn__=R]-R",
+      "original": "Une usine à gaz , pourquoi faire",
+      "summary_zh": "评论仅一句嘲讽“Une usine à gaz, pourquoi faire”，指向帖子展示的复杂集成方案，未点名任何产品型号，属信息不足的轻微负向反馈，情绪平稳且无扩散风险，故定级 S3；involved_products 为空。",
+      "products": []
+    },
+    {
+      "id": "2995292",
+      "language": "法语",
+      "severity": "S3",
+      "sentiment": "negative",
+      "likes": 200,
+      "date": "2026-12-21",
+      "url": "https://www.facebook.com/groups/8540388606004002/posts/29857112597238294/?comment_id=29864966579786229&__cft__[0]=AZijI1v6WD6pB33hZvWnmCxA5LgcXOd4cWBMN8EqxNn3MV14bBbogKngs-AfPNGh-Sf3f2dvE-shQGgOwCca4GDPje9iUoPH1kekwlRd_QJp-13G-NjkPjl3JRA4tEk_TJpTVgaMKbJ4TsfyLHZy&__tn__=R]-R",
+      "original": "Ça craint quand même tout ça",
+      "summary_zh": "原文“Ça craint quand même tout ça”是对帖主靠ChatGPT加班25小时才搞定的轻声负面回应，指向产品配置或上手门槛偏高，属负向产品或品牌评价。情绪平稳、无具体型号、无售后升级或传播风险，故定级 S3。",
+      "products": []
+    },
+    {
+      "id": "2995294",
+      "language": "法语",
+      "severity": "S4",
+      "sentiment": "neutral-negative",
+      "likes": 200,
+      "date": "2026-12-21",
+      "url": "https://www.facebook.com/groups/8540388606004002/posts/29857112597238294/?comment_id=29864270453189175&__cft__[0]=AZijI1v6WD6pB33hZvWnmCxA5LgcXOd4cWBMN8EqxNn3MV14bBbogKngs-AfPNGh-Sf3f2dvE-shQGgOwCca4GDPje9iUoPH1kekwlRd_QJp-13G-NjkPjl3JRA4tEk_TJpTVgaMKbJ4TsfyLHZy&__tn__=R]-R",
+      "original": "OK sur le principe mais je ne vois pas trop l'intérêt d'afficher ces infos...",
+      "summary_zh": "用户以平稳语气表示“原则上同意，但不太看出展示这些信息有什么意义”，是对帖子展示内容/数据实用性的轻度质疑，未点名具体产品，也无强烈情绪、售后升级或传播风险。按标准属于负向倾向很弱、无需官方重度介入的低风险讨论，故定为S4，社区层面温和回应即可。",
+      "products": []
+    },
+    {
+      "id": "2995296",
+      "language": "法语",
+      "severity": "S3",
+      "sentiment": "neutral",
+      "likes": 200,
+      "date": "2026-12-21",
+      "url": "https://www.facebook.com/groups/8540388606004002/posts/29857112597238294/?comment_id=29864013309881556&__cft__[0]=AZijI1v6WD6pB33hZvWnmCxA5LgcXOd4cWBMN8EqxNn3MV14bBbogKngs-AfPNGh-Sf3f2dvE-shQGgOwCca4GDPje9iUoPH1kekwlRd_QJp-13G-NjkPjl3JRA4tEk_TJpTVgaMKbJ4TsfyLHZy&__tn__=R]-R",
+      "original": "Ensuite vous demandez a l ia un résumé de ce qui est affiché ? Quel interet tous ces compteurs ? Aide à la decision ? [Tonio Meyer] Lo OX tout dépend de ce qui est surveillé. Une valeur dans la cible attendue n’a pas forcément d’intérêt à être analysée : ce qu’on surveille c’est l’écart par rapport à l’attendu quand ça arrive. [Lo OX] Tonio Meyer un ecran dans le salon ce n'est pas pour surveiller? Si ? Il faut mettr…",
+      "summary_zh": "用户在评论中提出的是对多项计量数据展示价值的功能性疑问（是否用于辅助决策），语气略带质疑，但未涉及具体型号、故障或售后诉求。属于使用/技术类咨询范畴，无明显风险，定级 S3，可在公开社区直接回应。",
+      "products": []
+    },
+    {
+      "id": "2995298",
+      "language": "法语",
+      "severity": "S3",
+      "sentiment": "positive",
+      "likes": 200,
+      "date": "2026-12-21",
+      "url": "https://www.facebook.com/groups/8540388606004002/posts/29857112597238294/?comment_id=29863549813261239&__cft__[0]=AZijI1v6WD6pB33hZvWnmCxA5LgcXOd4cWBMN8EqxNn3MV14bBbogKngs-AfPNGh-Sf3f2dvE-shQGgOwCca4GDPje9iUoPH1kekwlRd_QJp-13G-NjkPjl3JRA4tEk_TJpTVgaMKbJ4TsfyLHZy&__tn__=R]-R",
+      "original": "C'est vraiment top je fait aussi comme toi c casse tête mai tellement top quand tout marche bravo a toi et courage",
+      "summary_zh": "用户用法语对帖主成果表示赞赏并鼓励，同时分享自己同样配置、成功后体验很好的正面感受，属社区互助型好评；未提及具体产品型号，无负面或风险内容，按普通正向互动处理。",
+      "products": []
+    },
+    {
+      "id": "2995262",
+      "language": "法语",
+      "severity": "S2",
+      "sentiment": "neutral",
+      "likes": 198,
+      "date": "2026-12-21",
+      "url": "https://www.facebook.com/groups/8540388606004002/posts/29857112597238294/?comment_id=29870313482584872&__cft__[0]=AZihoBsJjhQ-Gp-1WQX5AY9LIypKXHB7vipPpYCRvFXSs0HQ4E3kLwd_TEflNvdXuvFwUI94cJk8leOBzZ6xeG4k3VehHHfyje9AxRXaA5ir6Xa4EtcYJqGx5g1HXNpB9dVzI5Z2absptJhgnymL&__tn__=R]-R",
+      "original": "Des intéressés qui veulent nous rejoindre , le groupe est ouvert à tous https://www.facebook.com/groups/1708048014075880/",
+      "summary_zh": "该评论仅附链接拉人加入另一Facebook群组，未涉及任何Zendure产品、技术或售后话题，属产品无关的社区治理问题；因属轻度外部推广，按群规提醒处理即可，严重度定为S2。",
+      "products": []
+    },
+    {
+      "id": "2995267",
+      "language": "法语",
+      "severity": "S3",
+      "sentiment": "neutral",
+      "likes": 198,
+      "date": "2026-12-21",
+      "url": "https://www.facebook.com/groups/8540388606004002/posts/29857112597238294/?comment_id=29869333706016183&__cft__[0]=AZihoBsJjhQ-Gp-1WQX5AY9LIypKXHB7vipPpYCRvFXSs0HQ4E3kLwd_TEflNvdXuvFwUI94cJk8leOBzZ6xeG4k3VehHHfyje9AxRXaA5ir6Xa4EtcYJqGx5g1HXNpB9dVzI5Z2absptJhgnymL&__tn__=R]-R",
+      "original": "Avec quel capteur ?",
+      "summary_zh": "用户仅以法语提问“Avec quel capteur ?”，是在帖子作者分享经ChatGPT与25小时调试实现目标的背景下，询问其使用的传感器类型，属一般技术配置咨询，无投诉或风险信号，故判定S3；消息与上下文均未点名任何Zendure具体型号。",
+      "products": []
+    },
+    {
+      "id": "2995268",
+      "language": "法语",
+      "severity": "S2",
+      "sentiment": "negative",
+      "likes": 198,
+      "date": "2026-12-21",
+      "url": "https://www.facebook.com/groups/8540388606004002/posts/29857112597238294/?comment_id=29869296702686550&__cft__[0]=AZihoBsJjhQ-Gp-1WQX5AY9LIypKXHB7vipPpYCRvFXSs0HQ4E3kLwd_TEflNvdXuvFwUI94cJk8leOBzZ6xeG4k3VehHHfyje9AxRXaA5ir6Xa4EtcYJqGx5g1HXNpB9dVzI5Z2absptJhgnymL&__tn__=R]-R",
+      "original": "y a vraiment un sacre tas de connards en commentaire quand même !",
+      "summary_zh": "该法语评论针对评论区其他成员使用侮辱性措辞（\"connards\"），属于社区氛围与成员冲突问题，需要版务介入降温，因此归为产品无关/社区治理下的\"争吵治理\"，严重度为S2（需版务处理的冲突言论，但非针对具体个人的严重人身攻击）。帖文及评论均未提及任何Zendure型号，故involved_products为空。",
+      "products": []
+    },
+    {
+      "id": "2995274",
+      "language": "法语",
+      "severity": "S3",
+      "sentiment": "positive",
+      "likes": 198,
+      "date": "2026-12-21",
+      "url": "https://www.facebook.com/groups/8540388606004002/posts/29857112597238294/?comment_id=29869056002710620&__cft__[0]=AZihoBsJjhQ-Gp-1WQX5AY9LIypKXHB7vipPpYCRvFXSs0HQ4E3kLwd_TEflNvdXuvFwUI94cJk8leOBzZ6xeG4k3VehHHfyje9AxRXaA5ir6Xa4EtcYJqGx5g1HXNpB9dVzI5Z2absptJhgnymL&__tn__=R]-R",
+      "original": "Super taf. Vous avez un tuto ou un site à me proposer svp ? Merci",
+      "summary_zh": "评论用法语称赞帖主的成果并索要教程/网站链接，属于社区内的正向互动与经验分享请求，无产品型号、价格或故障信息，因此归为正向产品或品牌评价；因含教程求助，严重度定为S3，可由AI公开温暖回应。",
+      "products": []
+    },
+    {
+      "id": "2995276",
+      "language": "法语",
+      "severity": "S3",
+      "sentiment": "negative",
+      "likes": 198,
+      "date": "2026-12-21",
+      "url": "https://www.facebook.com/groups/8540388606004002/posts/29857112597238294/?comment_id=29868929886056565&__cft__[0]=AZihoBsJjhQ-Gp-1WQX5AY9LIypKXHB7vipPpYCRvFXSs0HQ4E3kLwd_TEflNvdXuvFwUI94cJk8leOBzZ6xeG4k3VehHHfyje9AxRXaA5ir6Xa4EtcYJqGx5g1HXNpB9dVzI5Z2absptJhgnymL&__tn__=R]-R",
+      "original": "25h d'IA pour ce résultat ? c'est une blague ? [Alexandre Villanyi] Jimmy Lamy Je me suis fait exactement la même réflexion [Jimmy Lamy] Alexandre Villanyi franchement je ne commente pas d'habitudes juste pour dénigrer mais la c'est beaucoup trop gros",
+      "summary_zh": "用户评论围绕发帖人的AI成果进行讽刺与附和，未涉及任何Zendure产品或购买/售后问题，因此维持“产品无关或社区治理”。仅为对成员的轻度贬低、未升级为持续争吵，按S3低优先级治理即可，做轻量引导降温，无需工单或人工升级。",
+      "products": []
+    },
+    {
+      "id": "2903512",
+      "language": "德语",
+      "severity": "S3",
+      "sentiment": "positive",
+      "likes": 30,
+      "date": "2026-12-19",
+      "url": "https://community.zendure.com/d/35341",
+      "original": "Dankeschön Jörg und Henry Also ich mache es ganz knapp. Dank an Surfer (Jörg) für die wunderbare Lösung der Probleme die mich 3 Monate arg beschäftigt haben. Seit dem Update Ende Juni habe ich mich Ende September an die Lösung mithilfe der Shelly Skripte gewagt. Ohne diese Lö",
+      "summary_zh": "用户主要在感谢社区成员和社区互助氛围，属于正向品牌/社区认可，无负面诉求或安全风险；消息未明确提及具体Zendure型号（仅提到Shelly脚本），故不提取产品。",
+      "products": []
+    },
+    {
+      "id": "2930926",
+      "language": "德语",
+      "severity": "S2",
+      "sentiment": "neutral",
+      "likes": 29,
+      "date": "2026-12-20",
+      "url": "https://community.zendure.com/d/35399",
+      "original": "PV-Monitor ist jetzt für alle im Google Play Store! Die App PV-Monitor ist jetzt für alle im Google Play Store! https://play.google.com/store/apps/details?id=de.elektroautonews.pvmonitor Bitte erst testen, dann be",
+      "summary_zh": "帖子内容为推广与 Zendure 产品无关的第三方应用，并附带外部下载链接，属于社区内的轻度广告/跑题内容。未提及任何 Zendure 产品型号，按产品无关或社区治理处理，建议版务提醒聚焦 Zendure 主题。",
+      "products": []
+    },
+    {
+      "id": "2899678",
+      "language": "德语",
+      "severity": "S1",
+      "sentiment": "negative",
+      "likes": 26,
+      "date": "2026-12-18",
+      "url": "https://community.zendure.com/d/35319",
+      "original": "Evtl. Lösung für aktuelles Standbyproblem gefunden Hallo liebe Gemeinde, Nach dem Update auf 2.0.5 haben meine Geräte den Dienst unter HEMS vollkommen verweigert. Kein Laden, kein Entladen, nur Standby. Sämtliche Versuche mit allen bekannten Workarounds brachten keinen Erfolg. Heute morgen ist mir dan",
+      "summary_zh": "用户描述固件 2.0.5 更新后设备在 HEMS 下仅待机、无法充放电，关键功能完全失效，属典型技术故障且负面情绪明显。虽提到疑似找到解决办法，但故障影响设备核心使用，需人工与技术团队介入核查，故定为 S1。",
+      "products": [
+        "HEMS 2.0"
+      ]
+    },
+    {
+      "id": "2899680",
+      "language": "英语",
+      "severity": "S4",
+      "sentiment": "positive",
+      "likes": 24,
+      "date": "2026-12-18",
+      "url": "https://community.zendure.com/d/35320",
+      "original": "Shelly Suite goes MQTT Soo Leute , jetzt gehts los... Hyper 2000 Hub 2000 Hub 1200 ACE 1500 AIO 2400 <a href=\"https://github.com/3IUN/zendure-shelly-suite-addon-mqt",
+      "summary_zh": "用户以德语热情分享第三方 Shelly Suite MQTT 集成已支持多款 Zendure 设备，并附带 GitHub 链接，属于正向的技术集成经验分享，无故障、抱怨或风险内容，因此定为 S4。",
+      "products": [
+        "SolarFlow Hyper 2000",
+        "SolarFlow Hub 2000",
+        "Hub 1200",
+        "Ace 1500"
+      ]
+    },
+    {
+      "id": "2903746",
+      "language": "法语",
+      "severity": "S3",
+      "sentiment": "negative",
+      "likes": 24,
+      "date": "2026-12-19",
+      "url": "https://community.zendure.com/d/35342",
+      "original": "Shelly piratage et demande de changement de code ? En savoir plus Ce qui s'est passé Le 17 décembre 2026, nous avons détecté qu'un tiers non autorisé avait accédé à certaines parties de l'infrastructure informatique que nous utilisons pour faire fonctionner Shelly Cloud. Nous avons découvert l'incident",
+      "summary_zh": "用户发帖转述 Shelly 云基础设施遭未授权访问的安全事件，并询问是否需要更换代码，属于第三方/竞品安全事件讨论，与 Zendure 产品对比或购买决策无关，风险有限故定为 S3。消息未明确提及任何 Zendure 型号，involved_products 为空。",
+      "products": []
+    },
+    {
+      "id": "2918041",
+      "language": "德语",
+      "severity": "S1",
+      "sentiment": "neutral",
+      "likes": 24,
+      "date": "2026-12-19",
+      "url": "https://community.zendure.com/d/35353",
+      "original": "Sicherheitsvorfall bei Shelly Guten Morgen, fyi: Shelly hat einen Sicherheitsvorfall gemeldet. Wer von euch die Zendure-Integration in seiner Shelly-Umgebung nutzt, sollte handeln: <a href=\"https://shelly-forum.com/article/241-sicherheitshinweis-sicherheitsupdates-und-c",
+      "summary_zh": "用户仅用德语转达 Shelly 的安全事件通告，提示使用 Zendure 集成的成员尽快处理，属于集成环境下的安全类技术提醒。该内容涉及第三方安全漏洞与潜在数据/财产风险，但未指明任何 Zendure 具体型号，需人工核实并统一口径后再对外回复。",
+      "products": []
+    },
+    {
+      "id": "2901709",
+      "language": "法语",
+      "severity": "S4",
+      "sentiment": "positive",
+      "likes": 23,
+      "date": "2026-12-18",
+      "url": "https://community.zendure.com/d/35329",
+      "original": "🎄 Mon installation Zendure sous le sapin : 9 mois d’énergie partagée et de gratitude ! Bonjour à toute la communauté Zendure, ✨ Membre depuis mars dernier, je voulais profiter de cet événement de Noël pour dire un grand merci à cette communauté toujours prête à aider, échanger et faire progresser chacun. Cette année, mon installation s",
+      "summary_zh": "用户文本是对Zendure社区与自身安装体验的正面感谢分享，属纯正向互动，无任何投诉、技术问题或价格咨询。文中仅提及品牌Zendure与\"安装\"，未出现具体型号，故产品列表为空；情感积极、风险极低，按S4处理无需人工介入。",
+      "products": []
+    },
+    {
+      "id": "2930927",
+      "language": "法语",
+      "severity": "S4",
+      "sentiment": "positive",
+      "likes": 22,
+      "date": "2026-12-20",
+      "url": "https://community.zendure.com/d/35398",
+      "original": "Une idée, une étincelle, une communauté et la magie opère Ces deux dernières années m'ont permis d'évoluer sur un projet solaire et technique. Et en avril 2026, j'ai opté pour zendure Au départ, j'étais frileux pour choisir directement zendure.(A cause d'un fournisseur défaillant). J'ai observé pendant un",
+      "summary_zh": "用户以正向口吻讲述从犹豫到选择Zendure的心路历程，认可品牌、社群与团队能力，属于纯正向品牌认可，无投诉或风险信息。文中未提及具体型号，产品列表为空；内容低风险，适合社区常规互动。",
+      "products": []
+    },
+    {
+      "id": "2942656",
+      "language": "法语",
+      "severity": "S4",
+      "sentiment": "positive",
+      "likes": 22,
+      "date": "2026-12-21",
+      "url": "https://community.zendure.com/d/35442",
+      "original": "Objectif 1000 Petite histoire 4 premier panneaux mi juin 2400 ac + mi juillet Une 3000l en plus en aout 2 panneaux en plus en octobre avec une 3000l en plus Je pense avoir trouver mon équilibre entre autoconsommation et rentabilite a 5 ou 6 ans Investisseme",
+      "summary_zh": "用户复盘自己的分阶段扩容配置与投资回报预期，对方案与产品表示满意，属于正面使用成果分享与长期使用认可。虽命中SolarFlow 2400 AC+重点产品规则，但内容为纯正向晒单，无故障、安全或投诉信息，不构成风险升级。",
+      "products": [
+        "SolarFlow 2400 AC+",
+        "AB3000L"
+      ]
+    },
+    {
+      "id": "2917022",
+      "language": "法语",
+      "severity": "S4",
+      "sentiment": "positive",
+      "likes": 21,
+      "date": "2026-12-19",
+      "url": "https://community.zendure.com/d/35352",
+      "original": "Mon étincelle de Noël avec Zendure : l’énergie du partage #PartagezLEtincelle Cette année, ce qui m’a le plus marqué sur le forum, ce n’est pas seulement la chasse au dernier watt optimisé : c’est l’entraide bienveillante. Entre les retours d’expérience terrain, les tests partagés et les coups de main pour dépanner une config au",
+      "summary_zh": "用户以法语表达对 Zendure 社区互助与分享氛围的正面认可，属正向品牌评价，无产品型号或负面信息。内容纯正向、风险极低，按 S4 处理并做常规温暖互动即可。",
+      "products": []
+    },
+    {
+      "id": "2980837",
+      "language": "德语",
+      "severity": "S2",
+      "sentiment": "neutral",
+      "likes": 21,
+      "date": "2026-12-23",
+      "url": "https://community.zendure.com/d/35560",
+      "original": "Weihnachtsfinale - Einfacher geht nicht mehr und Vollständiger auch nicht Geschrieben für: Nutzer im Forum, die die Suite kennen oder neugierig darauf sind. Nicht geschrieben für Nutzer, die GENERVT sind von [not another tralala] --- Shelly Multi Device Suite 11.35",
+      "summary_zh": "帖子为第三方工具套件的推广帖（“Shelly Multi Device Suite 11.35”），并带有明显引导性语气，与 Zendure 产品、购买或售后完全无关；文中“Shelly”指第三方软件名称，非目录中的 Shelly Pro 3EM，故不列产品。属于社区内第三方推广/跑题内容，需版务轻度治理，判定 S2。",
+      "products": []
+    },
+    {
+      "id": "2900688",
+      "language": "法语",
+      "severity": "S4",
+      "sentiment": "positive",
+      "likes": 20,
+      "date": "2026-12-18",
+      "url": "https://community.zendure.com/d/35324",
+      "original": "Partager l'étincelle 🎅🏻 🔋⚡ **Le partage, c'est aussi ça l'esprit Zendure !** Ce que j'apprécie particulièrement sur le forum Zendure, c'est tous ces échanges, ces conseils, ces expériences et cette entraide entre passionnés. Chacun apporte sa petite contribution, partage ses",
+      "summary_zh": "用户发帖表达对Zendure论坛社区氛围的喜爱，强调分享、建议与互助，属于纯正向的品牌与社区认可。内容未涉及具体产品、技术问题或负面信息，风险极低，无需人工介入，可正常温暖互动。",
+      "products": []
+    },
+    {
+      "id": "2969712",
+      "language": "德语",
+      "severity": "S4",
+      "sentiment": "positive",
+      "likes": 20,
+      "date": "2026-12-22",
+      "url": "https://community.zendure.com/d/35506",
+      "original": "PV-Monitor: neue Firmware 2026-12-22 und App 3.18 Hallo zusammen, es gibt ein Update, und vieles davon geht auf eure Rückmeldungen zurück. In Klammern steht, von wem der Vorschlag oder Hinweis kam. Danke dafür! PV-Monitor und App • Solar über Shelly: jetzt bis zu 4 messende Shellys statt 2 (Jens).",
+      "summary_zh": "消息为德语更新公告，介绍 PV-Monitor 固件与 App 3.18 的改进内容，并感谢社区用户反馈，整体语气正面、无求助或投诉诉求，故归为正向产品或品牌评价。内容为低风险正向品牌与社区互动，未提及具体 Zendure 产品型号，因此不提取产品型号。",
+      "products": []
+    }
+  ]
+}
