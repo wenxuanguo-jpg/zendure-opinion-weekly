@@ -2,8 +2,22 @@ name: 每周四更新舆论周报
 
 on:
   schedule:
-    # 每周四 09:00（北京时间）= 周四 01:00 UTC
-    - cron: "0 1 * * 4"
+    # 每周四 09:00 Asia/Shanghai：刷新访客看到的四品牌首页。
+    - cron: "0 9 * * 4"
+      timezone: "Asia/Shanghai"
+    # 同一天补跑。若本周四品牌首页已经发布，这些运行会跳过。
+    - cron: "7 9 * * 4"
+      timezone: "Asia/Shanghai"
+    - cron: "23 9 * * 4"
+      timezone: "Asia/Shanghai"
+    - cron: "53 9 * * 4"
+      timezone: "Asia/Shanghai"
+    - cron: "37 10 * * 4"
+      timezone: "Asia/Shanghai"
+    - cron: "17 14 * * 4"
+      timezone: "Asia/Shanghai"
+    - cron: "17 20 * * 4"
+      timezone: "Asia/Shanghai"
   workflow_dispatch:
     inputs:
       start:
@@ -23,22 +37,53 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
 
+      - name: 本周四品牌首页已发布则跳过
+        id: gate
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          START: ${{ github.event.inputs.start }}
+          END: ${{ github.event.inputs.end }}
+        run: python3 scripts/homepage_status.py
+
       - uses: actions/setup-python@v5
+        if: steps.gate.outputs.skip != 'true'
         with:
           python-version: "3.12"
           cache: pip
 
-      - run: pip install -r requirements.txt
+      - if: steps.gate.outputs.skip != 'true'
+        run: pip install -r requirements.txt
 
-      - name: 抓取并生成周报数据
+      - name: 生成四品牌首页
+        if: steps.gate.outputs.skip != 'true'
+        env:
+          COMMRES_ADMIN_TOKEN: ${{ secrets.COMMRES_ADMIN_TOKEN }}
+          FACEBOOK_COOKIE: ${{ secrets.FACEBOOK_COOKIE }}
+          START: ${{ github.event.inputs.start }}
+          END: ${{ github.event.inputs.end }}
+          CHROME_BIN: google-chrome
+        run: |
+          if [ -n "$START" ] && [ -n "$END" ]; then
+            python scripts/build_four_brand.py --start "$START" --end "$END"
+          else
+            python scripts/build_four_brand.py --auto
+          fi
+
+      - name: 同步旧版官网论坛周数据
+        if: steps.gate.outputs.skip != 'true'
         env:
           COMMRES_ADMIN_TOKEN: ${{ secrets.COMMRES_ADMIN_TOKEN }}
           START: ${{ github.event.inputs.start }}
           END: ${{ github.event.inputs.end }}
         run: |
+          if [ -z "$COMMRES_ADMIN_TOKEN" ]; then
+            echo "COMMRES_ADMIN_TOKEN 未配置，跳过旧版 data/ 周数据"
+            exit 0
+          fi
           if [ -n "$START" ] && [ -n "$END" ]; then
             python scripts/build_report.py --start "$START" --end "$END"
           else
@@ -46,13 +91,14 @@ jobs:
           fi
 
       - name: 提交更新
+        if: steps.gate.outputs.skip != 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data
+          git add index.html data
           if git diff --cached --quiet; then
             echo "没有数据变化"
           else
-            git commit -m "更新舆论周报数据 $(date -u -d '+8 hours' +%Y-%m-%d)"
+            git commit -m "更新四品牌社群一周汇总 $(TZ=Asia/Shanghai date +%Y-%m-%d)"
             git push
           fi
