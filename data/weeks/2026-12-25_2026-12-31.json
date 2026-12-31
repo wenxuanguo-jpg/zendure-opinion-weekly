@@ -1,0 +1,1105 @@
+{
+  "title": "舆论监控周报（官网论坛）",
+  "week_id": "2026-12-25_2026-12-31",
+  "range_start": "2026-12-25",
+  "range_end": "2026-12-31",
+  "generated_at": "2026-12-31T15:50:00+08:00",
+  "generated_by": "auto",
+  "overview": {
+    "total": 2202,
+    "posts": 326,
+    "comments": 1876,
+    "sources": {
+      "forum": 2027,
+      "facebook": 175
+    },
+    "unanalyzed": 103,
+    "severity": {
+      "S4": 1017,
+      "S2": 656,
+      "S3": 364,
+      "S1": 58,
+      "未分级": 104,
+      "S0": 3
+    },
+    "analyzed": 2099,
+    "negative": 556,
+    "positive": 464,
+    "negative_pct": 26,
+    "positive_pct": 22
+  },
+  "highlights": [
+    "整体情绪相对均衡。已完成分析的 2099 条里，负向情绪占 26%，正向占 22%。最高风险的 S0 有 3 条，S1 有 58 条。",
+    {
+      "text": "固件 V2.2.0 是本周最大的话题。固件相关讨论共 57 条，其中提到 V2.2.0 的有 30 条，负向占 31%，法语用户最多。法语用户发帖，反映收到 SF2400AC+ v2.2.0 固件推送却缺少更新说明。",
+      "quote": {
+        "id": "3197062",
+        "language": "德语",
+        "severity": "S1",
+        "sentiment": "negative",
+        "likes": 1,
+        "date": "2026-12-31",
+        "url": "https://www.facebook.com/groups/167439306092447/posts/1127539550082413/?comment_id=1127543076748727&__cft__[0]=AZgP9HTdECurHpLVelYqenwJEc-BK8Ts27ln6DgKvfp3sdaIVDelYAN6nFyd1Hfzyb7WRpHXM33TyXtyLuw4reo2TvaEnAD9KW7H__LKhO0UZsf0Wc1P_bIesLVM3YtHfsm1TAo9&__tn__=R]-R",
+        "original": "Meine machen auch was sie wollen, hat bei mir nach dem Update auf V2.0.5 angefangen. Vorher war alles ok [Birgit Witt Chochoa-Matata Basenji's] Michael Selden Ich habe das Gerät ja erst ein paar Tage und da stand dann gleich ein Firmware Update an und jetzt ist bei mir auch V2.0.5.. Falls es daran liegt, hoffe ich, dass sich das bald ändert. [Mario Müller] Bei mir laufen ebenfalls alle drei Zendure 4000 Mix Pro mit d…",
+        "summary_zh": "多位用户（Michael Selden、Birgit、Krau Ti、Mario Müller）集中在固件 V2.0.5 后出现离线、卡待机不馈电、设备无响应与电量耗尽，属同一批量技术故障，而非单条售后工单；Mario 反馈经 PowerHub 3P + 直连 LAN 运行正常，说明连接架构可能相关。涉及多个用户、关键功能失效且存在设备无响应/电量归零的财产损失风险，按批量产品质量问题判为 S1，需人工与飞书介入，不做公开诊断。",
+        "products": [
+          "SolarFlow 4000 Mix Pro",
+          "Zendure PowerHub",
+          "Zendure Smart Meter 3CT"
+        ]
+      }
+    },
+    {
+      "text": "充放电策略和待机问题仍是技术类投诉的主体。“智能电表数据异常/不响应”258 条，“充放电策略与逻辑异常”93 条，“设备不放电。卡在待机模式”86 条。法语用户更多。法语用户反映固件更新后 SolarFlow 800 Plus 和 Hyper 2000 同时卡在待机、不充不放。产品里 SolarFlow Hyper 2000 负向占比最高，为 44%，主要也是智能电表数据异常/不响应。",
+      "quote": {
+        "id": "3172684",
+        "language": "法语",
+        "severity": "S1",
+        "sentiment": "negative",
+        "likes": 12,
+        "date": "2026-12-30",
+        "url": "https://community.zendure.com/d/35936",
+        "original": "Hyper 2000 + SolarFlow 800 Plus Dans la continuité de mon poste d'hier concernant une mise a jour sur le SolarFlow. Maintenant cest au tour de l'hyper2000 en supplément du SolarFlow de se mettre en veille. 8kw de stockage impossible a utiliser. Les deux appareils sont en veille. So",
+        "summary_zh": "用户反映固件更新后 SolarFlow 800 Plus 和 Hyper 2000 同时卡在待机、不充不放，8kWh 储能全部闲置，属更新导致的设备关键功能失效，且此前已有同类帖子，疑为批量性问题，故定级 S1，需人工与官方支持介入并转交飞书告警，不擅自诊断或承诺补偿。",
+        "products": [
+          "SolarFlow Hyper 2000",
+          "SolarFlow 800 Plus"
+        ]
+      }
+    },
+    {
+      "text": "本周3条 S0，主要是认证证书/合规文件缺失。德语用户德语评论仅一句，称该功能“不太好”。英语用户报告电池电源连接器出现可见的过热、烧毁、熔化痕迹。条数不多，但是安全隐患。",
+      "quote": {
+        "id": "3122651",
+        "language": "英语",
+        "severity": "S0",
+        "sentiment": "negative",
+        "likes": 0,
+        "date": "2026-12-29",
+        "url": "https://community.zendure.com/d/35744/7",
+        "original": "Today I checked the connectors between the batteries. Unfortunatly I discovered visible signs of overheating, burning and melting on multiple battery power connectors. I contacted Zendure support they will solve this issue",
+        "summary_zh": "用户报告电池电源连接器出现可见的过热、烧毁、熔化痕迹，属于硬件烧毁类安全隐患，可能造成财产损失甚至安全风险，故定为 S0、需立即人工/飞书介入；用户已联系官方支持，但帖子同时包含 SOC 跳变/计量不准的技术议题。消息与上下文均未明确提及具体型号，故 involved_products 为空；原文为英文，回复语言为 en。",
+        "products": []
+      }
+    },
+    {
+      "text": "高赞讨论里有两条值得单独看。一条 39 赞，属于智能电表/Shelly 数据不响应与设备离线/连接不稳定的产品使用技术问题。另一条 39 赞，评论为德语技术讨论：Kai Peters 与 Andreas Knust 反馈 Shelly 无法与 Zendure/HEMS 解绑。",
+      "quote": {
+        "id": "3057004",
+        "language": "德语",
+        "severity": "S2",
+        "sentiment": "negative",
+        "likes": 39,
+        "date": "2026-12-25",
+        "url": "https://www.facebook.com/groups/167439306092447/posts/1154428880726813/?comment_id=1154447994058235&__cft__[0]=AZjVnzSX_wm-i3C6HNCTi8zNha4bfIPsXWSiSKzIvsjX7pmbdXxXfTWjPraUc4F51doxWD31Ehdh9ZDzN55W24gAffnRryVtThz1Y66sJFdDjUnswwm2yRQ5Q44m1NMhZlb_x38f&__tn__=R]-R",
+        "original": "Bei mir schaut da so aus kann kein Shelly aktivieren bzw neu einbinden [André Geitner] Paul Müller der ist doch lt. Anzeige noch eingebunden, oder warum erscheint er auf dem Screenshot? [Paul Müller] Warum ist die Verbindung dann aufgehoben? Da würde ich meinen hier fehlt ihm was. Wenn ich auf das rechts oben Symbol klicke schauts dann so aus. [Andreas Hofer] Paul Müller ja, bei mir nun leider auch... Kann weder entf…",
+        "summary_zh": "评论线程中多位用户（Paul Müller、Andreas Hofer、Beat Willi 等）反映 Shelly 在 Zendure App 中既无法解绑也无法新增、状态离线、SN 缺失，重绑与重新授权均失败；同时 Shelly 在 Shelly App 中显示离线且云连接异常。属于智能电表/Shelly 数据不响应与设备离线/连接不稳定的产品使用技术问题，涉及多名用户但无安全隐患，按一般需技术团队跟进处理。",
+        "products": []
+      }
+    }
+  ],
+  "daily": [
+    {
+      "date": "2026-12-25",
+      "count": 302,
+      "negative": 97,
+      "positive": 91
+    },
+    {
+      "date": "2026-12-26",
+      "count": 289,
+      "negative": 81,
+      "positive": 76
+    },
+    {
+      "date": "2026-12-27",
+      "count": 307,
+      "negative": 58,
+      "positive": 58
+    },
+    {
+      "date": "2026-12-28",
+      "count": 321,
+      "negative": 73,
+      "positive": 35
+    },
+    {
+      "date": "2026-12-29",
+      "count": 373,
+      "negative": 99,
+      "positive": 71
+    },
+    {
+      "date": "2026-12-30",
+      "count": 497,
+      "negative": 104,
+      "positive": 116
+    },
+    {
+      "date": "2026-12-31",
+      "count": 113,
+      "negative": 44,
+      "positive": 17
+    }
+  ],
+  "countries": [
+    {
+      "group": "法语",
+      "label": "法语（法国为主）",
+      "count": 768,
+      "share_pct": 35,
+      "negative_pct": 31,
+      "positive_pct": 20,
+      "s0_s1": 22,
+      "posts": 109,
+      "top_issues": [
+        {
+          "name": "智能电表数据异常/不响应",
+          "count": 133
+        },
+        {
+          "name": "各个模式功能失效",
+          "count": 38
+        },
+        {
+          "name": "充放电策略与逻辑异常",
+          "count": 34
+        }
+      ]
+    },
+    {
+      "group": "德语",
+      "label": "德语（德/奥/瑞）",
+      "count": 875,
+      "share_pct": 40,
+      "negative_pct": 24,
+      "positive_pct": 23,
+      "s0_s1": 21,
+      "posts": 111,
+      "top_issues": [
+        {
+          "name": "智能电表数据异常/不响应",
+          "count": 101
+        },
+        {
+          "name": "设备离线 / 连接不稳定",
+          "count": 54
+        },
+        {
+          "name": "充放电策略与逻辑异常",
+          "count": 37
+        }
+      ]
+    },
+    {
+      "group": "荷兰语",
+      "label": "荷兰语（荷兰/比利时）",
+      "count": 359,
+      "share_pct": 16,
+      "negative_pct": 26,
+      "positive_pct": 18,
+      "s0_s1": 16,
+      "posts": 84,
+      "top_issues": [
+        {
+          "name": "各个模式功能失效",
+          "count": 26
+        },
+        {
+          "name": "充放电策略与逻辑异常",
+          "count": 22
+        },
+        {
+          "name": "设备不放电。卡在待机模式",
+          "count": 11
+        }
+      ]
+    },
+    {
+      "group": "英语",
+      "label": "英语",
+      "count": 65,
+      "share_pct": 3,
+      "negative_pct": 31,
+      "positive_pct": 27,
+      "s0_s1": 1,
+      "posts": 15,
+      "top_issues": [
+        {
+          "name": "设备不放电。卡在待机模式",
+          "count": 8
+        },
+        {
+          "name": "智能电表数据异常/不响应",
+          "count": 7
+        },
+        {
+          "name": "设备离线 / 连接不稳定",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "group": "过短无法判断",
+      "label": "过短无法判断",
+      "count": 98,
+      "share_pct": 4,
+      "negative_pct": 6,
+      "positive_pct": 39,
+      "s0_s1": 1,
+      "posts": 4,
+      "top_issues": [
+        {
+          "name": "智能电表数据异常/不响应",
+          "count": 4
+        },
+        {
+          "name": "设备不放电。卡在待机模式",
+          "count": 3
+        },
+        {
+          "name": "设备离线 / 连接不稳定",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "group": "其他",
+      "label": "其他",
+      "count": 37,
+      "share_pct": 2,
+      "negative_pct": 31,
+      "positive_pct": 26,
+      "s0_s1": 0,
+      "posts": 3,
+      "top_issues": [
+        {
+          "name": "智能电表数据异常/不响应",
+          "count": 6
+        },
+        {
+          "name": "§14a ENWG 电网注册/合规咨询",
+          "count": 1
+        },
+        {
+          "name": "更新后App图表/数据显示异常",
+          "count": 1
+        }
+      ]
+    }
+  ],
+  "country_note": "后台渠道字段没有国家标签，这里按原文语种近似划分国家/语区，同一语种内的国家无法再拆开。",
+  "products": [
+    {
+      "name": "SolarFlow 2400 AC+",
+      "count": 212,
+      "negative_pct": 24,
+      "positive_pct": 16,
+      "top_issues": [
+        {
+          "name": "充放电策略与逻辑异常",
+          "count": 16
+        },
+        {
+          "name": "各个模式功能失效",
+          "count": 13
+        },
+        {
+          "name": "设备不放电。卡在待机模式",
+          "count": 11
+        }
+      ]
+    },
+    {
+      "name": "HEMS 2.0",
+      "count": 153,
+      "negative_pct": 28,
+      "positive_pct": 16,
+      "top_issues": [
+        {
+          "name": "充放电策略与逻辑异常",
+          "count": 25
+        },
+        {
+          "name": "智能电表数据异常/不响应",
+          "count": 21
+        },
+        {
+          "name": "设备不放电。卡在待机模式",
+          "count": 15
+        }
+      ]
+    },
+    {
+      "name": "Shelly Pro 3EM",
+      "count": 140,
+      "negative_pct": 40,
+      "positive_pct": 24,
+      "top_issues": [
+        {
+          "name": "智能电表数据异常/不响应",
+          "count": 67
+        },
+        {
+          "name": "各个模式功能失效",
+          "count": 7
+        },
+        {
+          "name": "设备离线 / 连接不稳定",
+          "count": 7
+        }
+      ]
+    },
+    {
+      "name": "SolarFlow 2400 Pro",
+      "count": 140,
+      "negative_pct": 19,
+      "positive_pct": 26,
+      "top_issues": [
+        {
+          "name": "设备不放电。卡在待机模式",
+          "count": 25
+        },
+        {
+          "name": "各个模式功能失效",
+          "count": 7
+        },
+        {
+          "name": "充放电策略与逻辑异常",
+          "count": 7
+        }
+      ]
+    },
+    {
+      "name": "SolarFlow Hyper 2000",
+      "count": 104,
+      "negative_pct": 44,
+      "positive_pct": 15,
+      "top_issues": [
+        {
+          "name": "智能电表数据异常/不响应",
+          "count": 28
+        },
+        {
+          "name": "各个模式功能失效",
+          "count": 16
+        },
+        {
+          "name": "设备不放电。卡在待机模式",
+          "count": 13
+        }
+      ]
+    },
+    {
+      "name": "Zendure Smart Meter 3CT",
+      "count": 95,
+      "negative_pct": 19,
+      "positive_pct": 22,
+      "top_issues": [
+        {
+          "name": "智能电表数据异常/不响应",
+          "count": 13
+        },
+        {
+          "name": "设备离线 / 连接不稳定",
+          "count": 7
+        },
+        {
+          "name": "设备不放电。卡在待机模式",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "name": "AB3000L",
+      "count": 93,
+      "negative_pct": 14,
+      "positive_pct": 12,
+      "top_issues": [
+        {
+          "name": "设备不放电。卡在待机模式",
+          "count": 24
+        },
+        {
+          "name": "充放电策略与逻辑异常",
+          "count": 8
+        },
+        {
+          "name": "品牌不满",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "name": "SolarFlow 2400 AC",
+      "count": 92,
+      "negative_pct": 25,
+      "positive_pct": 20,
+      "top_issues": [
+        {
+          "name": "充放电策略与逻辑异常",
+          "count": 8
+        },
+        {
+          "name": "各个模式功能失效",
+          "count": 7
+        },
+        {
+          "name": "智能电表数据异常/不响应",
+          "count": 6
+        }
+      ]
+    },
+    {
+      "name": "SolarFlow 4000 Mix Pro",
+      "count": 74,
+      "negative_pct": 38,
+      "positive_pct": 5,
+      "top_issues": [
+        {
+          "name": "充放电策略与逻辑异常",
+          "count": 7
+        },
+        {
+          "name": "设备不放电。卡在待机模式",
+          "count": 5
+        },
+        {
+          "name": "设备离线 / 连接不稳定",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "name": "AB3000X",
+      "count": 54,
+      "negative_pct": 22,
+      "positive_pct": 17,
+      "top_issues": [
+        {
+          "name": "充放电策略与逻辑异常",
+          "count": 5
+        },
+        {
+          "name": "各个模式功能失效",
+          "count": 4
+        },
+        {
+          "name": "功能达不到预期",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "name": "SolarFlow 4000 Mix AC+",
+      "count": 53,
+      "negative_pct": 13,
+      "positive_pct": 15,
+      "top_issues": [
+        {
+          "name": "智能电表数据异常/不响应",
+          "count": 2
+        },
+        {
+          "name": "用户以技术指南形式总结了 App 7.3.0 的新功能（ 兼容扩展, Peak",
+          "count": 1
+        },
+        {
+          "name": "相序分配/相位负载均衡建议",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "SolarFlow 800 Plus",
+      "count": 36,
+      "negative_pct": 44,
+      "positive_pct": 17,
+      "top_issues": [
+        {
+          "name": "设备不放电。卡在待机模式",
+          "count": 10
+        },
+        {
+          "name": "充放电策略与逻辑异常",
+          "count": 7
+        },
+        {
+          "name": "智能电表数据异常/不响应",
+          "count": 4
+        }
+      ]
+    }
+  ],
+  "primary_categories": [
+    {
+      "name": "产品使用/技术问题",
+      "count": 1394
+    },
+    {
+      "name": "产品无关或社区治理",
+      "count": 388
+    },
+    {
+      "name": "正向产品或品牌评价",
+      "count": 168
+    },
+    {
+      "name": "未分类",
+      "count": 103
+    },
+    {
+      "name": "负向产品或品牌评价",
+      "count": 86
+    },
+    {
+      "name": "售前咨询",
+      "count": 34
+    },
+    {
+      "name": "售后服务/工单问题",
+      "count": 16
+    },
+    {
+      "name": "竞品相关",
+      "count": 12
+    },
+    {
+      "name": "offtropic_placeholder",
+      "count": 1
+    }
+  ],
+  "secondary_issues": [
+    {
+      "name": "智能电表数据异常/不响应",
+      "count": 258
+    },
+    {
+      "name": "充放电策略与逻辑异常",
+      "count": 93
+    },
+    {
+      "name": "设备不放电。卡在待机模式",
+      "count": 86
+    },
+    {
+      "name": "各个模式功能失效",
+      "count": 84
+    },
+    {
+      "name": "设备离线 / 连接不稳定",
+      "count": 83
+    },
+    {
+      "name": "功能达不到预期",
+      "count": 39
+    },
+    {
+      "name": "品牌不满",
+      "count": 34
+    },
+    {
+      "name": "App",
+      "count": 12
+    },
+    {
+      "name": "产品故障维修",
+      "count": 11
+    },
+    {
+      "name": "官号过滤 / 智能电表数据异常/不响应",
+      "count": 8
+    }
+  ],
+  "topics": [
+    {
+      "name": "固件版本",
+      "count": 57,
+      "negative_pct": 31,
+      "by_language": {
+        "德语": 22,
+        "荷兰语": 16,
+        "法语": 13,
+        "英语": 5,
+        "过短无法判断": 1
+      },
+      "versions": [
+        {
+          "name": "V2.2.0",
+          "count": 30
+        },
+        {
+          "name": "V2.1.0",
+          "count": 20
+        },
+        {
+          "name": "V7.3.0",
+          "count": 8
+        }
+      ]
+    },
+    {
+      "name": "漏电保护 / Type B",
+      "count": 1,
+      "negative_pct": 0,
+      "by_language": {
+        "荷兰语": 1
+      },
+      "versions": []
+    },
+    {
+      "name": "EDF Tempo 电价",
+      "count": 12,
+      "negative_pct": 58,
+      "by_language": {
+        "法语": 11,
+        "其他": 1
+      },
+      "versions": []
+    },
+    {
+      "name": "待机 / 不放电",
+      "count": 78,
+      "negative_pct": 54,
+      "by_language": {
+        "德语": 27,
+        "法语": 26,
+        "荷兰语": 17,
+        "英语": 8
+      },
+      "versions": []
+    },
+    {
+      "name": "离线 / 连接",
+      "count": 57,
+      "negative_pct": 47,
+      "by_language": {
+        "德语": 45,
+        "法语": 7,
+        "荷兰语": 5
+      },
+      "versions": []
+    }
+  ],
+  "quotes": [
+    {
+      "id": "3122641",
+      "language": "德语",
+      "severity": "S0",
+      "sentiment": "negative",
+      "likes": 0,
+      "date": "2026-12-29",
+      "url": "https://community.zendure.com/d/35863/14",
+      "original": "@ZenUser191pMj3b#p284806 Nicht so toll leider . Ist sogar ein ziemliches Sicherheitsrisiko in bestimmten Konstellationen.",
+      "summary_zh": "用户德语评论仅一句，称该功能“不太好”，并明确表示在某些组合场景下构成相当大的安全风险，未提出具体求助。评论位于 SolarFlow 2400 AC 配 3 个 AB3000X 的强制校准异常讨论下，属于对产品功能与安全性的负面评价；因涉及公开的安全风险指控，按标准升级为 S0，交由人工与官方工单流程跟进。",
+      "products": [
+        "SolarFlow 2400 AC",
+        "AB3000X"
+      ]
+    },
+    {
+      "id": "3122651",
+      "language": "英语",
+      "severity": "S0",
+      "sentiment": "negative",
+      "likes": 0,
+      "date": "2026-12-29",
+      "url": "https://community.zendure.com/d/35744/7",
+      "original": "Today I checked the connectors between the batteries. Unfortunatly I discovered visible signs of overheating, burning and melting on multiple battery power connectors. I contacted Zendure support they will solve this issue",
+      "summary_zh": "用户报告电池电源连接器出现可见的过热、烧毁、熔化痕迹，属于硬件烧毁类安全隐患，可能造成财产损失甚至安全风险，故定为 S0、需立即人工/飞书介入；用户已联系官方支持，但帖子同时包含 SOC 跳变/计量不准的技术议题。消息与上下文均未明确提及具体型号，故 involved_products 为空；原文为英文，回复语言为 en。",
+      "products": []
+    },
+    {
+      "id": "3175849",
+      "language": "荷兰语",
+      "severity": "S0",
+      "sentiment": "neutral",
+      "likes": 0,
+      "date": "2026-12-30",
+      "url": "https://community.zendure.com/d/35848/7",
+      "original": "@ZenUser9Y2mB17#p284551 Ik mis alleen de AB3000L. De andere certificaten staan op https://www.zendure.nl/pages/download-center",
+      "summary_zh": "用户用荷兰语指出下载中心其余产品证书齐全但唯独缺少 AB3000L 的证书，呼应主帖中因缺少 IEC 62619 认证而失去保险承保的合规问题。该问题属于认证/合规文件缺失，可能涉及用户财产损失与监管风险，按合规类标准定级为 S0，需人工与合规团队立即介入核实，不宜由 AI 公开作答或承诺补偿。",
+      "products": [
+        "AB3000L"
+      ]
+    },
+    {
+      "id": "3052390",
+      "language": "德语",
+      "severity": "S4",
+      "sentiment": "neutral",
+      "likes": 39,
+      "date": "2026-12-25",
+      "url": "https://www.facebook.com/groups/167439306092447/permalink/1154428880726813/",
+      "original": "Shelly lässt sich seit aktuell 12.24 Uhr wieder einbinden.",
+      "summary_zh": "用户德语发言仅为同步信息：Shelly 从 12:24 起可再次被接入，说明此前的集成/绑定异常已恢复，无新的故障或风险。属于已解决的经验分享型技术反馈，故判定 S4，可公开回复确认。",
+      "products": []
+    },
+    {
+      "id": "3052435",
+      "language": "德语",
+      "severity": "S4",
+      "sentiment": "positive",
+      "likes": 39,
+      "date": "2026-12-25",
+      "url": "https://www.facebook.com/groups/167439306092447/posts/1154428880726813/?comment_id=1154438054059229&__cft__[0]=AZjVnzSX_wm-i3C6HNCTi8zNha4bfIPsXWSiSKzIvsjX7pmbdXxXfTWjPraUc4F51doxWD31Ehdh9ZDzN55W24gAffnRryVtThz1Y66sJFdDjUnswwm2yRQ5Q44m1NMhZlb_x38f&__tn__=R]-R",
+      "original": "Na Gott sei Dank, Weihnachten ist gerettet",
+      "summary_zh": "该评论以轻松语气庆祝 Shelly 恢复接入，属于对产品/服务恢复的正向反馈，无负面或风险信号，故判为 S4。上下文仅泛称“Shelly”，未明确具体型号，不提取产品型号。",
+      "products": []
+    },
+    {
+      "id": "3052436",
+      "language": "德语",
+      "severity": "S4",
+      "sentiment": "positive",
+      "likes": 39,
+      "date": "2026-12-25",
+      "url": "https://www.facebook.com/groups/167439306092447/posts/1154428880726813/?comment_id=1154439957392372&__cft__[0]=AZjVnzSX_wm-i3C6HNCTi8zNha4bfIPsXWSiSKzIvsjX7pmbdXxXfTWjPraUc4F51doxWD31Ehdh9ZDzN55W24gAffnRryVtThz1Y66sJFdDjUnswwm2yRQ5Q44m1NMhZlb_x38f&__tn__=R]-R",
+      "original": "Wollte ich auch gerade schreiben [Marcel Naumann] Jürgen Haase Fast wäre Weihnachten ausgefallen wegen dem Shelly",
+      "summary_zh": "用户留言“我也正想写这个”，是对楼主“Shelly 从 12:24 起可以重新接入”的认同，属于 Shelly 智能电表集成中断后已恢复的经验分享，无负面投诉或技术求助，因此归为产品使用/技术问题下的已解决正向讨论，风险极低（S4）。",
+      "products": []
+    },
+    {
+      "id": "3052437",
+      "language": "德语",
+      "severity": "S2",
+      "sentiment": "negative",
+      "likes": 39,
+      "date": "2026-12-25",
+      "url": "https://www.facebook.com/groups/167439306092447/posts/1154428880726813/?comment_id=1154440664058968&__cft__[0]=AZjVnzSX_wm-i3C6HNCTi8zNha4bfIPsXWSiSKzIvsjX7pmbdXxXfTWjPraUc4F51doxWD31Ehdh9ZDzN55W24gAffnRryVtThz1Y66sJFdDjUnswwm2yRQ5Q44m1NMhZlb_x38f&__tn__=R]-R",
+      "original": "Bei mir werden keine Geräte zum auswählen angezeigt",
+      "summary_zh": "用户用德语表示自己这边没有任何设备可供选择，承接帖子关于 Shelly 重新可绑定的内容，属于智能电表/设备接入与识别异常，归为产品使用/技术问题；未涉及安全隐患或批量故障，按需技术跟进归为 S2。",
+      "products": []
+    },
+    {
+      "id": "3052438",
+      "language": "德语",
+      "severity": "S3",
+      "sentiment": "positive",
+      "likes": 39,
+      "date": "2026-12-25",
+      "url": "https://www.facebook.com/groups/167439306092447/posts/1154428880726813/?comment_id=1154442564058778&__cft__[0]=AZjVnzSX_wm-i3C6HNCTi8zNha4bfIPsXWSiSKzIvsjX7pmbdXxXfTWjPraUc4F51doxWD31Ehdh9ZDzN55W24gAffnRryVtThz1Y66sJFdDjUnswwm2yRQ5Q44m1NMhZlb_x38f&__tn__=R]-R",
+      "original": "Danke, funktioniert tatsächlich",
+      "summary_zh": "用户仅用德语简短道谢并确认 Shelly 重新绑定方案有效，属于对社区帮助与产品服务的正向认可，无新增技术报错或投诉。风险极低，按普通好评/社区互助感谢处理为 S3，可直接公开互动回复。",
+      "products": []
+    },
+    {
+      "id": "3056997",
+      "language": "其他",
+      "severity": "S3",
+      "sentiment": "positive",
+      "likes": 39,
+      "date": "2026-12-25",
+      "url": "https://www.facebook.com/groups/167439306092447/posts/1154428880726813/?comment_id=1154449024058132&__cft__[0]=AZjVnzSX_wm-i3C6HNCTi8zNha4bfIPsXWSiSKzIvsjX7pmbdXxXfTWjPraUc4F51doxWD31Ehdh9ZDzN55W24gAffnRryVtThz1Y66sJFdDjUnswwm2yRQ5Q44m1NMhZlb_x38f&__tn__=R]-R",
+      "original": "Merci vielmal",
+      "summary_zh": "评论仅为一句瑞士德语致谢，回应帖子中关于 Shelly 可重新接入的分享，表达对信息分享的认可，无具体问题、投诉或产品型号，符合社区互助感谢类正向评价。风险很低，可按正向互动正常回复，无需人工升级。",
+      "products": []
+    },
+    {
+      "id": "3056999",
+      "language": "德语",
+      "severity": "S2",
+      "sentiment": "negative",
+      "likes": 39,
+      "date": "2026-12-25",
+      "url": "https://www.facebook.com/groups/167439306092447/posts/1154428880726813/?comment_id=1154484404054594&__cft__[0]=AZjVnzSX_wm-i3C6HNCTi8zNha4bfIPsXWSiSKzIvsjX7pmbdXxXfTWjPraUc4F51doxWD31Ehdh9ZDzN55W24gAffnRryVtThz1Y66sJFdDjUnswwm2yRQ5Q44m1NMhZlb_x38f&__tn__=R]-R",
+      "original": "Lässt sich bei mir aber weiterhin nicht vom Zendure trennen [Andreas Knust] Kai Peters bei mir auch nicht [Diaboli Deo] Kai Peters Auf der Geräteseiten oben auf das + und den Shelly neu hinzufügen und dem Prozess folgen. Danach funktionierte es bei mir. Löschen konnte ich auch nichts mehr... [Andreas Knust] Diaboli Deo Konto entbinden? [Diaboli Deo] Andreas Knust Also ich habe es gemacht. Dadurch kommst Du später zur…",
+      "summary_zh": "评论为德语技术讨论：Kai Peters 与 Andreas Knust 反馈 Shelly 无法与 Zendure/HEMS 解绑，Diaboli Deo 提供更换模式、解绑账户、在设备管理中删除电表后重新添加等排查建议，但问题依旧（首页不显示、每台 AC 2400 仅 100W）。属于影响正常使用的集成/控制问题，需技术团队跟进，定级 S2。",
+      "products": [
+        "HEMS 2.0",
+        "SolarFlow 2400 AC"
+      ]
+    },
+    {
+      "id": "3057000",
+      "language": "德语",
+      "severity": "S2",
+      "sentiment": "negative",
+      "likes": 39,
+      "date": "2026-12-25",
+      "url": "https://www.facebook.com/groups/167439306092447/posts/1154428880726813/?comment_id=1154550630714638&__cft__[0]=AZjVnzSX_wm-i3C6HNCTi8zNha4bfIPsXWSiSKzIvsjX7pmbdXxXfTWjPraUc4F51doxWD31Ehdh9ZDzN55W24gAffnRryVtThz1Y66sJFdDjUnswwm2yRQ5Q44m1NMhZlb_x38f&__tn__=R]-R",
+      "original": "Shelly ist auch bei mir noch immer offline, trotz verbindung zum router",
+      "summary_zh": "德语留言反馈 Shelly 已连上路由器却持续离线，属于计量设备离线/连接不稳定的接入故障，归类为产品使用/技术问题（设备离线 / 连接不稳定）；未涉及订单或换货诉求，故不作为售后工单。目前为个例联网异常，非硬件损坏或安全隐患，按 S2 由技术跟进即可。",
+      "products": []
+    },
+    {
+      "id": "3057001",
+      "language": "德语",
+      "severity": "S4",
+      "sentiment": "positive",
+      "likes": 39,
+      "date": "2026-12-25",
+      "url": "https://www.facebook.com/groups/167439306092447/posts/1154428880726813/?comment_id=1154558347380533&__cft__[0]=AZjVnzSX_wm-i3C6HNCTi8zNha4bfIPsXWSiSKzIvsjX7pmbdXxXfTWjPraUc4F51doxWD31Ehdh9ZDzN55W24gAffnRryVtThz1Y66sJFdDjUnswwm2yRQ5Q44m1NMhZlb_x38f&__tn__=R]-R",
+      "original": "Gute Nachricht für alle, die heute mit der ausgefallenen Cloud gekämpft haben. Frohe Weihnachten!",
+      "summary_zh": "用户仅传达云服务故障已恢复的正向进展并送上圣诞祝福，未提出故障求助或投诉。属于已解决的分享型技术讨论，无风险，判定 S4。消息中仅泛称 Shelly，未明确具体型号，故不提取产品。",
+      "products": []
+    },
+    {
+      "id": "3057002",
+      "language": "德语",
+      "severity": "S4",
+      "sentiment": "positive",
+      "likes": 39,
+      "date": "2026-12-25",
+      "url": "https://www.facebook.com/groups/167439306092447/posts/1154428880726813/?comment_id=1154579694045065&__cft__[0]=AZjVnzSX_wm-i3C6HNCTi8zNha4bfIPsXWSiSKzIvsjX7pmbdXxXfTWjPraUc4F51doxWD31Ehdh9ZDzN55W24gAffnRryVtThz1Y66sJFdDjUnswwm2yRQ5Q44m1NMhZlb_x38f&__tn__=R]-R",
+      "original": "Ja funktioniert wieder",
+      "summary_zh": "Frank Andreas 用德语简短确认 Shelly 接入功能恢复正常，属于此前 Shelly/智能电表接入异常已解决的反馈，语气正面，无风险，适合 S4 已解决/用户互助型。",
+      "products": []
+    },
+    {
+      "id": "3057003",
+      "language": "过短无法判断",
+      "severity": "S4",
+      "sentiment": "positive",
+      "likes": 39,
+      "date": "2026-12-25",
+      "url": "https://www.facebook.com/groups/167439306092447/posts/1154428880726813/?comment_id=1154584164044618&__cft__[0]=AZjVnzSX_wm-i3C6HNCTi8zNha4bfIPsXWSiSKzIvsjX7pmbdXxXfTWjPraUc4F51doxWD31Ehdh9ZDzN55W24gAffnRryVtThz1Y66sJFdDjUnswwm2yRQ5Q44m1NMhZlb_x38f&__tn__=R]-R",
+      "original": "Danke dir",
+      "summary_zh": "评论仅为德语“Danke dir”（谢谢你），是对帖子中 Shelly 重新可绑定信息的友好致谢，属于低风险的正向社区互动，无技术、售后或投诉成分。按正向类标准判为 S4，可直接由 AI 简短回应。",
+      "products": []
+    },
+    {
+      "id": "3057004",
+      "language": "德语",
+      "severity": "S2",
+      "sentiment": "negative",
+      "likes": 39,
+      "date": "2026-12-25",
+      "url": "https://www.facebook.com/groups/167439306092447/posts/1154428880726813/?comment_id=1154447994058235&__cft__[0]=AZjVnzSX_wm-i3C6HNCTi8zNha4bfIPsXWSiSKzIvsjX7pmbdXxXfTWjPraUc4F51doxWD31Ehdh9ZDzN55W24gAffnRryVtThz1Y66sJFdDjUnswwm2yRQ5Q44m1NMhZlb_x38f&__tn__=R]-R",
+      "original": "Bei mir schaut da so aus kann kein Shelly aktivieren bzw neu einbinden [André Geitner] Paul Müller der ist doch lt. Anzeige noch eingebunden, oder warum erscheint er auf dem Screenshot? [Paul Müller] Warum ist die Verbindung dann aufgehoben? Da würde ich meinen hier fehlt ihm was. Wenn ich auf das rechts oben Symbol klicke schauts dann so aus. [Andreas Hofer] Paul Müller ja, bei mir nun leider auch... Kann weder entf…",
+      "summary_zh": "评论线程中多位用户（Paul Müller、Andreas Hofer、Beat Willi 等）反映 Shelly 在 Zendure App 中既无法解绑也无法新增、状态离线、SN 缺失，重绑与重新授权均失败；同时 Shelly 在 Shelly App 中显示离线且云连接异常。属于智能电表/Shelly 数据不响应与设备离线/连接不稳定的产品使用技术问题，涉及多名用户但无安全隐患，按一般需技术团队跟进处理。",
+      "products": []
+    },
+    {
+      "id": "3091910",
+      "language": "德语",
+      "severity": "S2",
+      "sentiment": "neutral",
+      "likes": 39,
+      "date": "2026-12-25",
+      "url": "https://www.facebook.com/groups/167439306092447/posts/1154428880726813/?comment_id=1156421047194263&__cft__[0]=AZjVnzSX_wm-i3C6HNCTi8zNha4bfIPsXWSiSKzIvsjX7pmbdXxXfTWjPraUc4F51doxWD31Ehdh9ZDzN55W24gAffnRryVtThz1Y66sJFdDjUnswwm2yRQ5Q44m1NMhZlb_x38f&__tn__=R]-R",
+      "original": "Hallo zusammen, habe das Passwort geändert. Shelly 3pro gelöscht und dann wieder in Zendure eingebunden. Shelly erscheint in der Übersicht und ist online... Aber leider wird der Verbrauch in W nicht im der Zendure App angezeigt. Gibt es dafür eine Lösung? Vielen Dank und Grüße",
+      "summary_zh": "用户反馈重新绑定 Shelly 3pro 后设备在线但不传输 W 能耗数据，属于计量设备数据异常/不响应的集成使用问题，影响正常体验，需技术团队跟进，判为 S2；原文为德语，回复用 de。",
+      "products": []
+    },
+    {
+      "id": "3091911",
+      "language": "德语",
+      "severity": "S4",
+      "sentiment": "neutral",
+      "likes": 39,
+      "date": "2026-12-25",
+      "url": "https://www.facebook.com/groups/167439306092447/posts/1154428880726813/?comment_id=1156422400527461&__cft__[0]=AZjVnzSX_wm-i3C6HNCTi8zNha4bfIPsXWSiSKzIvsjX7pmbdXxXfTWjPraUc4F51doxWD31Ehdh9ZDzN55W24gAffnRryVtThz1Y66sJFdDjUnswwm2yRQ5Q44m1NMhZlb_x38f&__tn__=R]-R",
+      "original": "Hier die Anzeige der Zendure App [Diaboli Deo] Rűdiger Nickel Einmal ins HEMS gehen. Dort Optionen Dann Geräteeinstellungen. Dort den Shelly als Stromzähler löschen, so er überhaupt noch da ist. Danach den den Shelly dort erneut hinzufügen. Dann sollte es wieder funktioniert. [Rűdiger Nickel] Hallo zusammen, bin am verzweifeln... Habe schon alles probiert.. Shelly raus, wieder rein, zendure 800 pro rein raus, neu mit…",
+      "summary_zh": "评论为德语，内容是社区用户在 Zendure App/HEMS 中删除并重新添加 Shelly 电表以修复计量设备失效的互助操作指引，属于智能电表数据/集成异常的使用排查。无安全或质量问题，属于已解决经验分享与用户互助，判定 S4。",
+      "products": [
+        "HEMS 2.0"
+      ]
+    },
+    {
+      "id": "3093906",
+      "language": "德语",
+      "severity": "S2",
+      "sentiment": "negative",
+      "likes": 39,
+      "date": "2026-12-25",
+      "url": "https://www.facebook.com/groups/167439306092447/posts/1154428880726813/?comment_id=1156476613855373&__cft__[0]=AZjVnzSX_wm-i3C6HNCTi8zNha4bfIPsXWSiSKzIvsjX7pmbdXxXfTWjPraUc4F51doxWD31Ehdh9ZDzN55W24gAffnRryVtThz1Y66sJFdDjUnswwm2yRQ5Q44m1NMhZlb_x38f&__tn__=R]-R",
+      "original": "Hallo Diaboli Deo, hatte ich alles schon mehrfach gemacht... Ich denke das der Zendure 800pro sich, trotz Einbindung nicht mehr bewegt. Ich versuche ihn mal auszuschalten und dann wieder ein.... Mal schauen",
+      "summary_zh": "用户在德语评论中说明已多次尝试，但 SolarFlow 800 Pro 尽管完成集成仍不动作，准备断电重启观察。该问题为集成/连接后的设备不响应类技术问题，非硬件烧毁或安全问题，影响正常体验需技术团队跟进，定级 S2。",
+      "products": [
+        "SolarFlow 800 Pro"
+      ]
+    },
+    {
+      "id": "3110992",
+      "language": "德语",
+      "severity": "S2",
+      "sentiment": "negative",
+      "likes": 39,
+      "date": "2026-12-25",
+      "url": "https://www.facebook.com/groups/167439306092447/posts/1154428880726813/?comment_id=1157542480415453&__cft__[0]=AZjVnzSX_wm-i3C6HNCTi8zNha4bfIPsXWSiSKzIvsjX7pmbdXxXfTWjPraUc4F51doxWD31Ehdh9ZDzN55W24gAffnRryVtThz1Y66sJFdDjUnswwm2yRQ5Q44m1NMhZlb_x38f&__tn__=R]-R",
+      "original": "Hallo zusammen, bin am verzweifeln... Habe schon alles probiert.. Shelly raus, wieder rein, zendure 800 pro rein raus, neu mit WLAN verbunden etc....Leider kein Erfolg... siehe Screenshot... Hat jemand von euch eine ähnliche Situation und kann mir helfen das System wieder zum Laufen zu bringen... Bisher keine Probleme gehabt... Vielen Dank und Grüße [Diaboli Deo] Rűdiger Nickel Zeigt der Chili nur im HEMS nichts an o…",
+      "summary_zh": "用户描述 Shelly 计量设备与 SolarFlow 800 Pro 在 HEMS 中无法恢复显示的排障过程，属于使用/技术问题，未表现出批量故障或安全风险，按指南定为 S2，需技术团队跟进。回复应以德语给出谨慎的工单引导，避免在缺乏固件与配置细节时盲目诊断。",
+      "products": [
+        "SolarFlow 800 Pro",
+        "HEMS 2.0"
+      ]
+    },
+    {
+      "id": "3137009",
+      "language": "德语",
+      "severity": "S2",
+      "sentiment": "negative",
+      "likes": 39,
+      "date": "2026-12-29",
+      "url": "https://www.facebook.com/groups/167439306092447/posts/1154428880726813/?comment_id=1158556000314101&__cft__[0]=AZjVnzSX_wm-i3C6HNCTi8zNha4bfIPsXWSiSKzIvsjX7pmbdXxXfTWjPraUc4F51doxWD31Ehdh9ZDzN55W24gAffnRryVtThz1Y66sJFdDjUnswwm2yRQ5Q44m1NMhZlb_x38f&__tn__=R]-R",
+      "original": "Hallo, Passwort in der Shelly App hatte ich schon geändert. Auch die Shelly aus Zendure rausgenommen und wieder eingebunden. Shelly mehrfach neu gestartet... Das System reagiert einfach nicht mehr, außer das sich die Akkus durch den Netzstrom immer wieder aufladen? Grüße Rüdiger [Diaboli Deo] Rűdiger Nickel \"Zeigt der Shelly nur im HEMS nichts an oder auch wenn du das Einzelgerät aufrufst?\"",
+      "summary_zh": "用户描述 Shelly 与 Zendure 集成失效的排障过程（改密码、解绑重绑、多次重启），系统无响应且电池持续从市电充电，涉及智能电表数据不响应与充放电逻辑异常，属产品使用/技术问题，需技术团队跟进，定为 S2。",
+      "products": []
+    },
+    {
+      "id": "3153325",
+      "language": "德语",
+      "severity": "S3",
+      "sentiment": "positive",
+      "likes": 25,
+      "date": "2026-12-30",
+      "url": "https://community.zendure.com/d/35931",
+      "original": "Erfahrungsbericht Smartmeter 3CT Hallo zusammen, nach einigen Monaten im laufenden Betrieb möchte ich hier kurz ein positives Zwischenfazit zum 3CT teilen gerade weil in Foren naturgemäß oft nur dann geschrieben wird, wenn etwas hakt. Bei mir läuft",
+      "summary_zh": "用户标题为“Smartmeter 3CT 体验报告”，说明运行数月后想分享正面阶段性总结，属于长期使用后的主动好评，匹配正向产品或品牌评价。内容无投诉、无安全问题，风险低，可按普通好评互动处理。",
+      "products": [
+        "Zendure Smart Meter 3CT"
+      ]
+    },
+    {
+      "id": "3061630",
+      "language": "德语",
+      "severity": "S4",
+      "sentiment": "positive",
+      "likes": 23,
+      "date": "2026-12-26",
+      "url": "https://community.zendure.com/d/35743",
+      "original": "Noël 2026, merci Zendure Prenez soin de vous la team Zendure ☀️🔋🚗 <img src=\"https://luntan-s3.s3.ap-east-1.amazonaws.com/luntan-s3/2026-12-25/17982",
+      "summary_zh": "用户以节日问候形式表达对Zendure团队的感谢与认可，语气温和积极，无技术问题、投诉或风险内容，也未涉及具体产品型号；属纯正向品牌互动，S4，无需人工处理。",
+      "products": []
+    },
+    {
+      "id": "3153326",
+      "language": "德语",
+      "severity": "S4",
+      "sentiment": "positive",
+      "likes": 22,
+      "date": "2026-12-30",
+      "url": "https://community.zendure.com/d/35930",
+      "original": "PV und Energiedaten über TV-Screen visualisieren Hallo, ich weiß nicht ob die Visualisierung über ein TV-Modul hier schon einmal vorgestellt wurde, möchte dennoch kurz berichten und meine Erfahrung teilen :-) Ich habe letztens eine ungenutzte ältere WLAN TV-Box im Schrank gefunden, die ic",
+      "summary_zh": "用户出于兴趣分享用旧WLAN电视盒子在电视上展示光伏与能源数据的个人经验，语气友好，属于使用成果/经验分享类正向内容，未提出问题、投诉或改进建议，也未提及具体产品型号。风险极低，可正常互动，无需人工处理。",
+      "products": []
+    },
+    {
+      "id": "3069844",
+      "language": "法语",
+      "severity": "S2",
+      "sentiment": "neutral",
+      "likes": 21,
+      "date": "2026-12-26",
+      "url": "https://community.zendure.com/d/35750",
+      "original": "Comptage de la puissance importee Bonjour j’ai constate qu’il y avait une difference d’environ 10% entre le comptage journalier de l’importation sur l’appli EDF et Zendure. Comment y remedier ? Merci",
+      "summary_zh": "用户反映EDF应用与Zendure系统统计的每日进口电量相差约10%，寻求解决办法，属于计量准确性方面的使用/技术问题，需要技术团队核查，定为S2。消息中未明确提及任何Zendure具体型号，故不提取产品。",
+      "products": []
+    },
+    {
+      "id": "3077483",
+      "language": "法语",
+      "severity": "S2",
+      "sentiment": "negative",
+      "likes": 21,
+      "date": "2026-12-26",
+      "url": "https://community.zendure.com/d/35764",
+      "original": "Débit des panneaux sur le réseau Bonjour, J'ai un hyper 2000 et un solarflow 800 plus sur une phase. Je ne comprends pas pourquoi, les 2 appareils génèrent de la puissance sur le réseau quand le foyer débite peu!!! Avant, je n'avais que l'hyper 2000, et tout fonctionnait parfaitement",
+      "summary_zh": "用户反馈同一相线上同时接入 Hyper 2000 与 SolarFlow 800 Plus 后，在家庭负载很低时仍出现无故向电网馈电的现象，而单机使用 Hyper 2000 时正常，属于并机后充放电/馈电控制逻辑异常的技术问题，需要技术团队结合固件与配置排查；无安全隐患或硬件损坏迹象，判定为 S2。",
+      "products": [
+        "SolarFlow Hyper 2000",
+        "SolarFlow 800 Plus"
+      ]
+    },
+    {
+      "id": "3080700",
+      "language": "德语",
+      "severity": "S4",
+      "sentiment": "positive",
+      "likes": 21,
+      "date": "2026-12-27",
+      "url": "https://community.zendure.com/d/35779",
+      "original": "PV-Monitor: neue App 3.24 und Firmware 2026-12-26 Hallo zusammen, seit 3.19 ist wieder einiges dazugekommen, vieles davon nach euren Wünschen. PV-Monitor und App • Tipp auf den Solarkreis zeigt jeden Solareingang einzeln, auch bei mehreren Speichern (Patrizia) • Gespeicherte kWh und Restzeit stehen",
+      "summary_zh": "用户（Eugen）发布 PV-Monitor 应用 3.24 与固件 2026-12-26 更新公告，列举逐路显示太阳能输入、显示已存储 kWh 与剩余时间等新功能，并说明这些改进多来自社区需求，整体为正面品牌/社区认可。无购买咨询、故障报修或投诉，也无安全隐患，属低风险正向内容，评为 S4。原文为德语且未提及具体 Zendure 型号，故 reply_language 为 de、involved_products 为空。",
+      "products": []
+    },
+    {
+      "id": "3153327",
+      "language": "法语",
+      "severity": "S2",
+      "sentiment": "negative",
+      "likes": 21,
+      "date": "2026-12-30",
+      "url": "https://community.zendure.com/d/35932",
+      "original": "Calibration forcée depuis plusieurs semaines !! Un mois de décembre de perdue 😞 avec un tempo Enedis qui se régal bleu blanc rouge et une impuissance totale face à Zendure…. <img src=\"https://luntan-s3.s3.ap-east-1.amazonaws.com/luntan-s3/2026-12-29/1798574436513.png\" alt=\"Image descriptio",
+      "summary_zh": "用户用法语反映设备连续数周强制校准，导致整个十二月无法配合 Enedis Tempo 电价策略，损失收益并表达对 Zendure 的失望，属于实际使用体验引发的产品功能与品牌不满。情绪较明显但未提及已联系客服或提交工单，无扩散或安全风险，评为 S2。",
+      "products": []
+    },
+    {
+      "id": "3180293",
+      "language": "法语",
+      "severity": "S4",
+      "sentiment": "positive",
+      "likes": 21,
+      "date": "2026-12-30",
+      "url": "https://community.zendure.com/d/35954",
+      "original": "Petit goodies zendure reçu Je viens de recevoir à l'instant les petit goodies zendure il sont sympa et la caisse est bien faite même si je la voyais plus grosse mais elle est super sympa et le tournevis de précision est bien rien à redire. <img src=\"https://luntan-s3.s",
+      "summary_zh": "用户用法语分享收到Zendure周边的正面体验并附图片，属于典型好评晒单，无任何负面或需跟进的问题，故为S4。消息未提及具体产品型号，因此不提取产品。",
+      "products": []
+    },
+    {
+      "id": "3054345",
+      "language": "英语",
+      "severity": "S4",
+      "sentiment": "positive",
+      "likes": 20,
+      "date": "2026-12-25",
+      "url": "https://community.zendure.com/d/35725",
+      "original": "Shelly Shelly geht wieder wollte es nur mal schreiben 😀",
+      "summary_zh": "原文“Shelly geht wieder, wollte es nur mal schreiben 😀”意为 Shelly 恢复可用，用户仅想分享这一正面体验，属普通好评/使用成果分享，无负面议题与风险，故为 S4。消息仅提及品牌名 Shelly 而未指明具体型号，因此不输出产品型号。",
+      "products": []
+    },
+    {
+      "id": "3055821",
+      "language": "法语",
+      "severity": "S4",
+      "sentiment": "positive",
+      "likes": 20,
+      "date": "2026-12-25",
+      "url": "https://community.zendure.com/d/35733",
+      "original": "Remettre le Shelly Voilà Pour info suite au problème avec le service Shelly Pour moi la solution a était De vider le cache des applications Après redémarrage de celle-ci J’ai pue remettre le Shelly Voilà <img src=\"https://luntan-s3.s3.ap-east-1.amazonaws.",
+      "summary_zh": "用户用法语描述遇到 Shelly 服务异常，通过清除 App 缓存并重启应用后成功恢复接入，属于已解决的技术排查经验分享（S4），无售后诉求或风险，适合公开致谢并鼓励继续分享。",
+      "products": []
+    },
+    {
+      "id": "3073879",
+      "language": "英语",
+      "severity": "S3",
+      "sentiment": "neutral",
+      "likes": 20,
+      "date": "2026-12-26",
+      "url": "https://community.zendure.com/d/35762",
+      "original": "Solarflow 2400AC avec AB3000X <a href=\"https://fr.aliexpress.com/item/1005012691885329.html?gps-id=appPushSupportRecommend&_t=gps-id%3AappPushSupportRecommend%2Cscm-url%3A1007.67346.491749.0%2Cpvid%3A424778ee-23a6-464a-98cc-a56e02476910%2Ctpp_buckets%3A668%232846%238112%231997&",
+      "summary_zh": "帖子仅含产品组合“SolarFlow 2400AC avec AB3000X”和一个第三方（速卖通）链接，无价格争议或情绪化表达，属常规购买前咨询，需确认搭配兼容性与购买渠道，故定为 S3。相关产品按原文精确匹配为 SolarFlow 2400 AC 与 AB3000X。",
+      "products": [
+        "SolarFlow 2400 AC",
+        "AB3000X"
+      ]
+    },
+    {
+      "id": "3079636",
+      "language": "法语",
+      "severity": "S3",
+      "sentiment": "neutral",
+      "likes": 20,
+      "date": "2026-12-27",
+      "url": "https://community.zendure.com/d/35776",
+      "original": "Interdire la décharge sur une plage horaire Bonjour Je viens d’installer une batterie zendure 4000 ac et un compteur 1ct . Je suis en autoconsommation. J’aimerais interdire la décharge sur une plage horaire de nuit pour éviter de décharger la batterie en heure creuse. Je n’ai pas trouvé de solu",
+      "summary_zh": "用户用法语描述安装后的配置诉求：想在夜间某个时段禁止电池放电（避免谷时放电），属已购用户的设置/功能路径咨询，非硬件故障或质量投诉，情绪中性，判 S3。产品方面明确提到“zendure 4000 ac”，对应目录中的 SolarFlow 4000 Mix AC+；“1CT 电表”与目录中的 Smart Meter 3CT 不一致，未确证故不列入。",
+      "products": []
+    },
+    {
+      "id": "3153328",
+      "language": "法语",
+      "severity": "S2",
+      "sentiment": "neutral",
+      "likes": 20,
+      "date": "2026-12-30",
+      "url": "https://community.zendure.com/d/35929",
+      "original": "Donnes IL1 de mon 3CTS Bonjour, Je viens de positionner ma pince sur le câble correspondant pour la ligne que je veux suivre sur l’application en Homeusage. Je vois bien le courant en ampère 6,2 mais aucune conversion en puissance . Est ce normal ? <img src=\"https:",
+      "summary_zh": "用户用法语说明 Smart Meter 3CT 的 IL1 相位仅显示电流（6,2 A）而无功率换算，属于智能电表读数/数据异常类使用技术问题；非安全或批量故障，需技术团队跟进，定级 S2，用法语谨慎回复并引导提交工单。",
+      "products": []
+    }
+  ]
+}

@@ -1,0 +1,898 @@
+{
+  "week_id": "2026-12-25_2026-12-31",
+  "range_start": "2026-12-25",
+  "range_end": "2026-12-31",
+  "generated_at": "2026-12-31T15:49:48+08:00",
+  "total": 789,
+  "other": 54,
+  "brands": [
+    {
+      "brand": "zendure",
+      "name": "Zendure",
+      "cls": "z",
+      "count": 500,
+      "forum": 458,
+      "facebook": 42,
+      "share": 63.4,
+      "stance": "整体偏负面",
+      "tone": "neg",
+      "overview": "整体偏负面。本周计入 500 条（论坛 458、Facebook 42）。讨论较多的是Shelly / 电表接入、固件更新与待机功耗、售后与客服。50 Personen haben am 27. und 28. Dezember 2026 geantwortet: 32 nutzen die Suite, 18 noch n…；soo...ZEN ONE – Regler, Dashboard & Konfigurator für Zendure (ohne Home-Assistant-Zwang)ba…；Bonjour Ayant un tarif d électricité à 3 niveaux de prix, mon solarflow 2400 pro ne démarr…",
+      "topics": [
+        {
+          "label": "Shelly / 电表接入",
+          "count": 119,
+          "share": 23.8,
+          "detail": "50 Personen haben am 27. und 28. Dezember 2026 geantwortet: 32 nutzen die Suite, 18 noch n…；soo...ZEN ONE – Regler, Dashboard & Konfigurator für Zendure (ohne Home-Assistant-Zwang)ba…；Bonjour Ayant un tarif d électricité à 3 niveaux de prix, mon solarflow 2400 pro ne démarr…",
+          "quote": {
+            "author": "REDFISH",
+            "text": "Vjenne-ICT schreef op vrijdag 25 december 2026 @ 13:07 : Mijn vragen aan jullie Capaciteit & dimensionering: Is 8,16 kWh in combinatie met mijn 4.620 Wp opstelling een logische verhouding, of zouden jullie in mijn situatie een andere capaciteit adviseren? Capaciteit hangt af van…",
+            "url": "https://gathering.tweakers.net/forum/list_message/86874258#86874258",
+            "source": "tweakers",
+            "when": "2026-12-26 15:15",
+            "tone": "neutral",
+            "site": "tw-zendure"
+          },
+          "links": [
+            "https://community.zendure.com/d/35857",
+            "https://community.zendure.com/d/35880",
+            "https://community.zendure.com/d/35976"
+          ]
+        },
+        {
+          "label": "固件更新与待机功耗",
+          "count": 66,
+          "share": 13.2,
+          "detail": "Bonjour à tous, Depuis la dernière mise à jour du firmware BMS de la Zendure SolarFlow 240…；Liebe Zendure Community,2026 neigt sich dem Ende zu. Vielen Dank, dass ihr im vergangenen …；Bonjour Ayant un tarif d électricité à 3 niveaux de prix, mon solarflow 2400 pro ne démarr…",
+          "quote": {
+            "author": "basecubedev",
+            "text": "🇩🇪 Deutsch Moin zusammen, seit 0.11.4 hat sich einiges getan, deshalb hier mal alles von 0.11.5 bis 0.11.12 auf einen Blick. 🔌 Neue Geräte Das EMS kann jetzt deutlich mehr Wechselrichter anzeigen: SolarEdge, Fronius, KOSTAL, SMA, Huawei, Sungrow und Victron, außerdem alles, was a…",
+            "url": "https://community.zendure.com/d/25753",
+            "source": "zendure-forum",
+            "when": "2026-12-26 21:40",
+            "tone": "neutral",
+            "site": "zendure-forum"
+          },
+          "links": [
+            "https://community.zendure.com/d/35981",
+            "https://community.zendure.com/d/35940",
+            "https://community.zendure.com/d/35976"
+          ]
+        },
+        {
+          "label": "售后与客服",
+          "count": 52,
+          "share": 10.4,
+          "detail": "Bonsoir, Est normal que depuis quelque jour, ça me dit que j’ai des mises à jour à faire e…；Bonjour, mon shelly affiche zéro retour et zendure lui annonce 900 de surplus et charge qu…；Chère communauté Zendure,Alors que 2026 touche à sa fin, merci d'avoir partagé tout au lon…",
+          "quote": {
+            "author": "REDFISH",
+            "text": "Vjenne-ICT schreef op vrijdag 25 december 2026 @ 13:07 : Mijn vragen aan jullie Capaciteit & dimensionering: Is 8,16 kWh in combinatie met mijn 4.620 Wp opstelling een logische verhouding, of zouden jullie in mijn situatie een andere capaciteit adviseren? Capaciteit hangt af van…",
+            "url": "https://gathering.tweakers.net/forum/list_message/86874258#86874258",
+            "source": "tweakers",
+            "when": "2026-12-26 15:15",
+            "tone": "neutral",
+            "site": "tw-zendure"
+          },
+          "links": [
+            "https://community.zendure.com/d/35973",
+            "https://community.zendure.com/d/35907",
+            "https://community.zendure.com/d/35941"
+          ]
+        },
+        {
+          "label": "离线 / 本地模式与 App",
+          "count": 36,
+          "share": 7.2,
+          "detail": "seit gut einem monat verliert mein hub 2000 fast täglich die wifi verbindung, oder ist es …；Hallo, Ich habe ein Shelly Smart Plug Plus S, der nicht mehr geht. Dieser wird in der App …；Liebe Zendure Community,unsere Aktion „Fragt uns alles!“ zur Zendure App V7.3.0 ist letzte…",
+          "quote": {
+            "author": "Hlodwyk",
+            "text": "GJzon schreef op woensdag 30 december 2026 @ 18:00 : [...] Je kunt een verdeeldoos aansluiten op de off-grid poort. Op de verdeeldoos kun je dan SF 800+ gewoon via z'n stekker aansluiten. Ik heb er 2 dus beide kunnen. Ik heb een aantal zonnepanelen met IQ7+. Die sluit ik gewoon a…",
+            "url": "https://gathering.tweakers.net/forum/list_message/86901156#86901156",
+            "source": "tweakers",
+            "when": "2026-12-31 14:47",
+            "tone": "neutral",
+            "site": "tw-zendure"
+          },
+          "links": [
+            "https://community.zendure.com/d/35971",
+            "https://community.zendure.com/d/35949",
+            "https://community.zendure.com/d/35897"
+          ]
+        }
+      ],
+      "rest": 282,
+      "issues": [
+        {
+          "brand": "zendure",
+          "problem": "Shelly / 电表接入：50 Personen haben am 27. und 28. Dezember 2026 geantwortet: 32 nutzen die Suite, 18 noch n…；soo...ZEN ONE – Regler, Dashboard & Konfigurator für Zendure (ohne Home-Assistant-Zwang)ba…；Bonjour Ayant un tarif d électricité à 3 niveaux de prix, mon solarflow 2400 pro ne démarr…",
+          "reply": "Vjenne-ICT schreef op vrijdag 25 december 2026 @ 13:07 : Mijn vragen aan jullie Capaciteit & dimensionering: Is 8,16 kWh in combinatie met mijn 4.620 Wp opstelling een logische ver",
+          "url": "https://gathering.tweakers.net/forum/list_message/86874258#86874258",
+          "site": "tw-zendure"
+        },
+        {
+          "brand": "zendure",
+          "problem": "固件更新与待机功耗：Bonjour à tous, Depuis la dernière mise à jour du firmware BMS de la Zendure SolarFlow 240…；Liebe Zendure Community,2026 neigt sich dem Ende zu. Vielen Dank, dass ihr im vergangenen …；Bonjour Ayant un tarif d électricité à 3 niveaux de prix, mon solarflow 2400 pro ne démarr…",
+          "reply": "🇩🇪 Deutsch Moin zusammen, seit 0.11.4 hat sich einiges getan, deshalb hier mal alles von 0.11.5 bis 0.11.12 auf einen Blick. 🔌 Neue Geräte Das EMS kann jetzt deutlich mehr Wechselr",
+          "url": "https://community.zendure.com/d/25753",
+          "site": "zendure-forum"
+        },
+        {
+          "brand": "zendure",
+          "problem": "售后与客服：Bonsoir, Est normal que depuis quelque jour, ça me dit que j’ai des mises à jour à faire e…；Bonjour, mon shelly affiche zéro retour et zendure lui annonce 900 de surplus et charge qu…；Chère communauté Zendure,Alors que 2026 touche à sa fin, merci d'avoir partagé tout au lon…",
+          "reply": "Vjenne-ICT schreef op vrijdag 25 december 2026 @ 13:07 : Mijn vragen aan jullie Capaciteit & dimensionering: Is 8,16 kWh in combinatie met mijn 4.620 Wp opstelling een logische ver",
+          "url": "https://gathering.tweakers.net/forum/list_message/86874258#86874258",
+          "site": "tw-zendure"
+        },
+        {
+          "brand": "zendure",
+          "problem": "离线 / 本地模式与 App：seit gut einem monat verliert mein hub 2000 fast täglich die wifi verbindung, oder ist es …；Hallo, Ich habe ein Shelly Smart Plug Plus S, der nicht mehr geht. Dieser wird in der App …；Liebe Zendure Community,unsere Aktion „Fragt uns alles!“ zur Zendure App V7.3.0 ist letzte…",
+          "reply": "GJzon schreef op woensdag 30 december 2026 @ 18:00 : [...] Je kunt een verdeeldoos aansluiten op de off-grid poort. Op de verdeeldoos kun je dan SF 800+ gewoon via z'n stekker aans",
+          "url": "https://gathering.tweakers.net/forum/list_message/86901156#86901156",
+          "site": "tw-zendure"
+        }
+      ],
+      "trend_pos": "Liebe Zendure Community,2026 neigt sich dem Ende zu. Vielen Dank, dass ihr im ve；Hallo,leider versinkt meine Thema so langsam im Nirvana,desalb möchte ich nochma",
+      "trend_neg": "50 Personen haben am 27. und 28. Dezember 2026 geantwortet: 32 nutzen die Suite,；800pro 2 und seit 1monat dabei. In der zeit jetzt schon das 2.mal... wurde berei",
+      "focus": [
+        "Shelly / 电表接入：50 Personen haben am 27. und 28. Dezember 2026 geantwortet: 32 nutzen die Suite,",
+        "固件更新与待机功耗：Bonjour à tous, Depuis la dernière mise à jour du firmware BMS de la Zendure Sol",
+        "售后与客服：Bonsoir, Est normal que depuis quelque jour, ça me dit que j’ai des mises à jour",
+        "离线 / 本地模式与 App：seit gut einem monat verliert mein hub 2000 fast täglich die wifi verbindung, od"
+      ]
+    },
+    {
+      "brand": "anker",
+      "name": "Anker SOLIX",
+      "cls": "a",
+      "count": 99,
+      "forum": 99,
+      "facebook": 0,
+      "share": 12.5,
+      "stance": "整体偏正面",
+      "tone": "pos",
+      "overview": "整体偏正面。本周计入 99 条（论坛 99、Facebook 0）。讨论较多的是电表 / CT / P1、充放电计划与智能模式、固件与安全更新。Ragnar9999 schreef op vrijdag 25 december 2026 @ 07:37 : @ Alfa Novanta heeft gezegd dat A…；foto-ed schreef op vrijdag 25 december 2026 @ 11:13 : Ik twijfel heel erg om over te stapp…；Mijn AC Max hangt niet aan HA, wordt alleen bestuurd via de app. Ik zit op vast contract. …",
+      "topics": [
+        {
+          "label": "电表 / CT / P1",
+          "count": 35,
+          "share": 35.4,
+          "detail": "Ragnar9999 schreef op vrijdag 25 december 2026 @ 07:37 : @ Alfa Novanta heeft gezegd dat A…；foto-ed schreef op vrijdag 25 december 2026 @ 11:13 : Ik twijfel heel erg om over te stapp…；Mijn AC Max hangt niet aan HA, wordt alleen bestuurd via de app. Ik zit op vast contract. …",
+          "quote": {
+            "author": "Straffie",
+            "text": "RemyNouweland schreef op maandag 28 december 2026 @ 16:17 : Een half jaar met de Anker Solarbank Max AC: van thuisaccu naar een slim energiesysteem Ik zit lekker te lezen en had een LinkedIn post eruit geknalt en dacht ik ga mijn paar Tweaker vrienden ook eens updaten omdat ik éé…",
+            "url": "https://gathering.tweakers.net/forum/list_message/86899946#86899946",
+            "source": "tweakers",
+            "when": "2026-12-31 04:21",
+            "tone": "neutral",
+            "site": "tw-anker"
+          },
+          "links": [
+            "https://gathering.tweakers.net/forum/list_message/86872106#86872106",
+            "https://gathering.tweakers.net/forum/list_message/86872238#86872238",
+            "https://gathering.tweakers.net/forum/list_message/86880870#86880870"
+          ]
+        },
+        {
+          "label": "充放电计划与智能模式",
+          "count": 29,
+          "share": 29.3,
+          "detail": "Alfa Novanta schreef op woensdag 23 december 2026 @ 11:47 : [...] Feli. Komen er zonnepane…；foto-ed schreef op vrijdag 25 december 2026 @ 11:13 : Ik twijfel heel erg om over te stapp…；Knoflookpasta schreef op donderdag 17 december 2026 @ 08:51 : @MdK1704: Dat is een fraai r…",
+          "quote": {
+            "author": "Straffie",
+            "text": "RemyNouweland schreef op maandag 28 december 2026 @ 16:17 : Een half jaar met de Anker Solarbank Max AC: van thuisaccu naar een slim energiesysteem Ik zit lekker te lezen en had een LinkedIn post eruit geknalt en dacht ik ga mijn paar Tweaker vrienden ook eens updaten omdat ik éé…",
+            "url": "https://gathering.tweakers.net/forum/list_message/86899946#86899946",
+            "source": "tweakers",
+            "when": "2026-12-31 04:21",
+            "tone": "neutral",
+            "site": "tw-anker"
+          },
+          "links": [
+            "https://gathering.tweakers.net/forum/list_message/86872228#86872228",
+            "https://gathering.tweakers.net/forum/list_message/86872238#86872238",
+            "https://gathering.tweakers.net/forum/list_message/86873948#86873948"
+          ]
+        },
+        {
+          "label": "固件与安全更新",
+          "count": 11,
+          "share": 11.1,
+          "detail": "Hier weer een korte praktijkupdate van Week 5 (maandag 21 t/m zondag 27 december) met mijn…；Een half jaar met de Anker Solarbank Max AC: van thuisaccu naar een slim energiesysteem Ik…；Van de week mijn thuisbatterij uitgebreid van 3,5 kW / 21 kWh naar 7 kW / 28 kWh, verdeeld…",
+          "quote": {
+            "author": "Straffie",
+            "text": "RemyNouweland schreef op maandag 28 december 2026 @ 16:17 : Een half jaar met de Anker Solarbank Max AC: van thuisaccu naar een slim energiesysteem Ik zit lekker te lezen en had een LinkedIn post eruit geknalt en dacht ik ga mijn paar Tweaker vrienden ook eens updaten omdat ik éé…",
+            "url": "https://gathering.tweakers.net/forum/list_message/86899946#86899946",
+            "source": "tweakers",
+            "when": "2026-12-31 04:21",
+            "tone": "neutral",
+            "site": "tw-anker"
+          },
+          "links": [
+            "https://gathering.tweakers.net/forum/list_message/86882198#86882198",
+            "https://gathering.tweakers.net/forum/list_message/86885898#86885898",
+            "https://gathering.tweakers.net/forum/list_message/86887806#86887806"
+          ]
+        },
+        {
+          "label": "Home Assistant 与本地集成",
+          "count": 9,
+          "share": 9.1,
+          "detail": "Mijn AC Max hangt niet aan HA, wordt alleen bestuurd via de app. Ik zit op vast contract. …；Ik heb claude 3 dagen aan data laten doorrekenen, voor diegene die het interessant vinden,…；Geert h schreef op maandag 28 december 2026 @ 10:12 : Ik heb claude 3 dagen aan data laten…",
+          "quote": {
+            "author": "Straffie",
+            "text": "RemyNouweland schreef op maandag 28 december 2026 @ 16:17 : Een half jaar met de Anker Solarbank Max AC: van thuisaccu naar een slim energiesysteem Ik zit lekker te lezen en had een LinkedIn post eruit geknalt en dacht ik ga mijn paar Tweaker vrienden ook eens updaten omdat ik éé…",
+            "url": "https://gathering.tweakers.net/forum/list_message/86899946#86899946",
+            "source": "tweakers",
+            "when": "2026-12-31 04:21",
+            "tone": "neutral",
+            "site": "tw-anker"
+          },
+          "links": [
+            "https://gathering.tweakers.net/forum/list_message/86880870#86880870",
+            "https://gathering.tweakers.net/forum/list_message/86883494#86883494",
+            "https://gathering.tweakers.net/forum/list_message/86885304#86885304"
+          ]
+        }
+      ],
+      "rest": 49,
+      "issues": [
+        {
+          "brand": "anker",
+          "problem": "电表 / CT / P1：Ragnar9999 schreef op vrijdag 25 december 2026 @ 07:37 : @ Alfa Novanta heeft gezegd dat A…；foto-ed schreef op vrijdag 25 december 2026 @ 11:13 : Ik twijfel heel erg om over te stapp…；Mijn AC Max hangt niet aan HA, wordt alleen bestuurd via de app. Ik zit op vast contract. …",
+          "reply": "RemyNouweland schreef op maandag 28 december 2026 @ 16:17 : Een half jaar met de Anker Solarbank Max AC: van thuisaccu naar een slim energiesysteem Ik zit lekker te lezen en had ee",
+          "url": "https://gathering.tweakers.net/forum/list_message/86899946#86899946",
+          "site": "tw-anker"
+        },
+        {
+          "brand": "anker",
+          "problem": "充放电计划与智能模式：Alfa Novanta schreef op woensdag 23 december 2026 @ 11:47 : [...] Feli. Komen er zonnepane…；foto-ed schreef op vrijdag 25 december 2026 @ 11:13 : Ik twijfel heel erg om over te stapp…；Knoflookpasta schreef op donderdag 17 december 2026 @ 08:51 : @MdK1704: Dat is een fraai r…",
+          "reply": "RemyNouweland schreef op maandag 28 december 2026 @ 16:17 : Een half jaar met de Anker Solarbank Max AC: van thuisaccu naar een slim energiesysteem Ik zit lekker te lezen en had ee",
+          "url": "https://gathering.tweakers.net/forum/list_message/86899946#86899946",
+          "site": "tw-anker"
+        },
+        {
+          "brand": "anker",
+          "problem": "固件与安全更新：Hier weer een korte praktijkupdate van Week 5 (maandag 21 t/m zondag 27 december) met mijn…；Een half jaar met de Anker Solarbank Max AC: van thuisaccu naar een slim energiesysteem Ik…；Van de week mijn thuisbatterij uitgebreid van 3,5 kW / 21 kWh naar 7 kW / 28 kWh, verdeeld…",
+          "reply": "RemyNouweland schreef op maandag 28 december 2026 @ 16:17 : Een half jaar met de Anker Solarbank Max AC: van thuisaccu naar een slim energiesysteem Ik zit lekker te lezen en had ee",
+          "url": "https://gathering.tweakers.net/forum/list_message/86899946#86899946",
+          "site": "tw-anker"
+        },
+        {
+          "brand": "anker",
+          "problem": "Home Assistant 与本地集成：Mijn AC Max hangt niet aan HA, wordt alleen bestuurd via de app. Ik zit op vast contract. …；Ik heb claude 3 dagen aan data laten doorrekenen, voor diegene die het interessant vinden,…；Geert h schreef op maandag 28 december 2026 @ 10:12 : Ik heb claude 3 dagen aan data laten…",
+          "reply": "RemyNouweland schreef op maandag 28 december 2026 @ 16:17 : Een half jaar met de Anker Solarbank Max AC: van thuisaccu naar een slim energiesysteem Ik zit lekker te lezen en had ee",
+          "url": "https://gathering.tweakers.net/forum/list_message/86899946#86899946",
+          "site": "tw-anker"
+        }
+      ],
+      "trend_pos": "Homer-Simpson schreef op woensdag 23 december 2026 @ 20:51 : @ Taro Hoe zinvol i；Inmiddels ook de anker aangesloten op een werkschakelaar ipv een regulier stopco",
+      "trend_neg": "thuisaccuhulp schreef op dinsdag 22 december 2026 @ 11:53 : @Dracula De handleid；Taro schreef op maandag 28 december 2026 @ 20:24 : Heel eerlijk: Die basisset is",
+      "focus": [
+        "电表 / CT / P1：Ragnar9999 schreef op vrijdag 25 december 2026 @ 07:37 : @ Alfa Novanta heeft ge",
+        "充放电计划与智能模式：Alfa Novanta schreef op woensdag 23 december 2026 @ 11:47 : [...] Feli. Komen er",
+        "固件与安全更新：Hier weer een korte praktijkupdate van Week 5 (maandag 21 t/m zondag 27 december",
+        "Home Assistant 与本地集成：Mijn AC Max hangt niet aan HA, wordt alleen bestuurd via de app. Ik zit op vast "
+      ]
+    },
+    {
+      "brand": "ecoflow",
+      "name": "EcoFlow",
+      "cls": "e",
+      "count": 43,
+      "forum": 43,
+      "facebook": 0,
+      "share": 5.4,
+      "stance": "整体偏负面",
+      "tone": "neg",
+      "overview": "整体偏负面。本周计入 43 条（论坛 43、Facebook 0）。讨论较多的是电表掉线与通信、蓝牙 / WiFi / App 连接。was passiert bei der Reaktivierung eines Zählers?；schau mal hier: was passiert bei der Reaktivierung eines Zählers?；was passiert bei der Reaktivierung eines Zählers?",
+      "topics": [
+        {
+          "label": "电表掉线与通信",
+          "count": 10,
+          "share": 23.3,
+          "detail": "was passiert bei der Reaktivierung eines Zählers?；schau mal hier: was passiert bei der Reaktivierung eines Zählers?；was passiert bei der Reaktivierung eines Zählers?",
+          "quote": {
+            "author": "",
+            "text": "Verzinnte Ader statt Aderendhülse. Bei einer zusammenlegung verdoppelt sich auch die Last die über jede Ader geht. Was vorher über 2 Zähler lief, muss jetzt über 1 Zählerplatz. Guck mal ob du über nen Balkonkraftwerk über 0% nen neuen Zählerschrank bekommst. Beim Auto gibt es jed…",
+            "url": "https://www.photovoltaikforum.com/thread/267008-was-passiert-bei-der-reaktivierung-eines-z%C3%A4hlers/?postID=4972415#post4972415",
+            "source": "pvforum",
+            "when": "2026-12-31 14:48",
+            "tone": "neutral",
+            "site": "pv-vendor"
+          },
+          "links": [
+            "https://www.photovoltaikforum.com/thread/267008-was-passiert-bei-der-reaktivierung-eines-z%C3%A4hlers/?postID=4972227#post4972227",
+            "https://www.photovoltaikforum.com/thread/267008-was-passiert-bei-der-reaktivierung-eines-z%C3%A4hlers/?postID=4972249#post4972249",
+            "https://www.photovoltaikforum.com/thread/267008-was-passiert-bei-der-reaktivierung-eines-z%C3%A4hlers/?postID=4972293#post4972293"
+          ]
+        },
+        {
+          "label": "蓝牙 / WiFi / App 连接",
+          "count": 1,
+          "share": 2.3,
+          "detail": "Ein 2000W Wechselrichter ist kein Balkonkraftwerk. 8mm² scheitert bereits daran, dass es d…",
+          "quote": {
+            "author": "",
+            "text": "Ein 2000W Wechselrichter ist kein Balkonkraftwerk. 8mm² scheitert bereits daran, dass es das nicht gibt. Bei 6mm² verlierst du kaum über 2 V bei 8,7 A. Das sind Peanuts. Bei 4mm² sind es knapp über 3 V. Selbst bei 2,5 mm² mit 5 V Spannungsfall reden wir nur über 44 Watt Verlust,…",
+            "url": "https://www.photovoltaikforum.com/thread/267012-frage-zur-ac-verkabelung-eines-deye-sun-m200g4-eu-q0-bei-ca-40-m-leitungsl%C3%A4nge/?postID=4972389#post4972389",
+            "source": "pvforum",
+            "when": "2026-12-31 14:00",
+            "tone": "negative",
+            "site": "pv-vendor"
+          },
+          "links": [
+            "https://www.photovoltaikforum.com/thread/267012-frage-zur-ac-verkabelung-eines-deye-sun-m200g4-eu-q0-bei-ca-40-m-leitungsl%C3%A4nge/?postID=4972389#post4972389"
+          ]
+        }
+      ],
+      "rest": 32,
+      "issues": [
+        {
+          "brand": "ecoflow",
+          "problem": "电表掉线与通信：was passiert bei der Reaktivierung eines Zählers?；schau mal hier: was passiert bei der Reaktivierung eines Zählers?；was passiert bei der Reaktivierung eines Zählers?",
+          "reply": "Verzinnte Ader statt Aderendhülse. Bei einer zusammenlegung verdoppelt sich auch die Last die über jede Ader geht. Was vorher über 2 Zähler lief, muss jetzt über 1 Zählerplatz. Guc",
+          "url": "https://www.photovoltaikforum.com/thread/267008-was-passiert-bei-der-reaktivierung-eines-z%C3%A4hlers/?postID=4972415#post4972415",
+          "site": "pv-vendor"
+        },
+        {
+          "brand": "ecoflow",
+          "problem": "蓝牙 / WiFi / App 连接：Ein 2000W Wechselrichter ist kein Balkonkraftwerk. 8mm² scheitert bereits daran, dass es d…",
+          "reply": "Ein 2000W Wechselrichter ist kein Balkonkraftwerk. 8mm² scheitert bereits daran, dass es das nicht gibt. Bei 6mm² verlierst du kaum über 2 V bei 8,7 A. Das sind Peanuts. Bei 4mm² s",
+          "url": "https://www.photovoltaikforum.com/thread/267012-frage-zur-ac-verkabelung-eines-deye-sun-m200g4-eu-q0-bei-ca-40-m-leitungsl%C3%A4nge/?postID=4972389#post4972389",
+          "site": "pv-vendor"
+        }
+      ],
+      "trend_pos": "窗口内正面反馈不多。",
+      "trend_neg": "6 mm^2. reichen wirklich nicht? 1% Verlust auf 40 m sollten eigentlich tolerabel；Ein 2000W Wechselrichter ist kein Balkonkraftwerk. 8mm² scheitert bereits daran,",
+      "focus": [
+        "电表掉线与通信：was passiert bei der Reaktivierung eines Zählers?；schau mal hier: was passiert b",
+        "蓝牙 / WiFi / App 连接：Ein 2000W Wechselrichter ist kein Balkonkraftwerk. 8mm² scheitert bereits daran,"
+      ]
+    },
+    {
+      "brand": "marstek",
+      "name": "Marstek",
+      "cls": "m",
+      "count": 93,
+      "forum": 93,
+      "facebook": 0,
+      "share": 11.8,
+      "stance": "整体偏负面",
+      "tone": "neg",
+      "overview": "整体偏负面。本周计入 93 条（论坛 93、Facebook 0）。讨论较多的是KI / 充放电策略、固件与配对。für papaschlompf (DC-Eingang vs. AC-Ausgang) Da hast du mich falsch verstanden – mir geht …；für papaschlompf (DC-Eingang vs. AC-Ausgang) Da hast du mich falsch verstanden – mir geht …",
+      "topics": [
+        {
+          "label": "KI / 充放电策略",
+          "count": 2,
+          "share": 2.2,
+          "detail": "für papaschlompf (DC-Eingang vs. AC-Ausgang) Da hast du mich falsch verstanden – mir geht …；für papaschlompf (DC-Eingang vs. AC-Ausgang) Da hast du mich falsch verstanden – mir geht …",
+          "quote": {
+            "author": "",
+            "text": "für papaschlompf (DC-Eingang vs. AC-Ausgang) Da hast du mich falsch verstanden – mir geht es nicht um die 15 kW AC-Ausgangsleistung , sondern um die im Datenblatt beworbenen 22,5 kW max. DC-PV-Eingangsleistung ! Bei einem Hybrid-Wechselrichter sollen die 22,5 kW DC vom Dach ja gl…",
+            "url": "https://www.photovoltaikforum.com/thread/266994-mpp-solar-mph-15k-wp-t-kaufwarnung-praxiserfahrung-real-max-600-v-pv-spannung-st/?postID=4971867#post4971867",
+            "source": "pvforum",
+            "when": "2026-12-30 18:40",
+            "tone": "negative",
+            "site": "pv-vendor"
+          },
+          "links": [
+            "https://www.photovoltaikforum.com/thread/266994-mpp-solar-mph-15k-wp-t-kaufwarnung-praxiserfahrung-real-max-600-v-pv-spannung-st/?postID=4971867#post4971867",
+            "https://www.photovoltaikforum.com/thread/266994-mpp-solar-mph-15k-wp-t-kaufwarnung-praxiserfahrung-real-max-600-v-pv-spannung-st/?postID=4971867#post4971867"
+          ]
+        },
+        {
+          "label": "固件与配对",
+          "count": 1,
+          "share": 1.1,
+          "detail": "Release Notes EMS 144: Optimising the packet splitting issue requires synchronised updates…",
+          "quote": {
+            "author": "",
+            "text": "Release Notes EMS 144: Optimising the packet splitting issue requires synchronised updates with the BMS",
+            "url": "https://www.photovoltaikforum.com/thread/266865-marstek-firmware-update-version-144-%C3%A4nderungen-funktionen-erfahrungen/?postID=4968968#post4968968",
+            "source": "pvforum",
+            "when": "2026-12-25 18:26",
+            "tone": "neutral",
+            "site": "pv-vendor"
+          },
+          "links": [
+            "https://www.photovoltaikforum.com/thread/266865-marstek-firmware-update-version-144-%C3%A4nderungen-funktionen-erfahrungen/?postID=4968968#post4968968"
+          ]
+        }
+      ],
+      "rest": 90,
+      "issues": [
+        {
+          "brand": "marstek",
+          "problem": "KI / 充放电策略：für papaschlompf (DC-Eingang vs. AC-Ausgang) Da hast du mich falsch verstanden – mir geht …；für papaschlompf (DC-Eingang vs. AC-Ausgang) Da hast du mich falsch verstanden – mir geht …",
+          "reply": "für papaschlompf (DC-Eingang vs. AC-Ausgang) Da hast du mich falsch verstanden – mir geht es nicht um die 15 kW AC-Ausgangsleistung , sondern um die im Datenblatt beworbenen 22,5 k",
+          "url": "https://www.photovoltaikforum.com/thread/266994-mpp-solar-mph-15k-wp-t-kaufwarnung-praxiserfahrung-real-max-600-v-pv-spannung-st/?postID=4971867#post4971867",
+          "site": "pv-vendor"
+        },
+        {
+          "brand": "marstek",
+          "problem": "固件与配对：Release Notes EMS 144: Optimising the packet splitting issue requires synchronised updates…",
+          "reply": "Release Notes EMS 144: Optimising the packet splitting issue requires synchronised updates with the BMS",
+          "url": "https://www.photovoltaikforum.com/thread/266865-marstek-firmware-update-version-144-%C3%A4nderungen-funktionen-erfahrungen/?postID=4968968#post4968968",
+          "site": "pv-vendor"
+        }
+      ],
+      "trend_pos": "窗口内正面反馈不多。",
+      "trend_neg": "6 mm^2. reichen wirklich nicht? 1% Verlust auf 40 m sollten eigentlich tolerabel；Ein 2000W Wechselrichter ist kein Balkonkraftwerk. 8mm² scheitert bereits daran,",
+      "focus": [
+        "KI / 充放电策略：für papaschlompf (DC-Eingang vs. AC-Ausgang) Da hast du mich falsch verstanden –",
+        "固件与配对：Release Notes EMS 144: Optimising the packet splitting issue requires synchronis"
+      ]
+    }
+  ],
+  "sites": [
+    {
+      "cls": "z",
+      "url": "https://www.facebook.com/groups/167439306092447/",
+      "name": "Zendure 德国",
+      "sub": "FB 官方群",
+      "label": "88",
+      "pending": false
+    },
+    {
+      "cls": "z",
+      "url": "https://www.facebook.com/groups/8540388606004002/",
+      "name": "Zendure 法国",
+      "sub": "FB 官方群",
+      "label": "21",
+      "pending": false
+    },
+    {
+      "cls": "z",
+      "url": "https://www.facebook.com/groups/1253930799957312/",
+      "name": "Zendure 荷兰",
+      "sub": "FB 官方群",
+      "label": "51",
+      "pending": false
+    },
+    {
+      "cls": "z",
+      "url": "https://www.facebook.com/groups/2013096569057541/",
+      "name": "Zendure 法国",
+      "sub": "FB 用户群",
+      "label": "未读取",
+      "pending": true
+    },
+    {
+      "cls": "z",
+      "url": "https://www.facebook.com/groups/674213125584749/",
+      "name": "Zendure 荷兰",
+      "sub": "FB 用户群",
+      "label": "1",
+      "pending": false
+    },
+    {
+      "cls": "z",
+      "url": "https://www.facebook.com/groups/1388806272424910/",
+      "name": "Zendure 德国",
+      "sub": "FB 用户群 SolarFlow 800 Pro",
+      "label": "未读取",
+      "pending": true
+    },
+    {
+      "cls": "a",
+      "url": "https://www.facebook.com/groups/ankersolixde/",
+      "name": "Anker 德国",
+      "sub": "FB 群",
+      "label": "未读取",
+      "pending": true
+    },
+    {
+      "cls": "a",
+      "url": "https://www.facebook.com/groups/ankersolixfr/",
+      "name": "Anker 法国",
+      "sub": "FB 群",
+      "label": "未读取",
+      "pending": true
+    },
+    {
+      "cls": "a",
+      "url": "https://www.facebook.com/groups/1095092075836926/",
+      "name": "Anker 荷兰",
+      "sub": "FB 群",
+      "label": "待审",
+      "pending": true
+    },
+    {
+      "cls": "a",
+      "url": "https://www.facebook.com/groups/ankersolixrenewableenergysupporthub/",
+      "name": "Anker 英国",
+      "sub": "FB 群",
+      "label": "未读取",
+      "pending": true
+    },
+    {
+      "cls": "e",
+      "url": "https://www.facebook.com/groups/ecoflowclubdeutsch/",
+      "name": "EcoFlow 德国",
+      "sub": "FB 群",
+      "label": "未读取",
+      "pending": true
+    },
+    {
+      "cls": "e",
+      "url": "https://www.facebook.com/groups/ecoflowfrancophone/",
+      "name": "EcoFlow 法国",
+      "sub": "FB 群",
+      "label": "未加入",
+      "pending": true
+    },
+    {
+      "cls": "e",
+      "url": "https://www.facebook.com/groups/efnetherlands",
+      "name": "EcoFlow 荷兰",
+      "sub": "FB 群",
+      "label": "未加入",
+      "pending": true
+    },
+    {
+      "cls": "e",
+      "url": "https://www.facebook.com/groups/ecoflowuk/",
+      "name": "EcoFlow 英国",
+      "sub": "FB 群",
+      "label": "未加入",
+      "pending": true
+    },
+    {
+      "cls": "m",
+      "url": "https://www.facebook.com/groups/4100738610206720/",
+      "name": "Marstek 荷兰",
+      "sub": "FB 官方群",
+      "label": "未读取",
+      "pending": true
+    },
+    {
+      "cls": "m",
+      "url": "https://www.facebook.com/groups/9076528425802065/",
+      "name": "Marstek 荷兰",
+      "sub": "FB 用户群",
+      "label": "未读取",
+      "pending": true
+    },
+    {
+      "cls": "m",
+      "url": "https://www.facebook.com/groups/1484510439594908/",
+      "name": "Marstek 德语",
+      "sub": "FB 用户群 Jupiter C+",
+      "label": "未读取",
+      "pending": true
+    },
+    {
+      "cls": "f",
+      "url": "https://www.photovoltaikforum.com/board/156-pv-anlage-ohne-eeg-balkonkraftwerke/",
+      "name": "德国光伏论坛",
+      "sub": "阳台储能版块",
+      "label": "54",
+      "pending": false
+    },
+    {
+      "cls": "f",
+      "url": "https://www.photovoltaikforum.com/",
+      "name": "德国光伏论坛",
+      "sub": "Marstek / EcoFlow 厂商专区",
+      "label": "136",
+      "pending": false
+    },
+    {
+      "cls": "z",
+      "url": "https://community.zendure.com/",
+      "name": "Zendure 官方论坛",
+      "sub": "community.zendure.com",
+      "label": "334",
+      "pending": false
+    },
+    {
+      "cls": "z",
+      "url": "https://gathering.tweakers.net/forum/list_messages/2281796",
+      "name": "Zendure 荷兰",
+      "sub": "Tweakers 大帖",
+      "label": "124",
+      "pending": false
+    },
+    {
+      "cls": "a",
+      "url": "https://gathering.tweakers.net/forum/list_messages/2315764/last",
+      "name": "Anker 荷兰",
+      "sub": "Tweakers 大帖",
+      "label": "99",
+      "pending": false
+    }
+  ],
+  "issues": [
+    {
+      "brand": "zendure",
+      "problem": "Shelly / 电表接入：50 Personen haben am 27. und 28. Dezember 2026 geantwortet: 32 nutzen die Suite, 18 noch n…；soo...ZEN ONE – Regler, Dashboard & Konfigurator für Zendure (ohne Home-Assistant-Zwang)ba…；Bonjour Ayant un tarif d électricité à 3 niveaux de prix, mon solarflow 2400 pro ne démarr…",
+      "reply": "Vjenne-ICT schreef op vrijdag 25 december 2026 @ 13:07 : Mijn vragen aan jullie Capaciteit & dimensionering: Is 8,16 kWh in combinatie met mijn 4.620 Wp opstelling een logische ver",
+      "url": "https://gathering.tweakers.net/forum/list_message/86874258#86874258",
+      "site": "tw-zendure"
+    },
+    {
+      "brand": "zendure",
+      "problem": "固件更新与待机功耗：Bonjour à tous, Depuis la dernière mise à jour du firmware BMS de la Zendure SolarFlow 240…；Liebe Zendure Community,2026 neigt sich dem Ende zu. Vielen Dank, dass ihr im vergangenen …；Bonjour Ayant un tarif d électricité à 3 niveaux de prix, mon solarflow 2400 pro ne démarr…",
+      "reply": "🇩🇪 Deutsch Moin zusammen, seit 0.11.4 hat sich einiges getan, deshalb hier mal alles von 0.11.5 bis 0.11.12 auf einen Blick. 🔌 Neue Geräte Das EMS kann jetzt deutlich mehr Wechselr",
+      "url": "https://community.zendure.com/d/25753",
+      "site": "zendure-forum"
+    },
+    {
+      "brand": "zendure",
+      "problem": "售后与客服：Bonsoir, Est normal que depuis quelque jour, ça me dit que j’ai des mises à jour à faire e…；Bonjour, mon shelly affiche zéro retour et zendure lui annonce 900 de surplus et charge qu…；Chère communauté Zendure,Alors que 2026 touche à sa fin, merci d'avoir partagé tout au lon…",
+      "reply": "Vjenne-ICT schreef op vrijdag 25 december 2026 @ 13:07 : Mijn vragen aan jullie Capaciteit & dimensionering: Is 8,16 kWh in combinatie met mijn 4.620 Wp opstelling een logische ver",
+      "url": "https://gathering.tweakers.net/forum/list_message/86874258#86874258",
+      "site": "tw-zendure"
+    },
+    {
+      "brand": "zendure",
+      "problem": "离线 / 本地模式与 App：seit gut einem monat verliert mein hub 2000 fast täglich die wifi verbindung, oder ist es …；Hallo, Ich habe ein Shelly Smart Plug Plus S, der nicht mehr geht. Dieser wird in der App …；Liebe Zendure Community,unsere Aktion „Fragt uns alles!“ zur Zendure App V7.3.0 ist letzte…",
+      "reply": "GJzon schreef op woensdag 30 december 2026 @ 18:00 : [...] Je kunt een verdeeldoos aansluiten op de off-grid poort. Op de verdeeldoos kun je dan SF 800+ gewoon via z'n stekker aans",
+      "url": "https://gathering.tweakers.net/forum/list_message/86901156#86901156",
+      "site": "tw-zendure"
+    },
+    {
+      "brand": "anker",
+      "problem": "电表 / CT / P1：Ragnar9999 schreef op vrijdag 25 december 2026 @ 07:37 : @ Alfa Novanta heeft gezegd dat A…；foto-ed schreef op vrijdag 25 december 2026 @ 11:13 : Ik twijfel heel erg om over te stapp…；Mijn AC Max hangt niet aan HA, wordt alleen bestuurd via de app. Ik zit op vast contract. …",
+      "reply": "RemyNouweland schreef op maandag 28 december 2026 @ 16:17 : Een half jaar met de Anker Solarbank Max AC: van thuisaccu naar een slim energiesysteem Ik zit lekker te lezen en had ee",
+      "url": "https://gathering.tweakers.net/forum/list_message/86899946#86899946",
+      "site": "tw-anker"
+    },
+    {
+      "brand": "anker",
+      "problem": "充放电计划与智能模式：Alfa Novanta schreef op woensdag 23 december 2026 @ 11:47 : [...] Feli. Komen er zonnepane…；foto-ed schreef op vrijdag 25 december 2026 @ 11:13 : Ik twijfel heel erg om over te stapp…；Knoflookpasta schreef op donderdag 17 december 2026 @ 08:51 : @MdK1704: Dat is een fraai r…",
+      "reply": "RemyNouweland schreef op maandag 28 december 2026 @ 16:17 : Een half jaar met de Anker Solarbank Max AC: van thuisaccu naar een slim energiesysteem Ik zit lekker te lezen en had ee",
+      "url": "https://gathering.tweakers.net/forum/list_message/86899946#86899946",
+      "site": "tw-anker"
+    },
+    {
+      "brand": "anker",
+      "problem": "固件与安全更新：Hier weer een korte praktijkupdate van Week 5 (maandag 21 t/m zondag 27 december) met mijn…；Een half jaar met de Anker Solarbank Max AC: van thuisaccu naar een slim energiesysteem Ik…；Van de week mijn thuisbatterij uitgebreid van 3,5 kW / 21 kWh naar 7 kW / 28 kWh, verdeeld…",
+      "reply": "RemyNouweland schreef op maandag 28 december 2026 @ 16:17 : Een half jaar met de Anker Solarbank Max AC: van thuisaccu naar een slim energiesysteem Ik zit lekker te lezen en had ee",
+      "url": "https://gathering.tweakers.net/forum/list_message/86899946#86899946",
+      "site": "tw-anker"
+    },
+    {
+      "brand": "anker",
+      "problem": "Home Assistant 与本地集成：Mijn AC Max hangt niet aan HA, wordt alleen bestuurd via de app. Ik zit op vast contract. …；Ik heb claude 3 dagen aan data laten doorrekenen, voor diegene die het interessant vinden,…；Geert h schreef op maandag 28 december 2026 @ 10:12 : Ik heb claude 3 dagen aan data laten…",
+      "reply": "RemyNouweland schreef op maandag 28 december 2026 @ 16:17 : Een half jaar met de Anker Solarbank Max AC: van thuisaccu naar een slim energiesysteem Ik zit lekker te lezen en had ee",
+      "url": "https://gathering.tweakers.net/forum/list_message/86899946#86899946",
+      "site": "tw-anker"
+    },
+    {
+      "brand": "ecoflow",
+      "problem": "电表掉线与通信：was passiert bei der Reaktivierung eines Zählers?；schau mal hier: was passiert bei der Reaktivierung eines Zählers?；was passiert bei der Reaktivierung eines Zählers?",
+      "reply": "Verzinnte Ader statt Aderendhülse. Bei einer zusammenlegung verdoppelt sich auch die Last die über jede Ader geht. Was vorher über 2 Zähler lief, muss jetzt über 1 Zählerplatz. Guc",
+      "url": "https://www.photovoltaikforum.com/thread/267008-was-passiert-bei-der-reaktivierung-eines-z%C3%A4hlers/?postID=4972415#post4972415",
+      "site": "pv-vendor"
+    },
+    {
+      "brand": "ecoflow",
+      "problem": "蓝牙 / WiFi / App 连接：Ein 2000W Wechselrichter ist kein Balkonkraftwerk. 8mm² scheitert bereits daran, dass es d…",
+      "reply": "Ein 2000W Wechselrichter ist kein Balkonkraftwerk. 8mm² scheitert bereits daran, dass es das nicht gibt. Bei 6mm² verlierst du kaum über 2 V bei 8,7 A. Das sind Peanuts. Bei 4mm² s",
+      "url": "https://www.photovoltaikforum.com/thread/267012-frage-zur-ac-verkabelung-eines-deye-sun-m200g4-eu-q0-bei-ca-40-m-leitungsl%C3%A4nge/?postID=4972389#post4972389",
+      "site": "pv-vendor"
+    },
+    {
+      "brand": "marstek",
+      "problem": "KI / 充放电策略：für papaschlompf (DC-Eingang vs. AC-Ausgang) Da hast du mich falsch verstanden – mir geht …；für papaschlompf (DC-Eingang vs. AC-Ausgang) Da hast du mich falsch verstanden – mir geht …",
+      "reply": "für papaschlompf (DC-Eingang vs. AC-Ausgang) Da hast du mich falsch verstanden – mir geht es nicht um die 15 kW AC-Ausgangsleistung , sondern um die im Datenblatt beworbenen 22,5 k",
+      "url": "https://www.photovoltaikforum.com/thread/266994-mpp-solar-mph-15k-wp-t-kaufwarnung-praxiserfahrung-real-max-600-v-pv-spannung-st/?postID=4971867#post4971867",
+      "site": "pv-vendor"
+    },
+    {
+      "brand": "marstek",
+      "problem": "固件与配对：Release Notes EMS 144: Optimising the packet splitting issue requires synchronised updates…",
+      "reply": "Release Notes EMS 144: Optimising the packet splitting issue requires synchronised updates with the BMS",
+      "url": "https://www.photovoltaikforum.com/thread/266865-marstek-firmware-update-version-144-%C3%A4nderungen-funktionen-erfahrungen/?postID=4968968#post4968968",
+      "site": "pv-vendor"
+    }
+  ],
+  "coverage": {
+    "errors": [],
+    "zendure": {
+      "scanned_discussions": 400,
+      "pages": 8
+    },
+    "tweakers": {
+      "tw-zendure": 124,
+      "tw-anker": 99
+    },
+    "pvforum": {
+      "counts": {
+        "pv-balkon": 54,
+        "pv-marstek-venus": 49,
+        "pv-marstek-jupiter": 44,
+        "pv-ecoflow-balkon": 43
+      },
+      "errors": []
+    },
+    "facebook_sites": [
+      {
+        "id": "z-de-official",
+        "brand": "zendure",
+        "cls": "z",
+        "name": "Zendure 德国",
+        "sub": "FB 官方群",
+        "url": "https://www.facebook.com/groups/167439306092447/",
+        "status": "join",
+        "count": 88,
+        "label": "88"
+      },
+      {
+        "id": "z-fr-official",
+        "brand": "zendure",
+        "cls": "z",
+        "name": "Zendure 法国",
+        "sub": "FB 官方群",
+        "url": "https://www.facebook.com/groups/8540388606004002/",
+        "status": "join",
+        "count": 21,
+        "label": "21"
+      },
+      {
+        "id": "z-nl-official",
+        "brand": "zendure",
+        "cls": "z",
+        "name": "Zendure 荷兰",
+        "sub": "FB 官方群",
+        "url": "https://www.facebook.com/groups/1253930799957312/",
+        "status": "join",
+        "count": 51,
+        "label": "51"
+      },
+      {
+        "id": "z-fr-user",
+        "brand": "zendure",
+        "cls": "z",
+        "name": "Zendure 法国",
+        "sub": "FB 用户群",
+        "url": "https://www.facebook.com/groups/2013096569057541/",
+        "status": "join",
+        "count": null,
+        "label": "未读取"
+      },
+      {
+        "id": "z-nl-user",
+        "brand": "zendure",
+        "cls": "z",
+        "name": "Zendure 荷兰",
+        "sub": "FB 用户群",
+        "url": "https://www.facebook.com/groups/674213125584749/",
+        "status": "join",
+        "count": 1,
+        "label": "1"
+      },
+      {
+        "id": "z-de-user",
+        "brand": "zendure",
+        "cls": "z",
+        "name": "Zendure 德国",
+        "sub": "FB 用户群 SolarFlow 800 Pro",
+        "url": "https://www.facebook.com/groups/1388806272424910/",
+        "status": "join",
+        "count": null,
+        "label": "未读取"
+      },
+      {
+        "id": "a-de",
+        "brand": "anker",
+        "cls": "a",
+        "name": "Anker 德国",
+        "sub": "FB 群",
+        "url": "https://www.facebook.com/groups/ankersolixde/",
+        "status": "join",
+        "count": null,
+        "label": "未读取"
+      },
+      {
+        "id": "a-fr",
+        "brand": "anker",
+        "cls": "a",
+        "name": "Anker 法国",
+        "sub": "FB 群",
+        "url": "https://www.facebook.com/groups/ankersolixfr/",
+        "status": "join",
+        "count": null,
+        "label": "未读取"
+      },
+      {
+        "id": "a-nl",
+        "brand": "anker",
+        "cls": "a",
+        "name": "Anker 荷兰",
+        "sub": "FB 群",
+        "url": "https://www.facebook.com/groups/1095092075836926/",
+        "status": "pending",
+        "count": null,
+        "label": "待审"
+      },
+      {
+        "id": "a-uk",
+        "brand": "anker",
+        "cls": "a",
+        "name": "Anker 英国",
+        "sub": "FB 群",
+        "url": "https://www.facebook.com/groups/ankersolixrenewableenergysupporthub/",
+        "status": "join",
+        "count": null,
+        "label": "未读取"
+      },
+      {
+        "id": "e-de",
+        "brand": "ecoflow",
+        "cls": "e",
+        "name": "EcoFlow 德国",
+        "sub": "FB 群",
+        "url": "https://www.facebook.com/groups/ecoflowclubdeutsch/",
+        "status": "join",
+        "count": null,
+        "label": "未读取"
+      },
+      {
+        "id": "e-fr",
+        "brand": "ecoflow",
+        "cls": "e",
+        "name": "EcoFlow 法国",
+        "sub": "FB 群",
+        "url": "https://www.facebook.com/groups/ecoflowfrancophone/",
+        "status": "not_joined",
+        "count": null,
+        "label": "未加入"
+      },
+      {
+        "id": "e-nl",
+        "brand": "ecoflow",
+        "cls": "e",
+        "name": "EcoFlow 荷兰",
+        "sub": "FB 群",
+        "url": "https://www.facebook.com/groups/efnetherlands",
+        "status": "not_joined",
+        "count": null,
+        "label": "未加入"
+      },
+      {
+        "id": "e-uk",
+        "brand": "ecoflow",
+        "cls": "e",
+        "name": "EcoFlow 英国",
+        "sub": "FB 群",
+        "url": "https://www.facebook.com/groups/ecoflowuk/",
+        "status": "not_joined",
+        "count": null,
+        "label": "未加入"
+      },
+      {
+        "id": "m-nl-official",
+        "brand": "marstek",
+        "cls": "m",
+        "name": "Marstek 荷兰",
+        "sub": "FB 官方群",
+        "url": "https://www.facebook.com/groups/4100738610206720/",
+        "status": "join",
+        "count": null,
+        "label": "未读取"
+      },
+      {
+        "id": "m-nl-user",
+        "brand": "marstek",
+        "cls": "m",
+        "name": "Marstek 荷兰",
+        "sub": "FB 用户群",
+        "url": "https://www.facebook.com/groups/9076528425802065/",
+        "status": "join",
+        "count": null,
+        "label": "未读取"
+      },
+      {
+        "id": "m-de-user",
+        "brand": "marstek",
+        "cls": "m",
+        "name": "Marstek 德语",
+        "sub": "FB 用户群 Jupiter C+",
+        "url": "https://www.facebook.com/groups/1484510439594908/",
+        "status": "join",
+        "count": null,
+        "label": "未读取"
+      }
+    ]
+  }
+}
